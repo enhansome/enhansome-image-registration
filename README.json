@@ -569,7 +569,7 @@
                     "open_issues": 40,
                     "owner": "LSXI7",
                     "repo": "MINIMA",
-                    "stars": 696,
+                    "stars": 697,
                     "topics": [
                       "cvpr2025",
                       "image-matching",
@@ -591,7 +591,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-10-31T17:28:56Z",
-                    "open_issues": 1,
+                    "open_issues": 0,
                     "owner": "hmorimitsu",
                     "repo": "ptlflow",
                     "stars": 562,
@@ -8179,7 +8179,7 @@
                     "open_issues": 1,
                     "owner": "quqixun",
                     "repo": "ImageRegistration",
-                    "stars": 227,
+                    "stars": 228,
                     "topics": [
                       "affine-transformation",
                       "image-registration",
@@ -8376,7 +8376,7 @@
                         "open_issues": 21,
                         "owner": "timzhang642",
                         "repo": "3D-Machine-Learning",
-                        "stars": 10236,
+                        "stars": 10237,
                         "topics": [
                           "3d",
                           "3d-reconstruction",
@@ -8734,11 +8734,11 @@
                     "id": 39262442,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T16:17:04Z",
+                    "last_commit": "2026-11-28T20:15:14Z",
                     "open_issues": 7,
                     "owner": "orfeotoolbox",
                     "repo": "OTB",
-                    "stars": 395,
+                    "stars": 396,
                     "topics": [
                       "cpp14",
                       "image-processing",
@@ -8765,11 +8765,11 @@
                     "id": 5108051,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T13:56:14Z",
-                    "open_issues": 2966,
+                    "last_commit": "2026-11-29T07:16:52Z",
+                    "open_issues": 2990,
                     "owner": "opencv",
                     "repo": "opencv",
-                    "stars": 91756,
+                    "stars": 91764,
                     "topics": [
                       "c-plus-plus",
                       "computer-vision",
@@ -9056,7 +9056,7 @@
                         "open_issues": 1,
                         "owner": "quqixun",
                         "repo": "ImageRegistration",
-                        "stars": 227,
+                        "stars": 228,
                         "topics": [
                           "affine-transformation",
                           "image-registration",
@@ -9229,7 +9229,7 @@
                 "open_issues": 14,
                 "owner": "yzhao062",
                 "repo": "anomaly-detection-resources",
-                "stars": 9463,
+                "stars": 9462,
                 "topics": [
                   "anomaly-detection",
                   "awesome",
@@ -9473,7 +9473,7 @@
                 "id": 863365527,
                 "language": null,
                 "license": "Apache-2.0",
-                "last_commit": "2026-09-17T10:58:57Z",
+                "last_commit": "2026-11-29T11:45:54Z",
                 "open_issues": 0,
                 "owner": "Alison-brie",
                 "repo": "Awesome-Medical-Image-Registration",
@@ -9519,7 +9519,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:22:52.835Z",
+    "last_updated": "2026-11-29T14:25:48.523Z",
     "original_repository_info": {
       "archived": false,
       "description": "image registration related books, papers, videos, and toolboxes ",
