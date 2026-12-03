@@ -569,7 +569,7 @@
                     "open_issues": 40,
                     "owner": "LSXI7",
                     "repo": "MINIMA",
-                    "stars": 697,
+                    "stars": 696,
                     "topics": [
                       "cvpr2025",
                       "image-matching",
@@ -622,7 +622,7 @@
                     "open_issues": 42,
                     "owner": "opendatalab",
                     "repo": "UniMERNet",
-                    "stars": 516,
+                    "stars": 517,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:31:21.643Z"
@@ -1335,7 +1335,7 @@
                     "open_issues": 6,
                     "owner": "multimodallearning",
                     "repo": "convexAdam",
-                    "stars": 96,
+                    "stars": 97,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:31:21.643Z"
@@ -1709,7 +1709,7 @@
                     "open_issues": 1,
                     "owner": "shenao1995",
                     "repo": "RadGS_Reg",
-                    "stars": 44,
+                    "stars": 45,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:31:21.643Z"
@@ -3217,7 +3217,7 @@
                     "open_issues": 42,
                     "owner": "zhangxy0517",
                     "repo": "3D-Registration-with-Maximal-Cliques",
-                    "stars": 547,
+                    "stars": 548,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:31:21.643Z"
@@ -4133,7 +4133,7 @@
                     "open_issues": 4,
                     "owner": "HpWang-whu",
                     "repo": "RoReg",
-                    "stars": 140,
+                    "stars": 139,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:31:21.643Z"
@@ -4175,7 +4175,7 @@
                     "open_issues": 3,
                     "owner": "ZhiChen902",
                     "repo": "SC2-PCR-plusplus",
-                    "stars": 63,
+                    "stars": 64,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:31:21.643Z"
@@ -4196,7 +4196,7 @@
                     "open_issues": 4,
                     "owner": "tub-rip",
                     "repo": "event_based_image_rec_inverse_problem",
-                    "stars": 43,
+                    "stars": 44,
                     "topics": [
                       "admm",
                       "contrast-maximization",
@@ -4816,7 +4816,7 @@
                     "open_issues": 53,
                     "owner": "qinzheng93",
                     "repo": "GeoTransformer",
-                    "stars": 989,
+                    "stars": 991,
                     "topics": [
                       "attention-mechanism",
                       "computer-vision",
@@ -4873,7 +4873,7 @@
                     "open_issues": 20,
                     "owner": "yewzijian",
                     "repo": "RegTR",
-                    "stars": 273,
+                    "stars": 272,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:31:21.643Z"
@@ -6879,7 +6879,7 @@
                     "open_issues": 8,
                     "owner": "ubc-vision",
                     "repo": "image-matching-benchmark",
-                    "stars": 548,
+                    "stars": 547,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:31:21.643Z"
@@ -7741,7 +7741,7 @@
                     "open_issues": 157,
                     "owner": "voxelmorph",
                     "repo": "voxelmorph",
-                    "stars": 2763,
+                    "stars": 2764,
                     "topics": [
                       "deep-learning",
                       "diffeomorphism",
@@ -8011,7 +8011,7 @@
                     "open_issues": 25,
                     "owner": "inrainbws",
                     "repo": "cnn-registration",
-                    "stars": 460,
+                    "stars": 459,
                     "topics": [
                       "convolutional-neural-networks",
                       "image-registration"
@@ -8376,7 +8376,7 @@
                         "open_issues": 21,
                         "owner": "timzhang642",
                         "repo": "3D-Machine-Learning",
-                        "stars": 10237,
+                        "stars": 10236,
                         "topics": [
                           "3d",
                           "3d-reconstruction",
@@ -8462,7 +8462,7 @@
                     "open_issues": 157,
                     "owner": "voxelmorph",
                     "repo": "voxelmorph",
-                    "stars": 2763,
+                    "stars": 2764,
                     "topics": [
                       "deep-learning",
                       "diffeomorphism",
@@ -8568,7 +8568,7 @@
                     "open_issues": 24,
                     "owner": "microsoft",
                     "repo": "Recursive-Cascaded-Networks",
-                    "stars": 374,
+                    "stars": 373,
                     "topics": [
                       "iccv2019",
                       "medical-image-registration",
@@ -8734,7 +8734,7 @@
                     "id": 39262442,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T08:57:32Z",
+                    "last_commit": "2026-12-02T15:32:52Z",
                     "open_issues": 7,
                     "owner": "orfeotoolbox",
                     "repo": "OTB",
@@ -8765,11 +8765,11 @@
                     "id": 5108051,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T17:48:39Z",
-                    "open_issues": 3005,
+                    "last_commit": "2026-12-02T18:01:48Z",
+                    "open_issues": 2993,
                     "owner": "opencv",
                     "repo": "opencv",
-                    "stars": 91800,
+                    "stars": 91819,
                     "topics": [
                       "c-plus-plus",
                       "computer-vision",
@@ -8793,10 +8793,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-30T23:28:02Z",
-                    "open_issues": 22,
+                    "open_issues": 23,
                     "owner": "spectralpython",
                     "repo": "spectral",
-                    "stars": 689,
+                    "stars": 690,
                     "topics": [
                       "anomaly-detection",
                       "hyperspectral",
@@ -9202,7 +9202,7 @@
                 "open_issues": 5,
                 "owner": "hoya012",
                 "repo": "deep_learning_object_detection",
-                "stars": 11382,
+                "stars": 11381,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -9229,7 +9229,7 @@
                 "open_issues": 14,
                 "owner": "yzhao062",
                 "repo": "anomaly-detection-resources",
-                "stars": 9463,
+                "stars": 9466,
                 "topics": [
                   "anomaly-detection",
                   "awesome",
@@ -9330,7 +9330,7 @@
                 "open_issues": 4,
                 "owner": "zhulf0804",
                 "repo": "3D-PointCloud",
-                "stars": 2952,
+                "stars": 2951,
                 "topics": [
                   "autonomous-driving",
                   "classification",
@@ -9363,7 +9363,7 @@
                 "open_issues": 0,
                 "owner": "youngfish42",
                 "repo": "Awesome-FL",
-                "stars": 2021,
+                "stars": 2023,
                 "topics": [
                   "artificial-intelligence",
                   "awesome",
@@ -9519,7 +9519,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:04:29.929Z",
+    "last_updated": "2026-12-03T05:21:15.696Z",
     "original_repository_info": {
       "archived": false,
       "description": "image registration related books, papers, videos, and toolboxes ",
