@@ -2,13 +2,13 @@
 
 A curated list of image registration related books, papers, videos, and toolboxes
 
-[![Stars](https://img.shields.io/github/stars/youngfish42/image-registration-resources.svg?color=orange)](https://github.com/youngfish42/image-registration-resources/stargazers) ⭐ 1,559 | 🐛 0 | 📅 2026-10-17  [![知乎](https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-%E5%9B%BE%E5%83%8F%E9%85%8D%E5%87%86%E6%8C%87%E5%8C%97-blue)](https://zhuanlan.zhihu.com/Image-Registration)  [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![License](https://img.shields.io/github/license/youngfish42/image-registration-resources.svg?color=green)](https://github.com/youngfish42/image-registration-resources/blob/master/LICENSE) ⭐ 1,559 | 🐛 0 | 📅 2026-10-17
+[![Stars](https://img.shields.io/github/stars/youngfish42/image-registration-resources.svg?color=orange)](https://github.com/youngfish42/image-registration-resources/stargazers) ⭐ 1,562 | 🐛 0 | 📅 2026-12-19  [![知乎](https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-%E5%9B%BE%E5%83%8F%E9%85%8D%E5%87%86%E6%8C%87%E5%8C%97-blue)](https://zhuanlan.zhihu.com/Image-Registration)  [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![License](https://img.shields.io/github/license/youngfish42/image-registration-resources.svg?color=green)](https://github.com/youngfish42/image-registration-resources/blob/master/LICENSE) ⭐ 1,562 | 🐛 0 | 📅 2026-12-19
 
 [**Image registration**](https://en.wikipedia.org/wiki/Image_registration) is the process of transforming different sets of data into one coordinate system. Data may be multiple photographs, and from different sensors, times, depths, or viewpoints.
 
 It is used in computer vision, medical imaging, military automatic target recognition, compiling and analyzing images and data from satellites. Registration is necessary in order to be able to compare or integrate the data obtained from different measurements.
 
-We use another project to automatically track updates to IR papers, click on [IR-paper-update-tracker](https://github.com/Awesome-Image-Registration-Organization/IR-paper-update-tracker) ⭐ 5 | 🐛 5 | 🌐 Python | 📅 2026-11-26 if you need it.
+We use another project to automatically track updates to IR papers, click on [IR-paper-update-tracker](https://github.com/Awesome-Image-Registration-Organization/IR-paper-update-tracker) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2027-01-02 if you need it.
 
 Please note that if this page does not display the full content, please visit the [official homepage](https://awesome-image-registration-organization.github.io/awesome-image-registration/) for full information.
 
@@ -23,7 +23,7 @@ Enjoy reading!
 
 [**Paper Lists**](#Paper-Lists)
 
-* 2020s: [2026](#2026) [2025](#2025) [2024](#2024) [2023](#2023) [2022](#2022) [2021](#2021) [2020](#2020)
+* 2020s: [2027](#2027) [2026](#2026) [2025](#2025) [2024](#2024) [2023](#2023) [2022](#2022) [2021](#2021) [2020](#2020)
 * 2010s: [2019](#2019) [2018](#2018) [2017](#2017) [2016](#2016) [2015](#2015) [2014](#2014) [2013](#2013) [2012](#2012) [2011](#2011) [2010](#2010)
 * 2000s: [2009](#2009) [2008](#2008) [2007](#2007) [2006](#2006) [2005](#2005) [2004](#2004) [2003](#2003) [2002](#2002) [2001](#2001) [2000](#2000)
 * 1990s: [1999](#1999) [1998](#1998) [1997](#1997) [1996](#1996) [1995](#1995) [1994](#1994) [1993](#1993) [1992](#1992) [1991](#1991) [1990](#1990)
@@ -59,21 +59,23 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### Update log
 
-*Last updated: 2026/10/17*
+*Last updated: 2026/12/19*
 
-*2026/10/17* - merge 179 new papers from [IR-Papers.md](https://github.com/Awesome-Image-Registration-Organization/IR-paper-update-tracker/blob/main/IR-Papers.md) ⭐ 5 | 🐛 5 | 🌐 Python | 📅 2026-11-26, including 2026 updates, NeurIPS 2025, and historical supplements.
+*2026/12/19* - merge 476 new papers from [IR-Papers.md](https://github.com/Awesome-Image-Registration-Organization/IR-paper-update-tracker/blob/main/IR-Papers.md) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2027-01-02, including the new 2027 list and supplements for 2023-2026.
 
-*2026/05/21* - major update: merge \~3,500 papers from [IR-Papers.md](https://github.com/Awesome-Image-Registration-Organization/IR-paper-update-tracker) ⭐ 5 | 🐛 5 | 🌐 Python | 📅 2026-11-26, extend coverage from 2026 to 1972 (51 years), add new venues (TMI, JBHI, IPMI, MM, IJCV, etc.), unify paper format, and remove duplicates.
+*2026/10/17* - merge 179 new papers from [IR-Papers.md](https://github.com/Awesome-Image-Registration-Organization/IR-paper-update-tracker/blob/main/IR-Papers.md) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2027-01-02, including 2026 updates, NeurIPS 2025, and historical supplements.
+
+*2026/05/21* - major update: merge \~3,500 papers from [IR-Papers.md](https://github.com/Awesome-Image-Registration-Organization/IR-paper-update-tracker) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2027-01-02, extend coverage from 2026 to 1972 (51 years), add new venues (TMI, JBHI, IPMI, MM, IJCV, etc.), unify paper format, and remove duplicates.
 
 *2025/09/21* - update recent papers
 
-*2025/04/25* - update recent papers and add the repository link of [Awesome-Medical-Image-Registration](https://github.com/Alison-brie/Awesome-Medical-Image-Registration) ⭐ 256 | 🐛 0 | 📅 2026-12-01
+*2025/04/25* - update recent papers and add the repository link of [Awesome-Medical-Image-Registration](https://github.com/Alison-brie/Awesome-Medical-Image-Registration) ⭐ 256 | 🐛 0 | 📅 2026-12-14
 
 *2024/12/03* - update recent papers
 
 *2024/04/30* - update recent papers on [TPAMI](https://dblp.org/search?q=registra%20type%3AJournal_Articles%3A%20venue%3AIEEE_Trans._Pattern_Anal._Mach._Intell.%3A)/[MICCAI](https://dblp.org/search?q=registra%20venue%3AMICCAI%3A)/[CVPR](https://dblp.org/search?q=registra%20%20venue%3ACVPR%3A)/[ICCV](https://dblp.org/search?q=registra%20venue%3AICCV%3A)/[ECCV](https://dblp.org/search?q=registra%20venue%3AECCV%3A)/[AAAI](https://dblp.org/search?q=registra%20type%3AConference_and_Workshop_Papers%3A%20venue%3AAAAI%3A)/[NeurIPS](https://dblp.org/search?q=registra%20venue%3ANeurIPS%3A)/[MIA](https://dblp.org/search?q=registra%20type%3AJournal_Articles%3A%20venue%3AMedical_Image_Anal.%3A)/[ICLR](https://dblp.org/search?q=registra%20type%3AConference_and_Workshop_Papers%3A%20venue%3AICLR%3A)
 
-*2023/03/02* - add papers according to [3D-PointCloud](https://github.com/zhulf0804/3D-PointCloud) ⭐ 2,951 | 🐛 4 | 🌐 Python | 📅 2024-08-30, update recent papers on CVPR/ECCV 2022
+*2023/03/02* - add papers according to [3D-PointCloud](https://github.com/zhulf0804/3D-PointCloud) ⭐ 2,954 | 🐛 4 | 🌐 Python | 📅 2024-08-30, update recent papers on CVPR/ECCV 2022
 
 *2022/07/27* - update recent papers on ECCV 2022
 
@@ -81,31 +83,54 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 *2022/07/12* - update recent papers on AAAI 2022 and add information about competitions
 
-*2022/06/19* - update recent TPAMI papers (2017-2021) about image registration according to dblp search engine, update recent MICCAI papers  about image registration according to  [MICCAI-OpenSourcePapers](https://github.com/JunMa11/MICCAI-OpenSourcePapers) ⭐ 1,299 | 🐛 0 | 📅 2026-09-23.
+*2022/06/19* - update recent TPAMI papers (2017-2021) about image registration according to dblp search engine, update recent MICCAI papers  about image registration according to  [MICCAI-OpenSourcePapers](https://github.com/JunMa11/MICCAI-OpenSourcePapers) ⭐ 1,303 | 🐛 0 | 📅 2026-09-23.
 
 *2022/06/18* - update recent papers (2017-2021) on CVPR/ICCV/ECCV/AAAI/NeurIPS/MIA about image registration according to dblp search engine.
 
-*2022/06/18* - update papers (2020-2022) about point cloud registration from [awesome-point-cloud-analysis-2023](https://github.com/NUAAXQ/awesome-point-cloud-analysis-2023) ⭐ 1,585 | 🐛 5 | 📅 2024-04-10.
+*2022/06/18* - update papers (2020-2022) about point cloud registration from [awesome-point-cloud-analysis-2023](https://github.com/NUAAXQ/awesome-point-cloud-analysis-2023) ⭐ 1,584 | 🐛 5 | 📅 2024-04-10.
 
 *2020/04/20* - update recent papers (2017-2020) about point cloud registration and make some diagram about history of image registration.
+
+## 2027
+
+### MIA
+
+* Unsupervised high-resolution 3D MRI motion correction via physics-informed implicit neural representations. \[[PUB](https://doi.org/10.1016/j.media.2026.104335)] \[[CODE](https://github.com/AMRI-Lab/MoCo-3DRadial) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-12-26] \[**`medi.`**]
+* Distribution matching based personalized federated learning for multi-center, cross-modal liver image registration. \[[PUB](https://doi.org/10.1016/j.media.2026.104365)] \[[CODE](https://github.com/ZIC-skyzrc/PDDM-SynReg) ⭐ 0 | 🐛 0 | 📅 2025-10-11] \[**`medi.`**] \[**`dep.`**]
+* Learning efficient non-rigid registration in k-space for accelerated Magnetic Resonance Imaging. \[[PUB](https://doi.org/10.1016/j.media.2026.104296)] \[**`medi.`**]
+* RadGS-Reg+: Teacher-student radiative Gaussian reconstruction and 3D/3D registration for lumbar CT/X-ray registration. \[[PUB](https://doi.org/10.1016/j.media.2026.104319)] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 
 ## 2026
 
 ### CVPR
 
 * Scaling Multi-Identity Consistency for Image Customization via Multi-to-Multi Matching Paradigm. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Scaling_Multi-Identity_Consistency_for_Image_Customization_via_Multi-to-Multi_Matching_Paradigm_CVPR_2026_paper.html)] \[[CODE](https://github.com/bytedance/UMO) ⭐ 190 | 🐛 7 | 🌐 Python | 📅 2025-09-15] \[**`data.`**] \[**`dep.`**]
-* CRFT: Consistent-Recurrent Feature Flow Transformer for Cross-Modal Image Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_CRFT_Consistent-Recurrent_Feature_Flow_Transformer_for_Cross-Modal_Image_Registration_CVPR_2026_paper.html)] \[[CODE](https://github.com/NEU-Liuxuecong/CRFT) ⭐ 66 | 🐛 8 | 🌐 Python | 📅 2026-10-27] \[**`medi.`**] \[**`rs.`**] \[**`dep.`**] \[**`oth.`**]
+* CRFT: Consistent-Recurrent Feature Flow Transformer for Cross-Modal Image Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_CRFT_Consistent-Recurrent_Feature_Flow_Transformer_for_Cross-Modal_Image_Registration_CVPR_2026_paper.html)] \[[CODE](https://github.com/NEU-Liuxuecong/CRFT) ⭐ 66 | 🐛 8 | 🌐 Python | 📅 2026-12-09] \[**`medi.`**] \[**`rs.`**] \[**`dep.`**] \[**`oth.`**]
 * FlowDIS: Language-Guided Dichotomous Image Segmentation with Flow Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Sargsyan_FlowDIS_Language-Guided_Dichotomous_Image_Segmentation_with_Flow_Matching_CVPR_2026_paper.html)] \[[CODE](https://github.com/Picsart-AI-Research/FlowDIS) ⭐ 55 | 🐛 0 | 🌐 Python | 📅 2026-05-15] \[**`medi.`**] \[**`data.`**]
+* More than the Sum: Panorama-Language Models for Adverse Omni-Scenes. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_More_than_the_Sum_Panorama-Language_Models_for_Adverse_Omni-Scenes_CVPR_2026_paper.html)] \[[CODE](https://github.com/InSAI-Lab/PanoVQA) ⭐ 33 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-09-29] \[**`data.`**] \[**`oth.`**]
+* Scalable Feature Matching via State Space Modeling and Sparse Correlation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Choo_Scalable_Feature_Matching_via_State_Space_Modeling_and_Sparse_Correlation_CVPR_2026_paper.html)] \[[CODE](https://github.com/Band-127/SLiM) ⭐ 29 | 🐛 3 | 🌐 Python | 📅 2026-06-09] \[**`dep.`**]
+* BUSSARD: Normalizing Flows for Bijective Universal Scene-Specific Anomalous Relationship Detection. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Schween_BUSSARD_Normalizing_Flows_for_Bijective_Universal_Scene-Specific_Anomalous_Relationship_Detection_CVPR_2026_paper.html)] \[[CODE](https://github.com/mschween/BUSSARD) ⭐ 17 | 🐛 1 | 🌐 Python | 📅 2026-05-29] \[**`data.`**] \[**`dep.`**]
+* TeFlow: Enabling Multi-frame Supervision for Self-Supervised Feed-forward Scene Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TeFlow_Enabling_Multi-frame_Supervision_for_Self-Supervised_Feed-forward_Scene_Flow_Estimation_CVPR_2026_paper.html)] \[[CODE](https://github.com/Kin-Zhang/TeFlow) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-05-27] \[**`dep.`**] \[**`oth.`**]
 * Hg-I2P: Bridging Modalities for Generalizable Image-to-Point-Cloud Registration via Heterogeneous Graphs. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/An_Hg-I2P_Bridging_Modalities_for_Generalizable_Image-to-Point-Cloud_Registration_via_Heterogeneous_Graphs_CVPR_2026_paper.html)] \[[CODE](https://github.com/anpei96/hg-i2p-demo) ⭐ 9 | 🐛 1 | 🌐 Python | 📅 2026-03-09] \[**`pc.`**] \[**`data.`**]
+* A Stitch in Time: Learning Procedural Workflow via Self-Supervised Plackett-Luce Ranking. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Che_A_Stitch_in_Time_Learning_Procedural_Workflow_via_Self-Supervised_Plackett-Luce_CVPR_2026_paper.html)] \[[CODE](https://github.com/visurg-ai/PL-Stitch) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-12-28] \[**`medi.`**] \[**`dep.`**] \[**`oth.`**]
+* From Feature Learning to Spectral Basis Learning: A Unifying and Flexible Framework for Efficient and Robust Shape Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_From_Feature_Learning_to_Spectral_Basis_Learning_A_Unifying_and_CVPR_2026_paper.html)] \[[CODE](https://github.com/LuoFeifan77/Unsupervised-Spectral-Basis-Learning) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2026-07-15] \[**`dep.`**]
+* SEA-Flow3D: Simplified, Efficient, and Accurate Scene Flow via Spatial Vector Sampling and Multi-scale Refinement. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Ling_SEA-Flow3D_Simplified_Efficient_and_Accurate_Scene_Flow_via_Spatial_Vector_CVPR_2026_paper.html)] \[[CODE](https://github.com/HanLingsgjk/SEAFLOW3D) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-12-03] \[**`oth.`**]
+* MMVIP: A Visible-infrared Paired Dataset for Multi-weather Marine Vision. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_MMVIP_A_Visible-infrared_Paired_Dataset_for_Multi-weather_Marine_Vision_CVPR_2026_paper.html)] \[[CODE](https://github.com/yyppptjr/MMVIP) ⭐ 3 | 🐛 0 | 📅 2026-12-26] \[**`data.`**]
+* ARES: Unifying Asymmetric RGB-Event Stereo for Probabilistic Scene Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_ARES_Unifying_Asymmetric_RGB-Event_Stereo_for_Probabilistic_Scene_Flow_Estimation_CVPR_2026_paper.html)] \[**`dep.`**] \[**`oth.`**]
+* AsymLoc: Towards Asymmetric Feature Matching for Efficient Visual Localization. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Omama_AsymLoc_Towards_Asymmetric_Feature_Matching_for_Efficient_Visual_Localization_CVPR_2026_paper.html)] \[**`data.`**] \[**`dep.`**]
 * BiFM: Bidirectional Flow Matching for Few-Step Image Editing and Generation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_BiFM_Bidirectional_Flow_Matching_for_Few-Step_Image_Editing_and_Generation_CVPR_2026_paper.html)] \[**`dep.`**]
 * BluRef: Unsupervised Image Deblurring with Dense-Matching References. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Pham_BluRef_Unsupervised_Image_Deblurring_with_Dense-Matching_References_CVPR_2026_paper.html)]
 * Can We Build Scene Graphs, Not Classify Them? FlowSG: Progressive Image-Conditioned Scene Graph Generation with Flow Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Can_We_Build_Scene_Graphs_Not_Classify_Them_FlowSG_Progressive_CVPR_2026_paper.html)] \[**`dep.`**]
 * C-GenReg: Training-Free 3D Point Cloud Registration by Multi-View-Consistent Geometry-to-Image Generation with Probabilistic Modalities Fusion. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Haitman_C-GenReg_Training-Free_3D_Point_Cloud_Registration_by_Multi-View-Consistent_Geometry-to-Image_Generation_CVPR_2026_paper.html)] \[**`pc.`**] \[**`dep.`**]
+* Copy-Transform-Paste: Zero-Shot Object-Object Alignment Guided by Vision-Language and Geometric Constraints. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Gatenyo_Copy-Transform-Paste_Zero-Shot_Object-Object_Alignment_Guided_by_Vision-Language_and_Geometric_Constraints_CVPR_2026_paper.html)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 * Cross-Instance Gaussian Splatting Registration via Geometry-Aware Feature-Guided Alignment. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Amoyal_Cross-Instance_Gaussian_Splatting_Registration_via_Geometry-Aware_Feature-Guided_Alignment_CVPR_2026_paper.html)] \[**`oth.`**]
+* Depth Any Panoramas: A Foundation Model for Panoramic Depth Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Depth_Any_Panoramas_A_Foundation_Model_for_Panoramic_Depth_Estimation_CVPR_2026_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Disentangle-then-Align: Non-Iterative Hybrid Multimodal Image Registration via Cross-Scale Feature Disentanglement. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Disentangle-then-Align_Non-Iterative_Hybrid_Multimodal_Image_Registration_via_Cross-Scale_Feature_Disentanglement_CVPR_2026_paper.html)] \[**`medi.`**] \[**`dep.`**] \[**`oth.`**]
 * DualReg: Dual-Space Filtering and Reinforcement for Rigid Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DualReg_Dual-Space_Filtering_and_Reinforcement_for_Rigid_Registration_CVPR_2026_paper.html)]
 * Dynamic Stream Network for Combinatorial Explosion Problem in Deformable Medical Image Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Bi_Dynamic_Stream_Network_for_Combinatorial_Explosion_Problem_in_Deformable_Medical_CVPR_2026_paper.html)] \[**`medi.`**]
 * Efficient All-Pairs Correlation Volume Sampling for Optical Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Briedis_Efficient_All-Pairs_Correlation_Volume_Sampling_for_Optical_Flow_Estimation_CVPR_2026_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Exploring 6D Object Pose Estimation with Deformation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Exploring_6D_Object_Pose_Estimation_with_Deformation_CVPR_2026_paper.html)] \[**`pc.`**] \[**`data.`**]
+* Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Fast-FoundationStereo_Real-Time_Zero-Shot_Stereo_Matching_CVPR_2026_paper.html)] \[**`dep.`**] \[**`oth.`**]
 * Feed-forward Gaussian Registration for Head Avatar Creation and Editing. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Prinzler_Feed-forward_Gaussian_Registration_for_Head_Avatar_Creation_and_Editing_CVPR_2026_paper.html)] \[**`dep.`**]
 * Flow4DGS-SLAM: Optical Flow-Guided 4D Gaussian Splatting SLAM. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Flow4DGS-SLAM_Optical_Flow-Guided_4D_Gaussian_Splatting_SLAM_CVPR_2026_paper.html)] \[**`pc.`**] \[**`oth.`**]
 * FlowFM: Advancing Dark Optical Flow Estimation with Flow Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_FlowFM_Advancing_Dark_Optical_Flow_Estimation_with_Flow_Matching_CVPR_2026_paper.html)] \[**`oth.`**]
@@ -117,25 +142,38 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Generalized-CVO: Fast and Correspondence-Free Local Point Cloud Registration with Second Order Riemannian Optimization. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Generalized-CVO_Fast_and_Correspondence-Free_Local_Point_Cloud_Registration_with_Second_CVPR_2026_paper.html)] \[**`pc.`**]
 * GeniNav: Generative Model Driven Image-Goal Navigation via Imagination-Guided Consistency Flow Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_GeniNav_Generative_Model_Driven_Image-Goal_Navigation_via_Imagination-Guided_Consistency_Flow_CVPR_2026_paper.html)]
 * GM-R2: Generative Matching Learning for Unsupervised Geometric Representation and Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_GM-R2_Generative_Matching_Learning_for_Unsupervised_Geometric_Representation_and_Registration_CVPR_2026_paper.html)]
+* GS-ASM: 2DGS-Supervised Active Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_GS-ASM_2DGS-Supervised_Active_Stereo_Matching_CVPR_2026_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * LAOF: Robust Latent Action Learning with Optical Flow Constraints. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Bu_LAOF_Robust_Latent_Action_Learning_with_Optical_Flow_Constraints_CVPR_2026_paper.html)] \[**`dep.`**] \[**`oth.`**]
 * Learning Diffeomorphism for Medical Image Registration with Time-Embedded Architectures Using Semigroup Regularization. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Matinkia_Learning_Diffeomorphism_for_Medical_Image_Registration_with_Time-Embedded_Architectures_Using_CVPR_2026_paper.html)] \[**`medi.`**]
+* Lite Any Stereo: Efficient Zero-Shot Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_Lite_Any_Stereo_Efficient_Zero-Shot_Stereo_Matching_CVPR_2026_paper.html)] \[**`dep.`**] \[**`oth.`**]
 * Match-and-Fuse: Consistent Generation from Unstructured Image Sets. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Feingold_Match-and-Fuse_Consistent_Generation_from_Unstructured_Image_Sets_CVPR_2026_paper.html)]
 * MHopReg: Efficient Hierarchical Multi-Hop Graph Search for Point Cloud Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.html)] \[**`pc.`**]
 * MorphSeek: Fine-grained Latent Representation-Level Policy Optimization for Deformable Image Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MorphSeek_Fine-grained_Latent_Representation-Level_Policy_Optimization_for_Deformable_Image_Registration_CVPR_2026_paper.html)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
+* MOSAIC-GS: Monocular Scene Reconstruction via Advanced Initialization for Complex Dynamic Environments. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Morkva_MOSAIC-GS_Monocular_Scene_Reconstruction_via_Advanced_Initialization_for_Complex_Dynamic_CVPR_2026_paper.html)] \[**`oth.`**]
+* OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_OneOcc_Semantic_Occupancy_Prediction_for_Legged_Robots_with_a_Single_CVPR_2026_paper.html)] \[**`medi.`**] \[**`pc.`**] \[**`oth.`**]
 * Optical Flow Matching: Reframing Optical Flow as Continuous Transport Dynamics. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Optical_Flow_Matching_Reframing_Optical_Flow_as_Continuous_Transport_Dynamics_CVPR_2026_paper.html)] \[**`oth.`**]
+* Pano360: Perspective to Panoramic Vision with Geometric Consistency. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Pano360_Perspective_to_Panoramic_Vision_with_Geometric_Consistency_CVPR_2026_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * PiLoT: Neural Pixel-to-3D Registration for UAV-based Ego and Target Geo-localization. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_PiLoT_Neural_Pixel-to-3D_Registration_for_UAV-based_Ego_and_Target_Geo-localization_CVPR_2026_paper.html)] \[[CODE](https://github.com/Choyaa/PiLoT)] \[**`rs.`**] \[**`pc.`**] \[**`data.`**]
+* Pip-Stereo: Progressive Iterations Pruner for Iterative Optimization based Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_Pip-Stereo_Progressive_Iterations_Pruner_for_Iterative_Optimization_based_Stereo_Matching_CVPR_2026_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* PointCNN++: Performant Convolution on Native Points. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PointCNN_Performant_Convolution_on_Native_Points_CVPR_2026_paper.html)] \[**`pc.`**]
+* PromptStereo: Zero-Shot Stereo Matching via Structure and Motion Prompts. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PromptStereo_Zero-Shot_Stereo_Matching_via_Structure_and_Motion_Prompts_CVPR_2026_paper.html)] \[**`dep.`**] \[**`oth.`**]
 * ReFlow: Self-correction Motion Learning for Dynamic Scene Reconstruction. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_ReFlow_Self-correction_Motion_Learning_for_Dynamic_Scene_Reconstruction_CVPR_2026_paper.html)] \[**`oth.`**]
 * Registration-Free Learnable Multi-View Capture of Faces in Dense Semantic Correspondence. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Filntisis_Registration-Free_Learnable_Multi-View_Capture_of_Faces_in_Dense_Semantic_Correspondence_CVPR_2026_paper.html)] \[**`dep.`**]
 * Rethinking 2D-3D Registration: A Novel Network for High-Value Zone Selection and Representation Consistency Alignment. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Rethinking_2D-3D_Registration_A_Novel_Network_for_High-Value_Zone_Selection_CVPR_2026_paper.html)] \[**`pc.`**]
+* Revisiting Model Stitching In the Foundation Model Era. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_Revisiting_Model_Stitching_In_the_Foundation_Model_Era_CVPR_2026_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Stitch-a-Demo: Creating Video Demonstrations from Multistep Descriptions. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Stitch-a-Demo_Creating_Video_Demonstrations_from_Multistep_Descriptions_CVPR_2026_paper.html)] \[**`oth.`**]
 * STiTch: Semantic Transition and Transportation in Collaboration for Training-Free Zero-Shot Composed Image Retrieval. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Li_STiTch_Semantic_Transition_and_Transportation_in_Collaboration_for_Training-Free_Zero-Shot_CVPR_2026_paper.html)] \[**`dep.`**] \[**`oth.`**]
 * SuP: Sub-cloud Driven Point Cloud Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Fung_SuP_Sub-cloud_Driven_Point_Cloud_Registration_CVPR_2026_paper.html)] \[**`pc.`**]
+* TextFM: Robust Semi-dense Feature Matching with Language Guidance. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_TextFM_Robust_Semi-dense_Feature_Matching_with_Language_Guidance_CVPR_2026_paper.html)] \[**`data.`**] \[**`dep.`**]
 * U2Flow: Uncertainty-Aware Unsupervised Optical Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_U2Flow_Uncertainty-Aware_Unsupervised_Optical_Flow_Estimation_CVPR_2026_paper.html)] \[**`oth.`**]
+* What Makes Good Synthetic Training Data for Zero-Shot Stereo Matching?. \[[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_What_Makes_Good_Synthetic_Training_Data_for_Zero-Shot_Stereo_Matching_CVPR_2026_paper.html)] \[**`data.`**] \[**`oth.`**]
 
 ### ECCV
 
+* RBE-Flow: Recurrent Bayesian Estimation on Feature Manifolds for Cross-Modal Registration. \[[PUB](https://doi.org/10.1007/978-3-032-37242-0_18)] \[[CODE](https://github.com/NEU-Liuxuecong/RBE-Flow) ⭐ 10 | 🐛 2 | 🌐 Python | 📅 2026-09-09] \[**`rs.`**] \[**`dep.`**]
 * AdaBridge-SR: Adaptive Bridge Matching for Real-World Image Super-Resolution. \[[PUB](https://doi.org/10.1007/978-3-032-37461-5_33)] \[**`nat.`**]
 * AnyMatch: Supercharging Universal Multi-modal Image Matching with Large-Scale Single-View Images. \[[PUB](https://doi.org/10.1007/978-3-032-37718-0_12)] \[**`nat.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* BLASt3R : Bundle Adjustment of Any Image Set with Multi-view Matching and Monocular priors. \[[PUB](https://doi.org/10.1007/978-3-032-37086-0_34)]
 * CasaMaestro: Multi-view Panoramas for House-Scale 3D Reconstruction. \[[PUB](https://doi.org/10.1007/978-3-032-37252-9_12)] \[**`pc.`**]
 * DiTailed: Ensuring Visual Object Consistency in Text-Image-to-Image Flow Matching Models. \[[PUB](https://doi.org/10.1007/978-3-032-37041-9_29)] \[**`data.`**]
 * Ex-Sim(3)-Reg: 2D-3D Correspondence Pruning via Extended Sim(3) Registration. \[[PUB](https://doi.org/10.1007/978-3-032-37261-1_33)] \[**`dep.`**]
@@ -146,6 +184,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Foundation-Guided Representation Alignment for Multimodal Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-37435-6_28)] \[**`medi.`**]
 * FreeFlow: A Bias-Free Hierarchical Transformer for Optical Flow Estimation. \[[PUB](https://doi.org/10.1007/978-3-032-37132-4_11)] \[**`dep.`**] \[**`oth.`**]
 * GraphCPD: Coherent Point Drift for Point Cloud Registration via Graph Signal Processing. \[[PUB](https://doi.org/10.1007/978-3-032-37602-2_23)] \[**`pc.`**]
+* Graph-GSReg: Leveraging 3D Scene Graphs for Gaussian Splatting Registration. \[[PUB](https://doi.org/10.1007/978-3-032-37135-5_26)]
 * MegaFlow: Zero-Shot Large Displacement Optical Flow. \[[PUB](https://doi.org/10.1007/978-3-032-37321-2_19)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * OCA: ODE-Driven Cross-Attention for Image-to-Point-Cloud Registration. \[[PUB](https://doi.org/10.1007/978-3-032-37718-0_16)] \[**`data.`**] \[**`dep.`**]
 * On the Real-World Generalisability of Optical Flow Models. \[[PUB](https://doi.org/10.1007/978-3-032-36839-3_20)] \[**`data.`**] \[**`oth.`**]
@@ -156,6 +195,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Register Any Point: Scaling 3D Point Cloud Registration by Flow Matching. \[[PUB](https://doi.org/10.1007/978-3-032-37369-4_2)] \[**`pc.`**]
 * Revisiting Avatar-as-Image: High-Fidelity Registration is All You Need. \[[PUB](https://doi.org/10.1007/978-3-032-37627-5_6)] \[**`pc.`**] \[**`dep.`**]
 * RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing. \[[PUB](https://doi.org/10.1007/978-3-032-37026-6_22)] \[**`nat.`**]
+* SHReg: Strictly Rotation-Equivariant Point Cloud Registration via Spherical Harmonics. \[[PUB](https://doi.org/10.1007/978-3-032-37138-6_19)] \[**`pc.`**] \[**`dep.`**]
 * SLAIR: Structured Latent Flow Matching for All-in-One Image Restoration. \[[PUB](https://doi.org/10.1007/978-3-032-37517-9_3)]
 * Stitched Embeddings: A Unified Latent Space for 3D Garments and 2D Patterns. \[[PUB](https://doi.org/10.1007/978-3-032-37041-9_13)]
 * Structured SIR: Efficient and Expressive Importance-Weighted Inference for High-Dimensional Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-37095-2_18)] \[**`medi.`**]
@@ -169,13 +209,22 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### ICLR
 
-* WAFT: Warping-Alone Field Transforms for Optical Flow. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ff2853ed92a6e6983ecccd9c922a42d2-Abstract-Conference.html)] \[[CODE](https://github.com/princeton-vl/WAFT) ⭐ 295 | 🐛 5 | 🌐 Python | 📅 2026-03-26] \[**`oth.`**]
-* SenseFlow: Scaling Distribution Matching for Flow-based Text-to-Image Distillation. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/94a98f4338b6e5fba81344f961bac8e5-Abstract-Conference.html)] \[[CODE](https://github.com/XingtongGe/SenseFlow) ⭐ 119 | 🐛 4 | 🌐 Python | 📅 2026-03-14] \[**`data.`**] \[**`dep.`**]
+* WAFT: Warping-Alone Field Transforms for Optical Flow. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ff2853ed92a6e6983ecccd9c922a42d2-Abstract-Conference.html)] \[[CODE](https://github.com/princeton-vl/WAFT) ⭐ 297 | 🐛 5 | 🌐 Python | 📅 2026-03-26] \[**`oth.`**]
+* MOSAIC: Multi-Subject Personalized Generation via Correspondence-Aware Alignment and Disentanglement. \[[PUB](https://openreview.net/pdf?id=7AH0y1OtnC)] \[[CODE](https://github.com/bytedance-fanqie-ai/MOSAIC) ⭐ 198 | 🐛 6 | 🌐 Python | 📅 2026-03-09] \[**`data.`**] \[**`oth.`**]
+* SenseFlow: Scaling Distribution Matching for Flow-based Text-to-Image Distillation. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/94a98f4338b6e5fba81344f961bac8e5-Abstract-Conference.html)] \[[CODE](https://github.com/XingtongGe/SenseFlow) ⭐ 120 | 🐛 4 | 🌐 Python | 📅 2026-03-14] \[**`data.`**] \[**`dep.`**]
+* Generative View Stitching. \[[PUB](https://openreview.net/pdf?id=fpQpQbFPCU)] \[[CODE](https://github.com/andrewsonga/generative_view_stitching) ⭐ 111 | 🐛 0 | 🌐 Python | 📅 2025-11-07] \[**`dep.`**] \[**`oth.`**]
+* Nef-Net v2: Adapting Electrocardio Panorama in the wild. \[[PUB](https://openreview.net/pdf?id=JzZhhhxniR)] \[[CODE](https://github.com/HKUSTGZ-ML4Health-Lab/NEFNET-v2) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2026-11-16] \[**`medi.`**] \[**`data.`**] \[**`oth.`**]
 * Functional MRI Time Series Generation via Wavelet-Based Image Transform and Spectral Flow Matching for Brain Disorder Identification. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad9804eed175610302917a0c21ab9b52-Abstract-Conference.html)] \[[CODE](https://github.com/htew0001/DSFM.git) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2026-05-31] \[**`medi.`**]
 * A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c242f2b7f60d8c685b6481939330e241-Abstract-Conference.html)] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 * ARFlow: Auto-regressive Optical Flow Estimation for Arbitrary-Length Videos via Progressive Next-Frame Forecasting. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d3408794e41dd23e34634344d662f5e9-Abstract-Conference.html)] \[**`oth.`**]
+* Beyond Uniformity: Regularizing Implicit Neural Representations through a Lipschitz Lens. \[[PUB](https://openreview.net/pdf?id=REEdaR0zqj)] \[**`medi.`**] \[**`dep.`**]
+* Bures-Wasserstein Flow Matching for Graph Generation. \[[PUB](https://openreview.net/pdf?id=5Bl5qf3fON)]
 * Credit-Budgeted ICPC-Style Coding: When Agents Must Pay for Every Decision. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8bd5148caced2d73cea7b6961a874a49-Abstract-Conference.html)] \[**`data.`**]
 * DeepFRC: An End-to-End Deep Learning Model for Functional Registration and Classification. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/204810b414d4971c4bfccf7eb3422ecc-Abstract-Conference.html)] \[**`dep.`**]
+* FlowAD: Ego-Scene Interactive Modeling for Autonomous Driving. \[[PUB](https://openreview.net/pdf?id=m4JpoJRgAr)] \[**`dep.`**] \[**`oth.`**]
+* HDR-NSFF: High Dynamic Range Neural Scene Flow Fields. \[[PUB](https://openreview.net/pdf?id=MoRmmDiKAo)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* KLAS: Using Similarity to Stitch Neural Networks for Improved Accuracy-Efficiency Tradeoffs. \[[PUB](https://openreview.net/pdf?id=iTaQmRWa7Y)] \[**`dep.`**] \[**`oth.`**]
+* Loc$^{2}$: Interpretable Cross-View Localization via Depth-Lifted Local Feature Matching. \[[PUB](https://openreview.net/pdf?id=2ciXKn2UlS)] \[**`rs.`**] \[**`pc.`**] \[**`dep.`**]
 * Multimodal Aligned Semantic Knowledge for Unpaired Image-text Matching. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e48fa1c4f08fd1ae35d5df8352c3106d-Abstract-Conference.html)]
 * Purrception: Variational Flow Matching for Vector-Quantized Image Generation. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9d8cf1247786d6dfeefeeb53b8b5f6d7-Abstract-Conference.html)]
 * RayI2P: Learning Rays for Image-to-Point Cloud Registration. \[[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/49f42aafbcce59b2665640cb9f3d794f-Abstract-Conference.html)] \[**`pc.`**]
@@ -186,20 +235,41 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### AAAI
 
+* Graph-Conditional Flow Matching for Relational Data Generation. \[[PUB](https://doi.org/10.1609/aaai.v40i30.39712)] \[[CODE](https://github.com/DavideScassola/graph-conditional-flow-matching) ⭐ 9 | 🐛 1 | 🌐 Python | 📅 2025-05-21] \[**`data.`**] \[**`dep.`**]
 * Adaptive Agent Selection and Interaction Network for Image-to-Point Cloud Registration. \[[PUB](https://doi.org/10.1609/aaai.v40i5.37329)]
 * AerialFusion: Co-Motion-Driven Unified Registration and Fusion on Multi-modal Data Streams from Aerial View. \[[PUB](https://doi.org/10.1609/aaai.v40i10.37810)]
+* A Hybrid Space Model for Misaligned Multi-modality Image Fusion. \[[PUB](https://doi.org/10.1609/aaai.v40i13.38078)] \[**`dep.`**]
 * Ambiguity-aware Truncated Flow Matching for Ambiguous Medical Image Segmentation. \[[PUB](https://doi.org/10.1609/aaai.v40i8.37532)]
 * BAT: Learning Event-based Optical Flow with Bidirectional Adaptive Temporal Correlation. \[[PUB](https://doi.org/10.1609/aaai.v40i13.38100)]
+* Cheating Stereo Matching in Full-Scale: Physical Adversarial Attack Against Binocular Depth Estimation in Autonomous Driving. \[[PUB](https://doi.org/10.1609/aaai.v40i16.38320)] \[**`dep.`**] \[**`oth.`**]
+* Class-Partitioned VQ-VAE and Latent Flow Matching for Point Cloud Scene Generation. \[[PUB](https://doi.org/10.1609/aaai.v40i5.37352)] \[**`pc.`**] \[**`dep.`**]
+* Collaborative Feature Matching with Progressive Correspondence Learning. \[[PUB](https://doi.org/10.1609/aaai.v40i9.37669)] \[**`dep.`**]
+* Deformable Polygonal Flow Matching with Informed Priors and Hierarchical Graph Constraints. \[[PUB](https://doi.org/10.1609/aaai.v40i26.39287)]
 * DFMN: A Dual-feet Matching Network with Hybrid Transformer-based Feature Extractor for Unsupervised Deformable Medical Image Registration. \[[PUB](https://doi.org/10.1609/aaai.v40i8.37559)]
 * FlowAnyTime: Efficient Fine-tuning with Intra-Inter Frame Distillation for All-Weather Optical Flow Estimation. \[[PUB](https://doi.org/10.1609/aaai.v40i13.38019)]
+* Generalized Geometry Encoding Volume for Real-time Stereo Matching. \[[PUB](https://doi.org/10.1609/aaai.v40i9.37654)] \[**`dep.`**] \[**`oth.`**]
+* Geometry-Aware Stereo Matching via Monocular Disparity Distribution Prior and Gradient Enhancement. \[[PUB](https://doi.org/10.1609/aaai.v40i15.38253)] \[**`oth.`**]
 * Graph Flow Matching: Enhancing Image Generation with Neighbor-Aware Flow Fields. \[[PUB](https://doi.org/10.1609/aaai.v40i30.39741)]
 * Intra-Image Mining and Symmetric Maximum Concept Matching for Few Shot Out-of-Distribution Detection. \[[PUB](https://doi.org/10.1609/aaai.v40i4.37280)] \[**`data.`**]
+* LUDO: Low-Latency Understanding of Deformable Objects Using Point Cloud Occupancy Functions (Abstract Reprint). \[[PUB](https://doi.org/10.1609/aaai.v40i47.41384)] \[**`medi.`**] \[**`pc.`**]
+* Matching Policy Design for Gig Platforms with "Priority" Features. \[[PUB](https://doi.org/10.1609/aaai.v40i43.40969)]
 * MCI-Net: A Robust Multi-Domain Context Integration Network for Point Cloud Registration. \[[PUB](https://doi.org/10.1609/aaai.v40i28.39531)]
+* MosaicDoc: A Large-Scale Bilingual Benchmark for Visually Rich Document Understanding. \[[PUB](https://doi.org/10.1609/aaai.v40i4.37282)] \[**`data.`**] \[**`dep.`**]
+* Neural Graph Navigation for Intelligent Subgraph Matching. \[[PUB](https://doi.org/10.1609/aaai.v40i19.38654)] \[**`data.`**] \[**`oth.`**]
+* Physically-Informed Flow Matching with Graph Neural Networks for Complex Fluid Dynamics. \[[PUB](https://doi.org/10.1609/aaai.v40i2.37072)] \[**`dep.`**] \[**`oth.`**]
 * PMPGuard: Catching Pseudo-Matched Pairs in Remote Sensing Image-Text Retrieval. \[[PUB](https://doi.org/10.1609/aaai.v40i10.37767)] \[**`rs.`**] \[**`data.`**] \[**`dep.`**]
+* RaLiFlow: Scene Flow Estimation with 4D Radar and LiDAR Point Clouds. \[[PUB](https://doi.org/10.1609/aaai.v40i5.37404)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * RAW-Flow: Advancing RGB-to-RAW Image Reconstruction with Deterministic Latent Flow Matching. \[[PUB](https://doi.org/10.1609/aaai.v40i9.37682)]
+* Repetition Makes Perfect: Recurrent Graph Neural Networks Match Message Passing Limit. \[[PUB](https://doi.org/10.1609/aaai.v40i30.39707)] \[**`dep.`**]
+* SE360: Semantic Edit in 360° Panoramas via Hierarchical Data Construction. \[[PUB](https://doi.org/10.1609/aaai.v40i16.38356)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* SGAT: Learning Feature Matching with Singularity-enhanced Graph Attention Network. \[[PUB](https://doi.org/10.1609/aaai.v40i15.38294)] \[**`dep.`**] \[**`oth.`**]
 * SGPFeat: Semantic and Geometric Priors for Multi-modal Image Matching. \[[PUB](https://doi.org/10.1609/aaai.v40i5.37355)]
 * SOMA: Feature Gradient Enhanced Affine-Flow Matching for SAR-Optical Registration. \[[PUB](https://doi.org/10.1609/aaai.v40i12.37939)]
 * Symmetrical Flow Matching: Unified Image Generation, Segmentation, and Classification with Score-Based Generative Models. \[[PUB](https://doi.org/10.1609/aaai.v40i4.37236)]
+
+### IJCAI
+
+* Similarity-Guided Structural Matching Learning for Graph Dataset Condensation. \[[PUB](https://doi.org/10.24963/ijcai.2026/597)] \[**`data.`**] \[**`dep.`**]
 
 ### TPAMI
 
@@ -207,7 +277,10 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * BEVTrack: Multi-View Multi-Human Registration and Tracking in the Bird's Eye View. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3647707)]
 * ColorPCR++: Unleash the Power of Color for Point Cloud Registration Using Hypergraph Computation. \[[PUB](https://doi.org/10.1109/TPAMI.2026.3694889)] \[**`pc.`**]
 * Consistency-Aware Spot-Guided Transformer for Accurate and Versatile Point Cloud Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2026.3653989)]
+* DifFlow3D: Hierarchical Diffusion Models for Uncertainty-Aware 3D Scene Flow Estimation. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3629570)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Digging Into Monocular Texture-Scale Feature Fusion for Optical Flow and Optical Expansion Estimation. \[[PUB](https://doi.org/10.1109/TPAMI.2026.3725402)] \[**`oth.`**]
 * Distribution-to-Points Matching for Image Text Retrieval. \[[PUB](https://doi.org/10.1109/TPAMI.2026.3664613)] \[**`dep.`**]
+* Efficient Nearest Neighbor Search Using Dynamic Programming. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3610211)] \[**`pc.`**]
 * Equivariant Bayesian Hyperspectral Imaging via Mosaiced and PAN Image Fusion. \[[PUB](https://doi.org/10.1109/TPAMI.2026.3682543)] \[**`rs.`**] \[**`data.`**] \[**`dep.`**]
 * Iterative Differential Entropy Minimization (IDEM) Method for Fine Rigid Pairwise 3D Point Cloud Registration: A Focus on the Metric. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3647835)] \[**`pc.`**]
 * Joint Sparse Optical Flow Estimation and Keypoint Detection via Dual-task Imperative Learning. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3627192)]
@@ -216,12 +289,19 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * PAVM: Progressive and Adaptive Variance Minimization Algorithm for Robust Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3625992)] \[**`pc.`**]
 * Single Voter Spreading for Efficient Correspondence Grouping and 3D Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3609474)]
 * Spike Camera Optical Flow Estimation Based on Continuous Spike Streams. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3649050)] \[**`oth.`**]
+* Stitching Misaligned Multi-Spectral Images by Versatile Transformation: A Streamlined Solution and Applications. \[[PUB](https://doi.org/10.1109/TPAMI.2026.3719795)] \[**`dep.`**] \[**`oth.`**]
+* Structural Similarity in Deep Features: Unified Image Quality Assessment Robust to Geometrically Disparate Reference. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3627285)]
+* Temporal Stereo Matching From Event Cameras via Joint Learning With Stereoscopic Flow. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3645734)] \[**`oth.`**]
+* Toward Free-Form Local Feature Matching. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3614652)]
+* Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups. \[[PUB](https://doi.org/10.1109/TPAMI.2026.3722524)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 
 ### IJCV
 
-* Vector-Symbolic Architecture for Event-Based Optical Flow. \[[PUB](https://doi.org/10.1007/s11263-026-02951-8)] \[[CODE](https://github.com/youhongzhi/VSA_For_EventOpticalFlow) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-10-16] \[**`dep.`**] \[**`oth.`**]
+* Vector-Symbolic Architecture for Event-Based Optical Flow. \[[PUB](https://doi.org/10.1007/s11263-026-02951-8)] \[[CODE](https://github.com/youhongzhi/VSA_For_EventOpticalFlow) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2026-10-16] \[**`dep.`**] \[**`oth.`**]
+* Cross3DReg: A Real-world Cross-source Point Cloud Registration Benchmark. \[[PUB](https://doi.org/10.1007/s11263-026-03095-5)] \[**`pc.`**] \[**`data.`**]
 * CylindFormer: Image-to-Point Cloud Registration with Cylindrical Transformer. \[[PUB](https://doi.org/10.1007/s11263-026-02747-w)]
 * Deep Learning-Based Point Cloud Registration: A Comprehensive Survey and Taxonomy. \[[PUB](https://doi.org/10.1007/s11263-025-02723-w)]
+* DiffPano++: Scalable and Consistent Multi-View Panorama Generation with Spherical Epipolar-Aware Diffusion. \[[PUB](https://doi.org/10.1007/s11263-026-02758-7)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * ICPE-FAS: Instance and Category Prompts Engineering for Generalizable Face Anti-Spoofing. \[[PUB](https://doi.org/10.1007/s11263-026-02888-y)]
 * IterRF: Iterative and Interpretable Mutual Enhancement for Joint Multi-Modal Image Registration and Fusion. \[[PUB](https://doi.org/10.1007/s11263-026-03043-3)]
 * Robust Partial-to-Partial Point Cloud Registration with Overlapping Mask Learning. \[[PUB](https://doi.org/10.1007/s11263-026-02772-9)] \[**`pc.`**]
@@ -229,8 +309,8 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 ### TMI
 
 * Biomechanics-Informed Non-Rigid Medical Image Registration With Elasticity Theories. \[[PUB](https://doi.org/10.1109/TMI.2026.3665279)] \[[CODE](https://github.com/ZheMin-1992/Registration_PINNs) ⭐ 13 | 🐛 2 | 🌐 Python | 📅 2023-04-21] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
-* A 3-D Cross-Modal Keypoint Descriptor for MR-US Matching and Registration. \[[PUB](https://doi.org/10.1109/TMI.2026.3680352)] \[[CODE](https://github.com/morozovdd/CrossKEY) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2026-04-12] \[**`medi.`**] \[**`data.`**]
-* Adaptive Conditional Contrast-Agnostic Deformable Image Registration With Uncertainty Estimation. \[[PUB](https://doi.org/10.1109/TMI.2026.3652830)] \[[CODE](https://github.com/Yinsong0510/AC-CAR) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2026-04-08] \[**`medi.`**] \[**`dep.`**] \[**`oth.`**]
+* A 3-D Cross-Modal Keypoint Descriptor for MR-US Matching and Registration. \[[PUB](https://doi.org/10.1109/TMI.2026.3680352)] \[[CODE](https://github.com/morozovdd/CrossKEY) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2026-12-22] \[**`medi.`**] \[**`data.`**]
+* Adaptive Conditional Contrast-Agnostic Deformable Image Registration With Uncertainty Estimation. \[[PUB](https://doi.org/10.1109/TMI.2026.3652830)] \[[CODE](https://github.com/Yinsong0510/AC-CAR) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2026-04-08] \[**`medi.`**] \[**`dep.`**] \[**`oth.`**]
 * CASHNet: Context-Aware Semantics-Driven Hierarchical Network for Hybrid Diffeomorphic CT-CBCT Image Registration. \[[PUB](https://doi.org/10.1109/TMI.2025.3607700)] \[[CODE](https://github.com/xiaorugao999/CASHNet) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2025-10-15]
 * CIM-VTP: Correlation-Guided Image Modeling With Visual-Textual Task Prompt for Universal Medical Image Registration. \[[PUB](https://doi.org/10.1109/TMI.2026.3690772)] \[[CODE](https://github.com/xiehousheng/CIM-VTP) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-06-01] \[**`medi.`**] \[**`dep.`**]
 * Overlap-Aware Online-Adaptive Non-Rigid Registration of Intraoperative Tissue in Minimally Invasive Surgery. \[[PUB](https://doi.org/10.1109/TMI.2025.3620746)] \[[CODE](https://github.com/AIGCer0807/OANRM) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2025-10-22] \[**`medi.`**]
@@ -247,10 +327,10 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 * DVAP-Reg: Dual-view anatomical prior-driven cross-dimensional registration for spinal surgery navigation. \[[PUB](https://doi.org/10.1016/j.media.2025.103930)] \[[CODE](https://github.com/TMMU-KLPOP/DVAP-Reg) ⭐ 6 | 🐛 1 | 📅 2025-12-15]
 * ARDMR: Adaptive recursive inference and representation disentanglement for multimodal large deformation registration. \[[PUB](https://doi.org/10.1016/j.media.2025.103844)] \[[CODE](https://github.com/ybby2020/ARDMR_MIA) ⭐ 4 | 🐛 2 | 🌐 Python | 📅 2025-08-26]
-* BIASNet: A bidirectional feature alignment and semantics-guided network for weakly-supervised medical image registration. \[[PUB](https://doi.org/10.1016/j.media.2025.103913)] \[[CODE](https://github.com/xiehousheng/BIASNet) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2025-12-21]
+* BIASNet: A bidirectional feature alignment and semantics-guided network for weakly-supervised medical image registration. \[[PUB](https://doi.org/10.1016/j.media.2025.103913)] \[[CODE](https://github.com/xiehousheng/BIASNet) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-12-21]
+* Deformable image registration for self-supervised cardiac phase detection in cardiac magnetic resonance images of patients with various diseases. \[[PUB](https://doi.org/10.1016/j.media.2026.104142)] \[[CODE](https://github.com/Cardio-AI/cmr-multi-view-phase-detection.git) ⭐ 2 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-08-11] \[**`medi.`**] \[**`dep.`**]
 * Unsupervised multimodal surface registration with geometric deep learning. \[[PUB](https://doi.org/10.1016/j.media.2025.103821)] \[[CODE](https://github.com/mohamedasuliman/GeoMorph) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2023-09-17]
 * UTMorph: A hybrid CNN-transformer network for weakly-supervised multimodal image registration in biopsy puncture. \[[PUB](https://doi.org/10.1016/j.media.2026.103938)] \[[CODE](https://github.com/Prps7/UTMorph) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2026-01-25]
-* Deformable image registration for self-supervised cardiac phase detection in cardiac magnetic resonance images of patients with various diseases. \[[PUB](https://doi.org/10.1016/j.media.2026.104142)] \[[CODE](https://github.com/Cardio-AI/cmr-multi-view-phase-detection.git) ⭐ 1 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-08-11] \[**`medi.`**] \[**`dep.`**]
 * GAGM: Geometry-aware graph matching framework for weakly supervised gyral hinge correspondence. \[[PUB](https://doi.org/10.1016/j.media.2025.103820)] \[[CODE](https://github.com/ZhibinHe/GAGM) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-09-29]
 * Beyond the LUMIR challenge: The pathway to foundational registration models. \[[PUB](https://doi.org/10.1016/j.media.2026.104175)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * BundleWarp: Enhancing white matter tractometry and morphometry with precise neuronal mapping using streamline-based nonlinear registration. \[[PUB](https://doi.org/10.1016/j.media.2026.104114)]
@@ -275,8 +355,18 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### MICCAI
 
+* LinGuinE: Longitudinal Guidance Estimation for Volumetric Tumour Segmentation. \[[PUB](https://doi.org/10.1007/978-3-032-38082-1_29)] \[[CODE](https://github.com/n-e-garibli/LinGuinE) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2026-11-09] \[**`medi.`**]
+* Test-Time Adaptation in Optical Coherence Tomography Using Trajectory-Aligned Time-Independent Flow. \[[PUB](https://doi.org/10.1007/978-3-032-38072-2_52)] \[[CODE](https://github.com/Veit21/tta-flow) ⭐ 2 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-06-23] \[**`medi.`**]
+* Cross-domain Controllable Generation Enables Zero-shot Fundus Image Analysis. \[[PUB](https://doi.org/10.1007/978-3-032-38072-2_11)] \[[CODE](https://github.com/kaiwenli325/UniVessel) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2026-11-27] \[**`medi.`**]
+* Interpretable Local-to-Global Estimation of Brain Aging Speed From Morphological Changes Using Longitudinal Structural MRI Data. \[[PUB](https://doi.org/10.1007/978-3-032-38172-9_31)] \[[CODE](https://github.com/Kateridge/MorphologyAgingSpeed) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-09-29] \[**`medi.`**] \[**`oth.`**]
+* Learning Prototypes for Unsupervised Joint Generation of Conditional Templates and Atlases. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_21)] \[[CODE](https://github.com/LSYLAB/LatentAtlas) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-05-20] \[**`medi.`**]
+* Efficient Conformal Volumetry for Template-Based Segmentation. \[[PUB](https://doi.org/10.1007/978-3-032-38085-2_17)] \[[CODE](https://github.com/matthewyccheung/convolt) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-03-23] \[**`medi.`**] \[**`dep.`**] \[**`oth.`**]
+* KiMoCo-Net: Dual-Domain Learning for MRI Motion Artifact Correction. \[[PUB](https://doi.org/10.1007/978-3-032-38179-8_23)] \[[CODE](https://github.com/marina513/Prior-Mixer-KiMoCoNet) ⭐ 0 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-06-22] \[**`medi.`**] \[**`dep.`**]
+* Non-linear INR-Based Motion Modeling for 4D Radiotherapy. \[[PUB](https://doi.org/10.1007/978-3-032-38236-8_27)] \[[CODE](https://github.com/IPMI-ICNS-UKE/INR-Motion-Modeling) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-09-27] \[**`medi.`**] \[**`data.`**]
+* All-in-One Augmented Reality Guided Head and Neck Tumor Resection. \[[PUB](https://doi.org/10.1007/978-3-032-38236-8_3)] \[**`medi.`**] \[**`pc.`**]
 * Angio-Stitch: An Unsupervised Coarse-to-Fine Framework for Sequential Stitching of Confocal Laser Endomicroscopy Images. \[[PUB](https://doi.org/10.1007/978-3-032-38470-6_36)] \[**`medi.`**] \[**`oth.`**]
 * DreamReg: Belief-Driven World Model for 2D-3D Ultrasound Registration. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_4)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
+* Dual-Registration Reciprocal Super-Resolution for Prior-Guided Real-Time 4D-MRI. \[[PUB](https://doi.org/10.1007/978-3-032-38179-8_13)] \[**`medi.`**]
 * End2Reg: Learning Task-Specific Segmentation for Markerless Registration in Spine Surgery. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_7)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
 * FlowReg: Reconstruction-Guided Flow Matching for Universal Spinal CT/X-Ray Registration. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_8)] \[**`medi.`**]
 * FSE-Reg: Enhancing 3D Deformable Registration with Frozen Large-Scale Pre-trained Segmentation Encoders. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_9)] \[**`medi.`**] \[**`dep.`**]
@@ -294,11 +384,15 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Optimal Steps for Fast Diffeomorphic Shape Registration. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_25)] \[**`medi.`**]
 * PathoMamba: Piecewise-Diffeomorphic Registration via Stiffness-Modulated State Space Dynamics. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_26)] \[**`medi.`**]
 * Really Need Recursion? Revisiting One-Pass Registration with Multi-Level Multi-Space Contextual Guidance. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_27)] \[**`medi.`**]
+* SAMoCo: A Learning-Initialized and Physics-Refined Framework for Sampling-Agnostic Motion Correction in MRI. \[[PUB](https://doi.org/10.1007/978-3-032-38179-8_47)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
 * Set-Based Groupwise Registration for Variable-Length, Variable-Contrast Cardiac MRI. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_28)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Shape-Aware Registration Without Pretraining: CT-Ultrasound Bone Surface Alignment via Instance-Level Shape Completion. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_29)] \[**`medi.`**]
 * SPEAR: Error-Guided Sparse Refinement for Scalable Deformable Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_30)] \[**`medi.`**]
+* SPHARM-Mamba: Rotation-Invariant Multiscale Modeling for Brain Age Prediction. \[[PUB](https://doi.org/10.1007/978-3-032-38239-9_53)] \[[CODE](https://github.com/Shape-Lab/SPHARM-Mamba)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
 * SwallowReg: SAM-Assisted Deformable Registration with Adaptive Global-Local Features for Cine-MRI Swallowing Function Quantification. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_31)] \[**`medi.`**]
 * TG-OT: Topology-Guided CCTA-IVUS Registration via Optimal Transport Matching. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_32)] \[**`medi.`**] \[**`data.`**]
+* Uncovering Interpretable Point-Wise Image Correspondences from Deep Segmentation Features. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_35)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
+* Validation of simulation-based evaluation by inclusion of unlabeled data and meta-ablation. \[[PUB](https://doi.org/10.1007/978-3-032-38072-2_61)] \[**`medi.`**] \[**`data.`**]
 * VarDeFlow: Variational Deformation Learning with Flow Matching for Multi-organ Cross-Modality Medical Image Synthesis. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_36)] \[**`medi.`**]
 * Vis2Reg: Visibility-Aware Landmark-Free Geometric 3D-2D Registration for Liver Laparoscopy. \[[PUB](https://doi.org/10.1007/978-3-032-38186-6_37)] \[**`medi.`**] \[**`dep.`**] \[**`oth.`**]
 
@@ -313,99 +407,197 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * LADDA: Latent Diffusion-Based Domain-Adaptive Feature Disentangling for Unsupervised Multi-Modal Medical Image Registration. \[[PUB](https://doi.org/10.1109/JBHI.2025.3588511)] \[**`medi.`**] \[**`dep.`**]
 * Medical Image Privacy in Federated Learning: Segmentation-Reorganization and Sparsified Gradient Matching Attacks. \[[PUB](https://doi.org/10.1109/JBHI.2025.3593631)] \[**`medi.`**]
 
+### ACL
+
+* Beyond the Panorama: Training-Free Hierarchical Perception-Reasoning for Fine-Grained Vision in MLLMs. \[[PUB](https://aclanthology.org/2026.acl-long.1409/)] \[**`dep.`**] \[**`oth.`**]
+* JobMatchAI - An Intelligent Job Matching Platform Using Knowledge Graphs, Semantic Search and Explainable AI. \[[PUB](https://aclanthology.org/2026.acl-demo.52/)] \[**`data.`**] \[**`dep.`**]
+* PanoramaRAG: Enabling Consistent Global Topic Awareness in Graph-Based RAG. \[[PUB](https://aclanthology.org/2026.findings-acl.1998/)] \[**`dep.`**] \[**`oth.`**]
+
+### AI
+
+* Identifying heterophilic neighbors via confidence-based subgraph matching for graph neural networks. \[[PUB](https://doi.org/10.1016/j.artint.2026.104575)] \[**`dep.`**] \[**`oth.`**]
+
+### EMNLP
+
+* Weaving Visual Narratives: Agentic Image Bundle Composition Beyond Atomic Visual Matching. \[[PUB](https://aclanthology.org/2026.emnlp-main.1488/)] \[[CODE](https://github.com/LaVieEnRose365/Image-Bundle-Composition) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-09-01] \[**`data.`**] \[**`dep.`**]
+* AIM: Anchor Identity Features, Then Match for Multimodal Large Language Model Unlearning. \[[PUB](https://aclanthology.org/2026.findings-emnlp.1439/)] \[**`dep.`**]
+* Building Interpretable Feature Representations for Resume–Vacancy Matching by Distilling Production LLM Signals. \[[PUB](https://aclanthology.org/2026.emnlp-industry.71/)] \[**`dep.`**]
+* MOSAIC: A Large-Scale Multimodal Open-Course Segmentation and Alignment Corpus in Chinese. \[[PUB](https://aclanthology.org/2026.findings-emnlp.246/)] \[**`data.`**] \[**`oth.`**]
+* MosaicAudio: Multi-Teacher On-Policy Distillation for Controllable Video-to-Audio Generation. \[[PUB](https://aclanthology.org/2026.emnlp-main.1013/)] \[**`data.`**] \[**`dep.`**]
+* TechMatch: Matching Enterprise Technology Demands to Academic Resources with Graph-Augmented Retrieval. \[[PUB](https://aclanthology.org/2026.emnlp-demos.59/)] \[**`data.`**]
+
+### ICDE
+
+* Efficient Graph Matching with Pattern Reduction. \[[PUB](https://doi.org/10.1109/ICDE65706.2026.00248)] \[**`oth.`**]
+
+### INFOCOM
+
+* Risk-Guided Scheduling for Spatio-Temporal Collaborative Perception in Vehicular Networks. \[[PUB](https://doi.org/10.1109/INFOCOM59046.2026.11571711)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
+
+### ISCA
+
+* ICP: Exploiting Instruction Correlation for Prefetching Irregular Memory Accesses. \[[PUB](https://doi.org/10.1109/ISCA66397.2026.00146)] \[**`pc.`**]
+
 ### KDD
 
+* BrainNetGFM: A Graph-Based Foundation Model for Brain Network Construction Integrating Individualized Geometry and Joint Self-Supervised Learning. \[[PUB](https://doi.org/10.1145/3770855.3818988)] \[[CODE](https://github.com/BrainLabA/BrainNetGFM) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-05-29] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
+* Decoupling and Damping: Structurally-Regularized Gradient Matching for Multimodal Graph Condensation. \[[PUB](https://doi.org/10.1145/3770855.3817668)] \[[CODE](https://github.com/suni-shen/SR-GM) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-06-02] \[**`data.`**] \[**`dep.`**]
 * TS-Arena - A Live Forecast Pre-Registration Platform. \[[PUB](https://doi.org/10.1145/3770855.3817515)] \[**`data.`**] \[**`dep.`**]
+
+### SIGIR
+
+* GeoSearch: Augmenting Worldwide Geolocalization with Web-Scale Reverse Image Search and Image Matching. \[[PUB](https://doi.org/10.1145/3805712.3809936)] \[**`rs.`**] \[**`oth.`**]
 
 ### S\&P
 
 * Scalable Registration-Based Encryption from Lattices. \[[PUB](https://doi.org/10.1109/SP63933.2026.00199)]
 
+### WWW
+
+* Text-attributed Graph Condensation via Text Selection and Attribute Matching. \[[PUB](https://doi.org/10.1145/3774904.3792205)] \[[CODE](https://github.com/SundayVHan/TAGSAM) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2025-10-08] \[**`dep.`**]
+
 ## 2025
 
 ### CVPR
 
-* MINIMA: Modality Invariant Image Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Ren_MINIMA_Modality_Invariant_Image_Matching_CVPR_2025_paper.html)] \[[CODE](https://github.com/LSXI7/MINIMA) ⭐ 696 | 🐛 40 | 🌐 Python | 📅 2025-10-09]
-* DPFlow: Adaptive Optical Flow Estimation with a Dual-Pyramid Framework. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Morimitsu_DPFlow_Adaptive_Optical_Flow_Estimation_with_a_Dual-Pyramid_Framework_CVPR_2025_paper.html)] \[[CODE](https://github.com/hmorimitsu/ptlflow/tree/main/ptlflow/models/dpflow) ⭐ 562 | 🐛 0 | 🌐 Python | 📅 2026-10-31]
-* Image Over Text: Transforming Formula Recognition Evaluation with Character Detection Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Image_Over_Text_Transforming_Formula_Recognition_Evaluation_with_Character_Detection_CVPR_2025_paper.html)] \[[CODE](https://github.com/opendatalab/UniMERNet/tree/main/cdm) ⭐ 517 | 🐛 42 | 🌐 Python | 📅 2025-09-28]
-* Test-Time Domain Generalization via Universe Learning: A Multi-Graph Matching Approach for Medical Image Segmentation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Lv_Test-Time_Domain_Generalization_via_Universe_Learning_A_Multi-Graph_Matching_Approach_CVPR_2025_paper.html)] \[[CODE](https://github.com/Yore0/TTDG-MGM) ⭐ 99 | 🐛 1 | 🌐 Python | 📅 2025-06-15]
+* FoundationStereo: Zero-Shot Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Wen_FoundationStereo_Zero-Shot_Stereo_Matching_CVPR_2025_paper.html)] \[[CODE](https://github.com/NVlabs/FoundationStereo) ⭐ 3,063 | 🐛 92 | 🌐 Python | 📅 2025-12-19] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* MINIMA: Modality Invariant Image Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Ren_MINIMA_Modality_Invariant_Image_Matching_CVPR_2025_paper.html)] \[[CODE](https://github.com/LSXI7/MINIMA) ⭐ 703 | 🐛 40 | 🌐 Python | 📅 2025-10-09]
+* DPFlow: Adaptive Optical Flow Estimation with a Dual-Pyramid Framework. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Morimitsu_DPFlow_Adaptive_Optical_Flow_Estimation_with_a_Dual-Pyramid_Framework_CVPR_2025_paper.html)] \[[CODE](https://github.com/hmorimitsu/ptlflow/tree/main/ptlflow/models/dpflow) ⭐ 566 | 🐛 0 | 🌐 Python | 📅 2026-10-31]
+* Image Over Text: Transforming Formula Recognition Evaluation with Character Detection Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Image_Over_Text_Transforming_Formula_Recognition_Evaluation_with_Character_Detection_CVPR_2025_paper.html)] \[[CODE](https://github.com/opendatalab/UniMERNet/tree/main/cdm) ⭐ 520 | 🐛 40 | 🌐 Python | 📅 2025-09-28]
+* DEFOM-Stereo: Depth Foundation Model Based Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_DEFOM-Stereo_Depth_Foundation_Model_Based_Stereo_Matching_CVPR_2025_paper.html)] \[[CODE](https://github.com/insta360-research-team/defom-stereo) ⭐ 314 | 🐛 2 | 🌐 Python | 📅 2026-09-30] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Stereo Anywhere: Robust Zero-Shot Deep Stereo Matching Even Where Either Stereo or Mono Fail. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Bartolomei_Stereo_Anywhere_Robust_Zero-Shot_Deep_Stereo_Matching_Even_Where_Either_CVPR_2025_paper.html)] \[[CODE](https://github.com/bartn8/stereoanywhere) ⭐ 297 | 🐛 0 | 🌐 Python | 📅 2026-06-30] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* PanSplat: 4K Panorama Synthesis with Feed-Forward Gaussian Splatting. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_PanSplat_4K_Panorama_Synthesis_with_Feed-Forward_Gaussian_Splatting_CVPR_2025_paper.html)] \[[CODE](https://github.com/chengzhag/pansplat) ⭐ 248 | 🐛 13 | 🌐 Python | 📅 2026-04-19] \[**`oth.`**]
+* STCOcc: Sparse Spatial-Temporal Cascade Renovation for 3D Occupancy and Scene Flow Prediction. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Liao_STCOcc_Sparse_Spatial-Temporal_Cascade_Renovation_for_3D_Occupancy_and_Scene_CVPR_2025_paper.html)] \[[CODE](https://github.com/lzzzzzm/STCOcc) ⭐ 105 | 🐛 10 | 🌐 Python | 📅 2026-03-02] \[**`dep.`**] \[**`oth.`**]
+* Test-Time Domain Generalization via Universe Learning: A Multi-Graph Matching Approach for Medical Image Segmentation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Lv_Test-Time_Domain_Generalization_via_Universe_Learning_A_Multi-Graph_Matching_Approach_CVPR_2025_paper.html)] \[[CODE](https://github.com/Yore0/TTDG-MGM) ⭐ 100 | 🐛 1 | 🌐 Python | 📅 2025-06-15]
+* FG^2: Fine-Grained Cross-View Localization by Fine-Grained Feature Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Xia_FG2_Fine-Grained_Cross-View_Localization_by_Fine-Grained_Feature_Matching_CVPR_2025_paper.html)] \[[CODE](https://github.com/vita-epfl/FG2) ⭐ 68 | 🐛 1 | 🌐 Python | 📅 2026-09-16] \[**`rs.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
+* OmniSplat: Taming Feed-Forward 3D Gaussian Splatting for Omnidirectional Images with Editable Capabilities. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Lee_OmniSplat_Taming_Feed-Forward_3D_Gaussian_Splatting_for_Omnidirectional_Images_with_CVPR_2025_paper.html)] \[[CODE](https://github.com/esw0116/OmniSplat) ⭐ 50 | 🐛 1 | 🌐 Python | 📅 2025-06-06] \[**`dep.`**] \[**`oth.`**]
 * SACB-Net: Spatial-awareness Convolutions for Medical Image Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Cheng_SACB-Net_Spatial-awareness_Convolutions_for_Medical_Image_Registration_CVPR_2025_paper.html)] [CODE](https://github.com/x-xc/SACB_Net) ⭐ 46 | 🐛 1 | 🌐 Python | 📅 2025-11-07
+* DV-Matcher: Deformation-based Non-rigid Point Cloud Matching Guided by Pre-trained Visual Features. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_DV-Matcher_Deformation-based_Non-rigid_Point_Cloud_Matching_Guided_by_Pre-trained_Visual_CVPR_2025_paper.html)] \[[CODE](https://github.com/rqhuang88/DV-Matcher) ⭐ 29 | 🐛 0 | 🌐 Python | 📅 2025-09-05] \[**`pc.`**] \[**`dep.`**]
 * MultiMorph: On-demand Atlas Construction. \[[PUB](https://arxiv.org/pdf/2504.00247)] [CODE](https://github.com/mabulnaga/multimorph) ⭐ 21 | 🐛 2 | 🌐 Python | 📅 2025-06-11
-* Phoenix: A Motion-based Self-Reflection Framework for Fine-grained Robotic Action Correction. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Xia_Phoenix_A_Motion-based_Self-Reflection_Framework_for_Fine-grained_Robotic_Action_Correction_CVPR_2025_paper.html)] \[[CODE](https://github.com/GeWu-Lab/Motion-Based-Self-Reflection-Framework) ⭐ 14 | 🐛 1 | 🌐 Python | 📅 2025-04-30]
+* VoteFlow: Enforcing Local Rigidity in Self-Supervised Scene Flow. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Lin_VoteFlow_Enforcing_Local_Rigidity_in_Self-Supervised_Scene_Flow_CVPR_2025_paper.html)] \[[CODE](https://github.com/tudelft-iv/VoteFlow) ⭐ 17 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-08-27] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Phoenix: A Motion-based Self-Reflection Framework for Fine-grained Robotic Action Correction. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Xia_Phoenix_A_Motion-based_Self-Reflection_Framework_for_Fine-grained_Robotic_Action_Correction_CVPR_2025_paper.html)] \[[CODE](https://github.com/GeWu-Lab/Motion-Based-Self-Reflection-Framework) ⭐ 15 | 🐛 1 | 🌐 Python | 📅 2025-04-30]
 * Blood Flow Speed Estimation with Optical Coherence Tomography Angiography Images. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Cheng_Blood_Flow_Speed_Estimation_with_Optical_Coherence_Tomography_Angiography_Images_CVPR_2025_paper.html)] \[[CODE](https://github.com/Spritea/OCTA-Flow) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-10-26]
 * Shape and Texture: What Influences Reliable Optical Flow Estimation?. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Long_Shape_and_Texture_What_Influences_Reliable_Optical_Flow_Estimation_CVPR_2025_paper.html)] \[[CODE](https://github.com/llesky/Robustness-Analysis-Optical-Flow) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2025-05-15] \[**`oth.`**]
+* AffordDP: Generalizable Diffusion Policy with Transferable Affordance. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Wu_AffordDP_Generalizable_Diffusion_Policy_with_Transferable_Affordance_CVPR_2025_paper.html)] \[**`pc.`**]
 * AutoURDF: Unsupervised Robot Modeling from Point Cloud Frames Using Cluster Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Lin_AutoURDF_Unsupervised_Robot_Modeling_from_Point_Cloud_Frames_Using_Cluster_CVPR_2025_paper.html)]
 * Bridge Frame and Event: Common Spatiotemporal Fusion for High-Dynamic Scene Optical Flow. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_Bridge_Frame_and_Event_Common_Spatiotemporal_Fusion_for_High-Dynamic_Scene_CVPR_2025_paper.html)] \[**`oth.`**]
 * CamFreeDiff: Camera-free Image to Panorama Generation with Diffusion Model. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Yuan_CamFreeDiff_Camera-free_Image_to_Panorama_Generation_with_Diffusion_Model_CVPR_2025_paper.html)]
 * CARL: A Framework for Equivariant Image Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Greer_CARL_A_Framework_for_Equivariant_Image_Registration_CVPR_2025_paper.html)]
 * ColabSfM: Collaborative Structure-from-Motion by Point Cloud Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Edstedt_ColabSfM_Collaborative_Structure-from-Motion_by_Point_Cloud_Registration_CVPR_2025_paper.html)]
+* CoMatcher: Multi-View Collaborative Feature Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_CoMatcher_Multi-View_Collaborative_Feature_Matching_CVPR_2025_paper.html)] \[**`data.`**]
+* Consistency-aware Self-Training for Iterative-based Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_Consistency-aware_Self-Training_for_Iterative-based_Stereo_Matching_CVPR_2025_paper.html)] \[**`data.`**] \[**`oth.`**]
 * Cross-Rejective Open-Set SAR Image Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Mao_Cross-Rejective_Open-Set_SAR_Image_Registration_CVPR_2025_paper.html)]
+* DFM: Differentiable Feature Matching for Anomaly Detection. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Wu_DFM_Differentiable_Feature_Matching_for_Anomaly_Detection_CVPR_2025_paper.html)] \[**`dep.`**]
 * Dr. Splat: Directly Referring 3D Gaussian Splatting via Direct Language Embedding Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Jun-Seong_Dr._Splat_Directly_Referring_3D_Gaussian_Splatting_via_Direct_Language_CVPR_2025_paper.html)]
 * Dual Focus-Attention Transformer for Robust Point Cloud Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Fu_Dual_Focus-Attention_Transformer_for_Robust_Point_Cloud_Registration_CVPR_2025_paper.html)]
 * EDCFlow: Exploring Temporally Dense Difference Maps for Event-based Optical Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_EDCFlow_Exploring_Temporally_Dense_Difference_Maps_for_Event-based_Optical_Flow_CVPR_2025_paper.html)]
+* EDM: Equirectangular Projection-Oriented Dense Kernelized Feature Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Jung_EDM_Equirectangular_Projection-Oriented_Dense_Kernelized_Feature_Matching_CVPR_2025_paper.html)] \[**`dep.`**]
 * FloVD: Optical Flow Meets Video Diffusion Model for Enhanced Camera-Controlled Video Synthesis. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Jin_FloVD_Optical_Flow_Meets_Video_Diffusion_Model_for_Enhanced_Camera-Controlled_CVPR_2025_paper.html)]
+* Floxels: Fast Unsupervised Voxel Based Scene Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Hoffmann_Floxels_Fast_Unsupervised_Voxel_Based_Scene_Flow_Estimation_CVPR_2025_paper.html)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * GraphI2P: Image-to-Point Cloud Registration with Exploring Pattern of Correspondence via Graph Learning. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Bie_GraphI2P_Image-to-Point_Cloud_Registration_with_Exploring_Pattern_of_Correspondence_via_CVPR_2025_paper.html)]
+* Gromov-Wasserstein Problem with Cyclic Symmetry. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Takeda_Gromov-Wasserstein_Problem_with_Cyclic_Symmetry_CVPR_2025_paper.html)] \[**`pc.`**] \[**`oth.`**]
 * HeMoRa: Unsupervised Heuristic Consensus Sampling for Robust Point Cloud Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Yan_HeMoRa_Unsupervised_Heuristic_Consensus_Sampling_for_Robust_Point_Cloud_Registration_CVPR_2025_paper.html)]
 * ICP: Immediate Compensation Pruning for Mid-to-high Sparsity. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Luo_ICP_Immediate_Compensation_Pruning_for_Mid-to-high_Sparsity_CVPR_2025_paper.html)]
 * Implicit Correspondence Learning for Image-to-Point Cloud Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Li_Implicit_Correspondence_Learning_for_Image-to-Point_Cloud_Registration_CVPR_2025_paper.html)]
+* JamMa: Ultra-lightweight Local Feature Matching with Joint Mamba. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Lu_JamMa_Ultra-lightweight_Local_Feature_Matching_with_Joint_Mamba_CVPR_2025_paper.html)] \[**`data.`**] \[**`dep.`**]
 * Mosaic of Modalities: A Comprehensive Benchmark for Multimodal Graph Learning. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_Mosaic_of_Modalities_A_Comprehensive_Benchmark_for_Multimodal_Graph_Learning_CVPR_2025_paper.html)]
 * Mosaic3D: Foundation Dataset and Model for Open-Vocabulary 3D Segmentation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Lee_Mosaic3D_Foundation_Dataset_and_Model_for_Open-Vocabulary_3D_Segmentation_CVPR_2025_paper.html)]
 * Multi-Modal Synergistic Implicit Image Enhancement for Efficient Optical Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Dai_Multi-Modal_Synergistic_Implicit_Image_Enhancement_for_Efficient_Optical_Flow_Estimation_CVPR_2025_paper.html)] \[**`oth.`**]
 * Optical-Flow Guided Prompt Optimization for Coherent Video Generation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Nam_Optical-Flow_Guided_Prompt_Optimization_for_Coherent_Video_Generation_CVPR_2025_paper.html)]
+* PanDA: Towards Panoramic Depth Anything with Unlabeled Panoramas and Mobius Spatial Augmentation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Cao_PanDA_Towards_Panoramic_Depth_Anything_with_Unlabeled_Panoramas_and_Mobius_CVPR_2025_paper.html)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * Panorama Generation From NFoV Image Done Right. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Zheng_Panorama_Generation_From_NFoV_Image_Done_Right_CVPR_2025_paper.html)]
 * Progressive Correspondence Regenerator for Robust 3D Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_Progressive_Correspondence_Regenerator_for_Robust_3D_Registration_CVPR_2025_paper.html)]
 * RUBIK: A Structured Benchmark for Image Matching across Geometric Challenges. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Loiseau_RUBIK_A_Structured_Benchmark_for_Image_Matching_across_Geometric_Challenges_CVPR_2025_paper.html)]
+* SCFlow2: Plug-and-Play Object Pose Refiner with Shape-Constraint Scene Flow. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_SCFlow2_Plug-and-Play_Object_Pose_Refiner_with_Shape-Constraint_Scene_Flow_CVPR_2025_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Stable-SCore: A Stable Registration-based Framework for 3D Shape Correspondence. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Stable-SCore_A_Stable_Registration-based_Framework_for_3D_Shape_Correspondence_CVPR_2025_paper.html)]
 * Thin-Shell-SfT: Fine-Grained Monocular Non-rigid 3D Surface Tracking with Neural Deformation Fields. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Kairanda_Thin-Shell-SfT_Fine-Grained_Monocular_Non-rigid_3D_Surface_Tracking_with_Neural_Deformation_CVPR_2025_paper.html)]
+* Towards Optimizing Large-Scale Multi-Graph Matching in Bioimaging. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Kahl_Towards_Optimizing_Large-Scale_Multi-Graph_Matching_in_Bioimaging_CVPR_2025_paper.html)] \[**`oth.`**]
 * Towards Realistic Example-based Modeling via 3D Gaussian Stitching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Gao_Towards_Realistic_Example-based_Modeling_via_3D_Gaussian_Stitching_CVPR_2025_paper.html)]
 * Unlocking Generalization Power in LiDAR Point Cloud Registration. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Zeng_Unlocking_Generalization_Power_in_LiDAR_Point_Cloud_Registration_CVPR_2025_paper.html)]
+* Zero-Shot Monocular Scene Flow Estimation in the Wild. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Liang_Zero-Shot_Monocular_Scene_Flow_Estimation_in_the_Wild_CVPR_2025_paper.html)] \[**`oth.`**]
 * Zero-shot RGB-D Point Cloud Registration with Pre-trained Large Vision Model. \[[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Zero-shot_RGB-D_Point_Cloud_Registration_with_Pre-trained_Large_Vision_Model_CVPR_2025_paper.html)]
 
 ### ICCV
 
-* Buffer-X: Towards Zero-Shot Point Cloud Registration in Diverse Scenes. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00367)] \[[CODE](https://github.com/MIT-SPARK/BUFFER-X) ⭐ 294 | 🐛 4 | 🌐 Python | 📅 2026-10-18]
-* MEMFOF: High-Resolution Training for Memory-Efficient Multi-Frame Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00767)] \[[CODE](https://github.com/msu-video-group/memfof) ⭐ 111 | 🐛 0 | 🌐 Python | 📅 2025-12-11]
+* Buffer-X: Towards Zero-Shot Point Cloud Registration in Diverse Scenes. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00367)] \[[CODE](https://github.com/MIT-SPARK/BUFFER-X) ⭐ 295 | 🐛 4 | 🌐 Python | 📅 2026-10-18]
+* Learning Robust Stereo Matching in the Wild with Selective Mixture-of-Experts. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01976)] \[[CODE](https://github.com/cocowy1/SMoE-Stereo) ⭐ 189 | 🐛 1 | 🌐 Python | 📅 2025-07-24] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* EDM: Efficient Deep Feature Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02431)] \[[CODE](https://github.com/chicleee/EDM) ⭐ 120 | 🐛 0 | 🌐 Python | 📅 2025-11-18] \[**`dep.`**]
+* MEMFOF: High-Resolution Training for Memory-Efficient Multi-Frame Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00767)] \[[CODE](https://github.com/msu-video-group/memfof) ⭐ 112 | 🐛 0 | 🌐 Python | 📅 2025-12-11]
+* BANet: Bilateral Aggregation Network for Mobile Stereo Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02681)] \[[CODE](https://github.com/gangweix/banet) ⭐ 81 | 🐛 13 | 🌐 Python | 📅 2025-07-18] \[**`data.`**] \[**`oth.`**]
 * Learning Dense Feature Matching via Lifting Single 2D Image to 3D Space. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00624)] \[[CODE](https://github.com/Sharpiless/L2M) ⭐ 72 | 🐛 2 | 🌐 Python | 📅 2026-05-23]
-* ZeroStereo: Zero-Shot Stereo Matching from Single Images. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02616)] \[[CODE](https://github.com/Windsrain/ZeroStereo) ⭐ 65 | 🐛 0 | 🌐 Python | 📅 2026-05-21]
+* ZeroStereo: Zero-Shot Stereo Matching from Single Images. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02616)] \[[CODE](https://github.com/Windsrain/ZeroStereo) ⭐ 67 | 🐛 1 | 🌐 Python | 📅 2026-05-21]
+* PanoLlama: Generating Endless and Coherent Panoramas with Next-Token-Prediction LLMs. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01423)] \[[CODE](https://github.com/0606zt/panollama) ⭐ 48 | 🐛 1 | 🌐 Python | 📅 2026-09-30] \[**`data.`**] \[**`oth.`**]
+* Diving into the Fusion of Monocular Priors for Generalized Stereo Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01381)] \[[CODE](https://github.com/YaoChengTang/Diving-into-the-Fusion-of-Monocular-Priors-for-Generalized-Stereo-Matching) ⭐ 45 | 🐛 0 | 🌐 Python | 📅 2025-10-31] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * Diff2I2P: Differentiable Image-to-Point Cloud Registration with Diffusion Prior. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02391)] \[[CODE](https://github.com/mujc2021/Diff2I2P) ⭐ 42 | 🐛 2 | 🌐 Python | 📅 2026-02-25]
-* CoMatch: Dynamic Covisibility-Aware Transformer for Bilateral Subpixel-Level Semi-Dense Image Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01721)] \[[CODE](https://github.com/ZizhuoLi/CoMatch) ⭐ 39 | 🐛 4 | 🌐 Python | 📅 2025-07-25]
+* CoMatch: Dynamic Covisibility-Aware Transformer for Bilateral Subpixel-Level Semi-Dense Image Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01721)] \[[CODE](https://github.com/ZizhuoLi/CoMatch) ⭐ 40 | 🐛 4 | 🌐 Python | 📅 2025-07-25]
 * Registration beyond Points: General Affine Subspace Alignment via Geodesic Distance on Grassmann Manifold. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00359)] \[[CODE](https://github.com/joomeok/GrassmannRegistration) ⭐ 37 | 🐛 1 | 🌐 C++ | 📅 2025-10-05]
-* Unsupervised Joint Learning of Optical Flow and Intensity with Event Cameras. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00748)] \[[CODE](https://github.com/tub-rip/E2FAI) ⭐ 32 | 🐛 2 | 🌐 Python | 📅 2026-01-22]
+* Unsupervised Joint Learning of Optical Flow and Intensity with Event Cameras. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00748)] \[[CODE](https://github.com/tub-rip/E2FAI) ⭐ 31 | 🐛 2 | 🌐 Python | 📅 2026-01-22]
 * Anchor Token Matching: Implicit Structure Locking for Training-Free AR Image Editing. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01688)] \[[CODE](https://github.com/hutaiHang/ATM) ⭐ 28 | 🐛 3 | 📅 2025-04-15] \[**`dep.`**]
+* CasP: Improving Semi-Dense Feature Matching Pipeline Leveraging Cascaded Correspondence Priors for Guidance. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02605)] \[[CODE](https://github.com/pq-chen/CasP) ⭐ 27 | 🐛 4 | 🌐 Python | 📅 2026-01-04] \[**`rs.`**] \[**`pc.`**] \[**`dep.`**]
+* Global Regulation and Excitation via Attention Tuning for Stereo Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02369)] \[[CODE](https://github.com/JarvisLee0423/GREAT-Stereo) ⭐ 22 | 🐛 0 | 🌐 Python | 📅 2026-11-11] \[**`data.`**] \[**`oth.`**]
 * PriOr-Flow: Enhancing Primitive Panoramic Optical Flow with Orthogonal View. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00506)] \[[CODE](https://github.com/longliangLiu/PriOr-Flow) ⭐ 19 | 🐛 2 | 🌐 Python | 📅 2026-11-19]
+* Leveraging Local Patch Alignment to Seam-Cutting for Large Parallax Image Stitching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02531)] \[[CODE](https://github.com/tlliao/LPAM_seam-cutting) ⭐ 15 | 🐛 1 | 🌐 C++ | 📅 2026-10-31] \[**`oth.`**]
 * EMatch: A Unified Framework for Event-Based Optical Flow and Stereo Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00553)] \[[CODE](https://github.com/BIT-Vision/EMatch) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2025-11-15] \[**`oth.`**]
-* Leveraging Local Patch Alignment to Seam-Cutting for Large Parallax Image Stitching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02531)] \[[CODE](https://github.com/tlliao/LPAM_seam-cutting) ⭐ 13 | 🐛 1 | 🌐 C++ | 📅 2026-10-31] \[**`oth.`**]
+* GenFlow3D: Generative Scene Flow Estimation and Prediction on Point Cloud Sequences. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02552)] \[[CODE](https://github.com/ustc-hlli/GenFlow3D) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2025-10-22] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * RARE: Refine Any Registration of Pairwise Point Clouds via Zero-Shot Learning. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02464)] \[[CODE](https://github.com/zhengcy-lambo/RARE.git) ⭐ 13 | 🐛 1 | 📅 2025-07-05]
+* CABLD: Contrast-Agnostic Brain Landmark Detection with Consistency-Based Regularization. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01951)] \[[CODE](https://github.com/HealthX-Lab/CABLD) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2025-07-20] \[**`medi.`**] \[**`dep.`**]
 * Correspondence-Free Fast and Robust Spherical Point Pattern Registration. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02614)] \[[CODE](https://github.com/ARLab-VT/Robust-Vector-Set-Alignment) ⭐ 1 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-07-25]
 * Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01562)]
 * Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation for Image-Text Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02013)]
 * AM-Adapter: Appearance Matching Adapter for Exemplar-Based Semantic Image Synthesis In-the-Wild. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01586)]
+* A Plug-and-Play Physical Motion Restoration Approach for In-the-Wild High-Difficulty Motions. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01234)] \[**`medi.`**] \[**`data.`**]
 * Balanced Image Stylization with Style Matching Score. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01611)]
 * CA-I2P: Channel-Adaptive Registration Network with Global Optimal Selection. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02575)] \[**`pc.`**]
+* ConsistentCity: Semantic Flow-guided Occupancy DiT for Temporally Consistent Driving Scene Synthesis. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02448)] \[**`data.`**] \[**`dep.`**]
+* DreamCube: RGB-D Panorama Generation via Multi-plane Synchronization. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02311)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * EDFFDNet: Towards Accurate and Efficient Unsupervised Multi-Grid Image Registration. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00485)]
 * ERNet: Efficient Non-Rigid Registration Network for Point Sequences. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02521)]
 * Fine-Grained 3D Gaussian Head Avatars Modeling from Static Captures Via Joint Reconstruction and Registration. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01326)]
 * Flow4Agent: Long-form Video Understanding via Motion Prior from Optical Flow. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02211)]
 * FlowSeek: Optical Flow Made Easier with Depth Foundation Models and Motion Bases. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00537)]
+* Focal Plane Visual Feature Generation and Matching on a Pixel Processor Array. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02696)] \[**`pc.`**]
 * GaussianReg: Rapid 2D/3D Registration for Emergency Surgery Via Explicit 3D Modeling with Gaussian Primitives. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01995)]
 * HOMO-Feature: Cross-Arbitrary-Modal Image Matching with Homomorphism of Organized Major Orientation. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00981)] \[**`oth.`**]
 * How Do Optical Flow and Textual Prompts Collaborate to Assist in Audio-Visual Semantic Segmentation?. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02167)]
 * HyperGCT: A Dynamic Hyper-GNN-Learned Geometric Constraint for 3D Registration. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02295)]
+* IM360: Large-scale Indoor Mapping with 360 Cameras. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02697)]
 * LBM: Latent Bridge Matching for Fast Image-to-Image Translation. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02701)]
 * Learning Large Motion Estimation from Intermediate Representations with a High-Resolution Optical Flow Dataset Featuring Long-Range Dynamic Motion. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00583)]
 * LLM-Enhanced Action-Aware Multi-Modal Prompt Tuning for Image-Text Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01929)] \[[CODE](https://github.com/MengxiaoTian/LAMP)]
+* MDP-Omni: Parameter-free Multimodal Depth Prior-based Sampling for Omnidirectional Stereo Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02429)] \[**`oth.`**]
 * Mind the Gap: Aligning Vision Foundation Models to Image Feature Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01889)]
+* MonoMobility: Zero-Shot 3D Mobility Analysis from Monocular Videos. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00823)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* MosaicDiff: Training-free Structural Pruning for Diffusion Model Acceleration Reflecting Pretraining Dynamics. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00162)] \[[CODE](https://github.com/bwguo105/MosaicDiff.git)] \[**`dep.`**]
+* MOSAIC: Generating Consistent, Privacy-Preserving Scenes from Multiple Depth Views in Multi-Room Environments. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02549)] \[**`pc.`**] \[**`oth.`**]
+* PanoSplatt3R: Leveraging Perspective Pretraining for Generalized Unposed Wide-Baseline Panorama Reconstruction. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02689)] \[**`oth.`**]
 * PixelStitch: Structure-Preserving Pixel-Wise Bidirectional Warps for Unsupervised Image Stitching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02611)] \[**`oth.`**]
 * RegGS: Unposed Sparse Views Gaussian Splatting with 3DGS Registration. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00759)]
 * Removing Cost Volumes from Optical Flow Estimators. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00015)] \[**`oth.`**]
 * ReTracker: Exploring Image Matching for Robust Online Any Point Tracking. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00410)] \[**`oth.`**]
+* RobuSTereo: Robust Zero-Shot Stereo Matching under Adverse Weather. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02331)] \[**`dep.`**] \[**`oth.`**]
+* S2M2: Scalable Stereo Matching Model for Reliable Depth Estimation. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02481)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* SAC-GNC: SAmple Consensus for adaptive Graduated Non-Convexity. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.00547)] \[**`pc.`**]
+* SGAD: Semantic and Geometric-aware Descriptor for Local Feature Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02515)] \[**`data.`**] \[**`oth.`**]
+* Stereo Any Video: Temporally Consistent Stereo Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01937)] \[**`oth.`**]
+* TARS: Traffic-Aware Radar Scene Flow Estimation. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02419)] \[**`pc.`**] \[**`data.`**] \[**`oth.`**]
+* Top2Pano: Learning to Generate Indoor Panoramas from Top-Down View. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02646)] \[**`dep.`**]
 * Towards Open-World Generation of Stereo Images and Unsupervised Matching. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02467)] \[**`oth.`**]
+* TrafficLoc: Localizing Traffic Surveillance Cameras in 3D Scenes. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02664)] \[**`pc.`**] \[**`data.`**]
 * Turboreg: Turboclique for Robust and Efficient Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02447)]
 * U-ViLAR: Uncertainty-Aware Visual Localization for Autonomous Driving via Differentiable Association and Registration. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02308)] \[**`rs.`**]
 * Unsupervised Rgb-D Point Cloud Registration for Scenes With Low Overlap and Photometric Inconsistency. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.02306)] \[**`pc.`**]
+* V2M4: 4D Mesh Animation Reconstruction from a Single Monocular Video. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01083)] \[**`pc.`**]
+* What Makes for Text to 360-degree Panorama Generation with Stable Diffusion?. \[[PUB](https://doi.org/10.1109/ICCV51701.2025.01537)] \[**`dep.`**] \[**`oth.`**]
 
 ### NeurIPS
 
+* Rectified Point Flow: Generic Point Cloud Pose Estimation. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/f72599679c20c6e59878c075706132f1-Abstract-Conference.html)] \[[CODE](https://github.com/GradientSpaces/Rectified-Point-Flow) ⭐ 206 | 🐛 6 | 🌐 Python | 📅 2026-12-10] \[**`pc.`**]
+* Deep Gaussian from Motion: Exploring 3D Geometric Foundation Models for Gaussian Splatting. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/1c2b1c8f7d317719a9ce32dd7386ba35-Abstract-Conference.html)] \[[CODE](https://github.com/AIBluefisher/DeepGfM) ⭐ 138 | 🐛 8 | 🌐 Python | 📅 2026-09-19] \[**`nat.`**] \[**`dep.`**]
+* DeltaFlow: An Efficient Multi-frame Scene Flow Estimation Method. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/80613b043d43ffaae9824ee9d4b291e5-Abstract-Conference.html)] \[[CODE](https://github.com/Kin-Zhang/DeltaFlow) ⭐ 49 | 🐛 0 | 🌐 Python | 📅 2026-05-04] \[**`oth.`**]
+* PPMStereo: Pick-and-Play Memory Construction for Consistent Dynamic Stereo Matching. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/8b2fc235787852ead92da2268cd9e90c-Abstract-Conference.html)] \[[CODE](https://github.com/cocowy1/PPMStereo) ⭐ 18 | 🐛 2 | 🌐 Python | 📅 2025-11-05] \[**`oth.`**]
+* HAIF-GS: Hierarchical and Induced Flow-Guided Gaussian Splatting for Dynamic Scene. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/b690b88de1cd9694e356b021bc643ba1-Abstract-Conference.html)] \[[CODE](https://github.com/EchoPickle/HAIF-GS) ⭐ 5 | 🐛 0 | 📅 2025-10-16] \[**`data.`**] \[**`dep.`**]
+* Towards Unsupervised Training of Matching-based Graph Edit Distance Solver via Preference-aware GAN. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/ebf8764ecf0688cdd9fe1e5a9c525d0d-Abstract-Conference.html)] \[[CODE](https://github.com/piupiupiuu/GEDRanker) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2025-10-13] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* A Few Moments Please: Scalable Graphon Learning via Moment Matching. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/02304777276646a8ae7aebaf7a56e6b0-Abstract-Conference.html)] \[**`data.`**]
 * Depth-Supervised Fusion Network for Seamless-Free Image Stitching. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/bcf5b917751e92c941d03512ae75dd03-Abstract-Conference.html)] \[**`oth.`**]
 * E-MoFlow: Learning Egomotion and Optical Flow from Event Data via Implicit Regularization. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/2b7539f0892fdb0e096a2b718c6890f9-Abstract-Conference.html)] \[**`oth.`**]
 * GeGS-PCR: Fast and Robust Color 3D Point Cloud Registration with Two-Stage Geometric-3DGS Fusion. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/0d2e544c1baa964a0e274e711ecdacf5-Abstract-Conference.html)] \[**`pc.`**]
@@ -415,55 +607,81 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Injecting Frame-Event Complementary Fusion into Diffusion for Optical Flow in Challenging Scenes. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/2d7b46ab7623124c2705683dea36fbef-Abstract-Conference.html)] \[**`oth.`**]
 * Learning normalized image densities via dual score matching. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/818049bb753acade30abd1a6555cc04d-Abstract-Conference.html)]
 * Learning Temporal 3D Semantic Scene Completion via Optical Flow Guidance. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/08c6112ac1712333f2c319f234b45b12-Abstract-Conference.html)] \[**`oth.`**]
+* PANORAMA: A Dataset and Benchmarks Capturing Decision Trails and Rationales in Patent Examination. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/4aab82c8d6b77c0b6b010145c1bfcdd3-Abstract-Datasets_and_Benchmarks_Track.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * PointTruss: K-Truss for Point Cloud Registration. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/49ea0f02a4e7da79bc121e29337389ac-Abstract-Conference.html)] \[**`pc.`**]
 * PolyPose: Deformable 2D/3D Registration via Polyrigid Transformations. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/5750f91d8fb9d5c02bd8ad2c3b44456b-Abstract-Conference.html)] \[**`pc.`**]
 * Registration is a Powerful Rotation-Invariance Learner for 3D Anomaly Detection. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/07bc722f08f096e6ea7ee99349ff0a86-Abstract-Conference.html)]
 * SAM2Flow: Interactive Optical Flow Estimation with Dual Memory for in vivo Microcirculation Analysis. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/2d5e30cc59c46aebe9d35a73ff41d32b-Abstract-Conference.html)] \[**`oth.`**]
+* Stitch and Tell: A Structured Data Augmentation Method for Spatial Understanding. \[[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/3173c427cb4ed2d5eaab029c17f221ae-Abstract-Conference.html)] \[**`oth.`**]
 * Taming generative video models for zero-shot optical flow extraction. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/bcc97a47e54a9bec240cf5e5aadfd8fb-Abstract-Conference.html)] \[**`oth.`**]
 * Unsupervised Trajectory Optimization for 3D Registration in Serial Section Electron Microscopy using Neural ODEs. \[[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/b9ecf4d84999a61783c360c3782e801e-Abstract-Conference.html)] \[**`medi.`**] \[**`pc.`**]
 
 ### ICML
 
+* Neural Graph Matching Improves Retrieval Augmented Generation in Molecular Machine Learning. \[[PUB](https://proceedings.mlr.press/v267/wang25dg.html)] \[[CODE](https://github.com/coleygroup/ms-pred) ⭐ 184 | 🐛 8 | 🌐 Jupyter Notebook | 📅 2026-12-22] \[**`dep.`**] \[**`oth.`**]
 * FlowAR: Scale-wise Autoregressive Image Generation Meets Flow Matching. \[[PUB](https://proceedings.mlr.press/v267/ren25e.html)] \[[CODE](https://github.com/OliverRensu/FlowAR) ⭐ 171 | 🐛 5 | 🌐 Python | 📅 2025-05-01]
+* DeFoG: Discrete Flow Matching for Graph Generation. \[[PUB](https://proceedings.mlr.press/v267/qin25d.html)] \[[CODE](https://github.com/manuelmlmadeira/DeFoG) ⭐ 75 | 🐛 2 | 🌐 Python | 📅 2026-02-03] \[**`dep.`**]
+* TeLoGraF: Temporal Logic Planning via Graph-encoded Flow Matching. \[[PUB](https://proceedings.mlr.press/v267/meng25b.html)] \[[CODE](https://github.com/mengyuest/telograf) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2025-07-14] \[**`data.`**] \[**`dep.`**]
 * Graph-Assisted Stitching for Offline Hierarchical Reinforcement Learning. \[[PUB](https://proceedings.mlr.press/v267/baek25a.html)] \[[CODE](https://github.com/qortmdgh4141/GAS) ⭐ 21 | 🐛 0 | 🌐 Python | 📅 2025-12-09]
+* Functional Alignment Can Mislead: Examining Model Stitching. \[[PUB](https://proceedings.mlr.press/v267/smith25a.html)] \[[CODE](https://github.com/DHLSmith/stitching) ⭐ 0 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-07-17] \[**`oth.`**]
 * FlowDrag: 3D-aware Drag-based Image Editing with Mesh-guided Deformation Vector Flow Fields. \[[PUB](https://proceedings.mlr.press/v267/koo25a.html)]
 * Generative Point Cloud Registration. \[[PUB](https://proceedings.mlr.press/v267/jiang25k.html)] \[**`pc.`**]
 * Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching. \[[PUB](https://proceedings.mlr.press/v267/huang25t.html)]
 
 ### ICLR
 
-* Learning General-purpose Biomedical Volume Representations using Randomized Synthesis. \[[PUB](https://arxiv.org/abs/2411.02372)] [CODE](https://github.com/neel-dey/anatomix) ⭐ 110 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-09-21
+* Learning General-purpose Biomedical Volume Representations using Randomized Synthesis. \[[PUB](https://arxiv.org/abs/2411.02372)] [CODE](https://github.com/neel-dey/anatomix) ⭐ 113 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-12-30
+* T-Stitch: Accelerating Sampling in Pre-Trained Diffusion Models with Trajectory Stitching. \[[PUB](https://openreview.net/pdf?id=2mqb8bPHeb)] \[[CODE](https://github.com/NVlabs/T-Stitch) ⭐ 106 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2024-02-26] \[**`dep.`**] \[**`oth.`**]
 * Moner: Motion Correction in Undersampled Radial MRI with Unsupervised Neural Representation. \[[PUB](https://openreview.net/forum?id=OdnqG1fYpo)] \[[CODE](https://github.com/iwuqing/Moner) ⭐ 23 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-04-29]
-* PnP-Flow: Plug-and-Play Image Restoration with Flow Matching. \[[PUB](https://openreview.net/forum?id=5AtHrq3B5R)] \[[CODE](https://github.com/imigraz/Restora-Flow) ⭐ 19 | 🐛 0 | 🌐 Python | 📅 2026-06-16]
-* InstaRevive: One-Step Image Enhancement via Dynamic Score Matching. \[[PUB](https://openreview.net/forum?id=G1CN7R5qwE)] \[[CODE](https://github.com/EternalEvan/InstaRevive) ⭐ 12 | 🐛 3 | 🌐 Python | 📅 2025-04-21] \[**`dep.`**]
+* Non-Adversarial Inverse Reinforcement Learning via Successor Feature Matching. \[[PUB](https://openreview.net/pdf?id=LvRQgsvd5V)] \[[CODE](https://github.com/arnavkj1995/sfm) ⭐ 22 | 🐛 0 | 🌐 Python | 📅 2025-05-31] \[**`dep.`**]
+* PnP-Flow: Plug-and-Play Image Restoration with Flow Matching. \[[PUB](https://openreview.net/forum?id=5AtHrq3B5R)] \[[CODE](https://github.com/imigraz/Restora-Flow) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-06-16]
+* Discrete Diffusion Schrödinger Bridge Matching for Graph Transformation. \[[PUB](https://openreview.net/pdf?id=tQyh0gnfqW)] \[[CODE](https://github.com/junhkim1226/DDSBM) ⭐ 18 | 🐛 1 | 🌐 Python | 📅 2025-04-15]
+* InstaRevive: One-Step Image Enhancement via Dynamic Score Matching. \[[PUB](https://openreview.net/forum?id=G1CN7R5qwE)] \[[CODE](https://github.com/EternalEvan/InstaRevive) ⭐ 13 | 🐛 3 | 🌐 Python | 📅 2025-04-21] \[**`dep.`**]
+* Matcha: Mitigating Graph Structure Shifts with Test-Time Adaptation. \[[PUB](https://openreview.net/pdf?id=EpgoFFUM2q)] \[[CODE](https://github.com/baowenxuan/Matcha) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2025-06-22] \[**`dep.`**]
+* Charting the Design Space of Neural Graph Representations for Subgraph Matching. \[[PUB](https://openreview.net/pdf?id=5pd78GmXC6)] \[[CODE](https://github.com/structlearning/neural-subm-design-space) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-10-06] \[**`oth.`**]
 * Distilled Decoding 1: One-step Sampling of Image Auto-regressive Models with Flow Matching. \[[PUB](https://openreview.net/forum?id=zKlFXV87Pp)] \[[CODE](https://github.com/imagination-research/Distilled-Decoding-2) ⭐ 1 | 🐛 1 | 📅 2025-10-23]
 * CubeDiff: Repurposing Diffusion-Based Image Models for Panorama Generation. \[[PUB](https://openreview.net/forum?id=M2SsqpxGtc)]
 * Discovering Clone Negatives via Adaptive Contrastive Learning for Image-Text Matching. \[[PUB](https://openreview.net/forum?id=My9MBsO41H)]
+* Evidential Learning-based Certainty Estimation for Robust Dense Feature Matching. \[[PUB](https://openreview.net/pdf?id=4NWtrQciRH)] \[**`dep.`**]
 * Hierarchical Uncertainty Estimation for Learning-based Registration in Neuroimaging. \[[PUB](https://openreview.net/forum?id=w8LMtFY97b)]
 * Implicit Neural Surface Deformation with Explicit Velocity Fields. \[[PUB](https://openreview.net/forum?id=sYAFiHP6qr)] \[**`pc.`**]
+* Learning Partial Graph Matching via Optimal Partial Transport. \[[PUB](https://openreview.net/pdf?id=uDXFOurrHM)] \[**`dep.`**] \[**`oth.`**]
+* Learning Structured Universe Graph with Outlier OOD Detection for Partial Matching. \[[PUB](https://openreview.net/pdf?id=dmjQLHufev)] \[**`dep.`**] \[**`oth.`**]
+* Linear Spherical Sliced Optimal Transport: A Fast Metric for Comparing Spherical Data. \[[PUB](https://openreview.net/pdf?id=fgUFZAxywx)] \[**`pc.`**]
+* Mechanistic Permutability: Match Features Across Layers. \[[PUB](https://openreview.net/pdf?id=MDvecs7EvO)] \[**`data.`**] \[**`dep.`**]
+* Neural Eulerian Scene Flow Fields. \[[PUB](https://openreview.net/pdf?id=0CieWy9ONY)] \[**`data.`**] \[**`oth.`**]
 * Occlusion-aware Non-Rigid Point Cloud Registration via Unsupervised Neural Deformation Correntropy. \[[PUB](https://openreview.net/forum?id=cjJqU40nYS)]
 
 ### AAAI
 
+* Structure Balance and Gradient Matching-Based Signed Graph Condensation. \[[PUB](https://doi.org/10.1609/aaai.v39i11.33320)] \[[CODE](https://github.com/BaoFit/SGSGC) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2024-12-17] \[**`dep.`**]
 * A Gaussian Filter-Based 3D Registration Method for Series Section Electron Microscopy. \[[PUB](https://doi.org/10.1609/aaai.v39i1.32103)]
 * Achieving Ensemble-Like Performance in a Single Model: A Feature Diversification Framework for Image-Text Matching. \[[PUB](https://doi.org/10.1609/aaai.v39i10.33182)] \[**`dep.`**]
+* All-in-One: Transferring Vision Foundation Models into Stereo Matching. \[[PUB](https://doi.org/10.1609/aaai.v39i10.33173)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Bridge 2D-3D: Uncertainty-aware Hierarchical Registration Network with Domain Alignment. \[[PUB](https://doi.org/10.1609/aaai.v39i3.32251)] \[**`pc.`**]
 * Cross-PCR: A Robust Cross-Source Point Cloud Registration Framework. \[[PUB](https://doi.org/10.1609/aaai.v39i10.33129)]
+* DualNet: Robust Self-Supervised Stereo Matching with Pseudo-Label Supervision. \[[PUB](https://doi.org/10.1609/aaai.v39i8.32882)] \[**`dep.`**] \[**`oth.`**]
 * Expanding the Scope of Negatives: Boosting Image-Text Matching with Negatives Distribution Guided Learning. \[[PUB](https://doi.org/10.1609/aaai.v39i10.33183)]
 * FAMNet: Frequency-aware Matching Network for Cross-domain Few-shot Medical Image Segmentation. \[[PUB](https://doi.org/10.1609/aaai.v39i2.32184)] \[**`medi.`**]
+* FlowMamba: Learning Point Cloud Scene Flow with Global Motion Propagation. \[[PUB](https://doi.org/10.1609/aaai.v39i5.32560)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * GRICP: Granular-Ball Iterative Closest Point with Multikernel Correntropy for Point Cloud Fine Registration. \[[PUB](https://doi.org/10.1609/aaai.v39i2.32164)]
+* HomoMatcher: Achieving Dense Feature Matching with Semi-Dense Efficiency by Homography Estimation. \[[PUB](https://doi.org/10.1609/aaai.v39i8.32857)] \[**`pc.`**] \[**`oth.`**]
 * HybridReg: Robust 3D Point Cloud Registration with Hybrid Motions. \[[PUB](https://doi.org/10.1609/aaai.v39i3.32284)]
 * M2Flow: A Motion Information Fusion Framework for Enhanced Unsupervised Optical Flow Estimation in Autonomous Driving. \[[PUB](https://doi.org/10.1609/aaai.v39i7.32767)]
 * MASS: Overcoming Language Bias in Image-Text Matching. \[[PUB](https://doi.org/10.1609/aaai.v39i3.32262)]
 * Matching While Perceiving: Enhance Image Feature Matching with Applicable Semantic Amalgamation. \[[PUB](https://doi.org/10.1609/aaai.v39i10.33095)]
+* OAMaskFlow: Occlusion-Aware Motion Mask for Scene Flow. \[[PUB](https://doi.org/10.1609/aaai.v39i6.32696)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Object-level Geometric Structure Preserving for Natural Image Stitching. \[[PUB](https://doi.org/10.1609/aaai.v39i2.32188)]
 * Partial Point Cloud Registration with Multi-view 2D Image Learning. \[[PUB](https://doi.org/10.1609/aaai.v39i10.33121)]
 * PSReg: Prior-guided Sparse Mixture of Experts for Point Cloud Registration. \[[PUB](https://doi.org/10.1609/aaai.v39i4.32395)]
+* SemStereo: Semantic-Constrained Stereo Matching Network for Remote Sensing. \[[PUB](https://doi.org/10.1609/aaai.v39i15.33730)] \[**`rs.`**] \[**`pc.`**] \[**`oth.`**]
 * Stitch, Contrast, and Segment: Learning a Human Action Segmentation Model Using Trimmed Skeleton Videos. \[[PUB](https://doi.org/10.1609/aaai.v39i7.32792)]
+* SVRMamba: Slice-to-Volume Reconstruction from Multiple MRI Stacks with Slice Sequence Guided Mamba. \[[PUB](https://doi.org/10.1609/aaai.v39i8.32907)] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 * Where Precision Meets Efficiency: Transformation Diffusion Model for Point Cloud Registration. \[[PUB](https://doi.org/10.1609/aaai.v39i9.33055)]
 
 ### IJCAI
 
+* Leveraging Pretrained Diffusion Models for Zero-Shot Part Assembly. \[[PUB](https://doi.org/10.24963/ijcai.2025/264)] \[[CODE](https://github.com/Ruiyuan-Zhang/Zero-Shot-Assembly) ⭐ 4 | 🐛 1 | 📅 2025-06-10] \[**`pc.`**] \[**`dep.`**]
 * Optical Flow Estimation for Tiny Objects: New Problem, Specialized Benchmark, and Bioinspired Scheme. \[[PUB](https://doi.org/10.24963/ijcai.2025/136)] \[[CODE](https://github.com/JaneEliot/OTHR) ⭐ 0 | 🐛 0 | 📅 2026-06-05]
 * Boosting Zero-shot Stereo Matching Using Large-Scale Mixed Images Sources in the Real World. \[[PUB](https://doi.org/10.24963/ijcai.2025/226)]
 * GPI-Net: Gestalt-Guided Parallel Interaction Network via Orthogonal Geometric Consistency for Robust Point Cloud Registration. \[[PUB](https://doi.org/10.24963/ijcai.2025/118)] \[[CODE](https://github.com/XXX/GPI-Net)]
@@ -472,12 +690,18 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### TPAMI
 
+* IGEV++: Iterative Multi-Range Geometry Encoding Volumes for Stereo Matching. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3569218)] \[[CODE](https://github.com/gangweix/igev) ⭐ 701 | 🐛 38 | 🌐 Python | 📅 2025-06-03] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* SceneTracker: Long-Term Scene Flow Estimation Network. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3572489)] \[[CODE](https://github.com/wwsource/scenetracker) ⭐ 133 | 🐛 5 | 🌐 Python | 📅 2026-11-24] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Homeomorphism Prior for False Positive and Negative Problem in Medical Image Dense Contrastive Representation Learning. \[[PUB](https://www.arxiv.org/abs/2502.05282)] [CODE](https://github.com/YutingHe-list/GEMINI) ⭐ 15 | 🐛 1 | 🌐 Python | 📅 2025-04-01
 * Adverse Weather Optical Flow: Cumulative Homogeneous-Heterogeneous Adaptation. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3466241)]
+* Deep Loss Convexification for Learning Iterative Models. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3509860)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
+* Event-Enhanced Snapshot Mosaic Hyperspectral Frame Deblurring. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3465455)] \[**`rs.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Flow-Anything: Learning Real-World Optical Flow Estimation From Large-Scale Single-View Images. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3576851)]
+* HandRT: Simultaneous Hand Shape and Appearance Reconstruction With Pose Tracking From Monocular RGB-D Video. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3555117)] \[**`pc.`**]
 * Investigating Synthetic-to-Real Transfer Robustness for Stereo Matching and Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3584847)]
 * MOL: Joint Estimation of Micro-Expression, Optical Flow, and Landmark via Transformer-Graph-Style Convolution. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3581162)]
 * Non-Rigid Point Cloud Registration via Anisotropic Hybrid Field Harmonization. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3572584)]
+* RKHS-BA: A Robust Correspondence-Free Multi-View Bundle Adjustment Framework for Semantic Point Clouds. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3593521)] \[**`pc.`**]
 * Self-Supervised High-Order Information Bottleneck Learning of Spiking Neural Network for Robust Event-Based Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3510627)]
 * SPARE: Symmetrized Point-to-Plane Distance for Robust Non-Rigid 3D Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3598630)] \[**`pc.`**]
 * StabStitch++: Unsupervised Online Video Stitching With Spatiotemporal Bidirectional Warps. \[[PUB](https://doi.org/10.1109/TPAMI.2025.3568829)]
@@ -485,12 +709,17 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### IJCV
 
+* A Survey on Deep Stereo Matching in the Twenties. \[[PUB](https://doi.org/10.1007/s11263-024-02331-0)] \[[CODE](https://github.com/fabiotosi92/awesome-deep-stereo-matching) ⭐ 630 | 🐛 0 | 🌐 TeX | 📅 2026-12-08] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* MosaicFusion: Diffusion Models as Data Augmenters for Large Vocabulary Instance Segmentation. \[[PUB](https://doi.org/10.1007/s11263-024-02223-3)] \[[CODE](https://github.com/Jiahao000/MosaicFusion) ⭐ 130 | 🐛 1 | 🌐 Python | 📅 2024-10-08] \[**`data.`**] \[**`dep.`**]
+* Generalized Closed-Form Formulae for Feature-Based Subpixel Alignment in Patch-Based Matching. \[[PUB](https://doi.org/10.1007/s11263-025-02457-9)] \[[CODE](https://github.com/french-paragon/libstevi) ⭐ 8 | 🐛 0 | 🌐 C++ | 📅 2026-12-17] \[**`data.`**] \[**`oth.`**]
+* Feature Matching via Graph Clustering with Local Affine Consensus. \[[PUB](https://doi.org/10.1007/s11263-024-02291-5)] \[[CODE](https://github.com/YifanLu2000/GCLAC) ⭐ 5 | 🐛 1 | 🌐 MATLAB | 📅 2025-01-10] \[**`oth.`**]
 * A Physics-Informed Deep Learning Deformable Medical Image Registration Method Based on Neural ODEs. \[[PUB](https://doi.org/10.1007/s11263-025-02476-6)]
 * Bi-VLGM: Bi-Level Class-Severity-Aware Vision-Language Graph Matching for Text Guided Medical Image Segmentation. \[[PUB](https://doi.org/10.1007/s11263-024-02246-w)]
 * C2RF: Bridging Multi-modal Image Registration and Fusion via Commonality Mining and Contrastive Learning. \[[PUB](https://doi.org/10.1007/s11263-025-02427-1)]
 * CEDFlow++: Latent Contour Enhancement for Dark Optical Flow Estimation. \[[PUB](https://doi.org/10.1007/s11263-025-02528-x)] \[**`oth.`**]
 * CLIMS++: Cross Language Image Matching with Automatic Context Discovery for Weakly Supervised Semantic Segmentation. \[[PUB](https://doi.org/10.1007/s11263-025-02442-2)] \[**`oth.`**]
 * Collective Migration-Inspired Large-Deformation Compensation for Nonrigid Image Registration. \[[PUB](https://doi.org/10.1007/s11263-025-02538-9)]
+* DiffuVolume: Diffusion Model for Volume based Stereo Matching. \[[PUB](https://doi.org/10.1007/s11263-025-02362-1)] \[**`dep.`**] \[**`oth.`**]
 * Enhance Image-to-Point-Cloud Registration with Beltrami Flow. \[[PUB](https://doi.org/10.1007/s11263-025-02575-4)]
 * FlowSDF: Flow Matching for Medical Image Segmentation Using Distance Transforms. \[[PUB](https://doi.org/10.1007/s11263-025-02373-y)] \[**`medi.`**]
 
@@ -500,13 +729,13 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * DINO-Reg: Efficient Multimodal Image Registration With Distilled Features. \[[PUB](https://doi.org/10.1109/TMI.2025.3567247)] \[[CODE](https://github.com/RPIDIAL/DINO-Reg) ⭐ 69 | 🐛 4 | 🌐 Python | 📅 2025-03-21]
 * Landmark-Free Preoperative-to-Intraoperative Registration in Laparoscopic Liver Resection. \[[PUB](https://doi.org/10.1109/TMI.2025.3574198)] \[[CODE](https://github.com/junzastar/Self-P2IR) ⭐ 35 | 🐛 8 | 🌐 Python | 📅 2025-12-04]
 * Decoder-Only Image Registration. \[[PUB](https://doi.org/10.1109/TMI.2025.3562056)] \[[CODE](https://github.com/xi-jia/LessNet) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2025-04-15]
+* UTSRMorph: A Unified Transformer and Superresolution Network for Unsupervised Medical Image Registration. \[[PUB](https://doi.org/10.1109/TMI.2024.3467919)] \[[CODE](https://github.com/Runshi-Zhang/UTSRMorph) ⭐ 23 | 🐛 7 | 🌐 Python | 📅 2025-08-22]
 * Stitching, Fine-Tuning, and Re-Training: A SAM-Enabled Framework for Semi-Supervised 3D Medical Image Segmentation. \[[PUB](https://doi.org/10.1109/TMI.2025.3532084)] \[[CODE](https://github.com/ShumengLI/SFR) ⭐ 22 | 🐛 3 | 🌐 Python | 📅 2024-10-22]
-* UTSRMorph: A Unified Transformer and Superresolution Network for Unsupervised Medical Image Registration. \[[PUB](https://doi.org/10.1109/TMI.2024.3467919)] \[[CODE](https://github.com/Runshi-Zhang/UTSRMorph) ⭐ 22 | 🐛 7 | 🌐 Python | 📅 2025-08-22]
 * OTMorph: Unsupervised Multi-Domain Abdominal Medical Image Registration Using Neural Optimal Transport. \[[PUB](https://doi.org/10.1109/TMI.2024.3437295)] \[[CODE](https://github.com/boahK/OTMorph) ⭐ 21 | 🐛 5 | 🌐 Python | 📅 2024-12-25]
 * Feedback Attention to Enhance Unsupervised Deep Learning Image Registration in 3D Echocardiography. \[[PUB](https://doi.org/10.1109/TMI.2025.3530501)] \[[CODE](https://github.com/kamruleee51/Feedback_DLIR) ⭐ 7 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2024-12-04]
 * Toward Semantically-Consistent Deformable 2D-3D Registration for 3D Craniofacial Structure Estimation From a Single-View Lateral Cephalometric Radiograph. \[[PUB](https://doi.org/10.1109/TMI.2024.3456251)] \[[CODE](https://github.com/Jyk-122/SC-DREG) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2025-09-17]
 * A Novel Few-Shot Learning Framework for Supervised Diffeomorphic Image Registration Network. \[[PUB](https://doi.org/10.1109/TMI.2025.3585199)] \[[CODE](https://github.com/weijunping111/RDG-TMI.git) ⭐ 2 | 🐛 0 | 🌐 MATLAB | 📅 2025-09-24]
-* Streamed Optical Flow Adaptation From Synthetic to Real Dental Scenes. \[[PUB](https://doi.org/10.1109/TMI.2025.3573265)] \[[CODE](https://github.com/camalab-ai/sofa-flow) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-03-30]
+* Streamed Optical Flow Adaptation From Synthetic to Real Dental Scenes. \[[PUB](https://doi.org/10.1109/TMI.2025.3573265)] \[[CODE](https://github.com/camalab-ai/sofa-flow) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2025-03-30]
 * CGNet: A Correlation-Guided Registration Network for Unsupervised Deformable Image Registration. \[[PUB](https://doi.org/10.1109/TMI.2024.3505853)]
 * Estimation of Stiffness Maps in Deforming Cells Through Optical Flow With Bounded Curvature. \[[PUB](https://doi.org/10.1109/TMI.2024.3494050)]
 * Freehand Ultrafast Doppler Ultrasound Imaging With Optical Tracking Allows for Detailed 3D Reconstruction of Blood Flow in the Human Brain. \[[PUB](https://doi.org/10.1109/TMI.2025.3559576)]
@@ -543,41 +772,97 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### MICCAI
 
-* Weakly-Supervised 2D/3D Image Registration via Differentiable X-ray Rendering and ROI Segmentation. \[[PUB](https://doi.org/10.1007/978-3-032-04984-1_62)] \[[CODE](https://github.com/eigenvivek/DiffPose) ⭐ 199 | 🐛 4 | 🌐 Python | 📅 2025-04-21]
-* RadGS-Reg: Registering Spine CT with Biplanar X-rays via Joint 3D Radiative Gaussians Reconstruction and 3D/3D Registration. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_44)] \[[CODE](https://github.com/shenao1995/RadGS_Reg) ⭐ 45 | 🐛 1 | 🌐 Python | 📅 2026-10-25]
+* Weakly-Supervised 2D/3D Image Registration via Differentiable X-ray Rendering and ROI Segmentation. \[[PUB](https://doi.org/10.1007/978-3-032-04984-1_62)] \[[CODE](https://github.com/eigenvivek/DiffPose) ⭐ 200 | 🐛 4 | 🌐 Python | 📅 2025-04-21]
+* RadGS-Reg: Registering Spine CT with Biplanar X-rays via Joint 3D Radiative Gaussians Reconstruction and 3D/3D Registration. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_44)] \[[CODE](https://github.com/shenao1995/RadGS_Reg) ⭐ 48 | 🐛 1 | 🌐 Python | 📅 2026-10-25]
 * Mono-Modalizing Extremely Heterogeneous Multi-Modal Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-04971-1_41)] [CODE](https://github.com/MICV-yonsei/M2M-Reg) ⭐ 12 | 🐛 1 | 🌐 Python | 📅 2025-07-06 \[**`medi.`**]
 * Guiding Registration with Emergent Similarity from Pre-Trained Diffusion Models. \[[PUB](https://doi.org/10.1007/978-3-032-04965-0_23)] [CODE](https://github.com/uncbiag/dgir) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2025-09-25
+* Aleatoric Uncertainty Medical Image Segmentation Estimation via Flow Matching. \[[PUB](https://doi.org/10.1007/978-3-032-06593-3_13)] \[[CODE](https://github.com/huynhspm/Data-Uncertainty) ⭐ 9 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2026-10-27] \[**`medi.`**]
+* fastWDM3D: Fast and Accurate 3D Healthy Tissue Inpainting. \[[PUB](https://doi.org/10.1007/978-3-032-05472-2_17)] \[[CODE](https://github.com/AliciaDurrer/fastWDM3D) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2025-10-02] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
+* Multi-stage CNN for Fast Registration of 3D Preoperative CTs to 2D Intraoperative X-Rays. \[[PUB](https://doi.org/10.1007/978-3-032-09784-2_14)] \[[CODE](https://github.com/fedefacente/LXPose.git) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2025-12-29] \[**`medi.`**] \[**`dep.`**]
+* Veriserum: A dual-plane fluoroscopic dataset with knee implant phantoms for deep learning in medical imaging. \[[PUB](https://doi.org/10.1007/978-3-032-05169-1_62)] \[[CODE](https://github.com/wjh19990923/veriserum) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-01-14] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
+* Reconsidering Explicit Longitudinal Mammography Alignment for Enhanced Breast Cancer Risk Prediction. \[[PUB](https://doi.org/10.1007/978-3-032-04937-7_47)] \[[CODE](https://github.com/sot176/Longitudinal_Mammogram_Alignment) ⭐ 6 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-09-26] \[**`medi.`**] \[**`dep.`**] \[**`oth.`**]
+* Unsupervised MR-US Multimodal Image Registration with Multilevel Correlation Pyramidal Optimization. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_1)] \[[CODE](https://github.com/wjiazheng/MCPO) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-02-18] \[**`medi.`**] \[**`data.`**] \[**`oth.`**]
+* High-Order Progressive Trajectory Matching for Medical Image Dataset Distillation. \[[PUB](https://doi.org/10.1007/978-3-032-05185-1_27)] \[[CODE](https://github.com/Bian-jh/HoP-TM) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2025-09-29]
 * Spatial regularisation for improved accuracy and interpretability in keypoint-based registration. \[[PUB](https://doi.org/10.1007/978-3-032-05185-1_56)] [CODE](https://github.com/BenBillot/spatial_regularisation) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2025-03-07
-* High-Order Progressive Trajectory Matching for Medical Image Dataset Distillation. \[[PUB](https://doi.org/10.1007/978-3-032-05185-1_27)] \[[CODE](https://github.com/Bian-jh/HoP-TM) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-09-29]
+* Temporal Differential Fields for 4D Motion Modeling via Image-to-Video Synthesis. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_58)] \[[CODE](https://github.com/AlexYouXin/Mo-Diff) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2025-07-06] \[**`medi.`**] \[**`dep.`**]
+* Deep Biomechanically-Guided Interpolation for Keypoint-Based Brain Shift Registration. \[[PUB](https://doi.org/10.1007/978-3-032-09784-2_11)] \[[CODE](https://github.com/tiago-assis/Deep-Biomechanical-Interpolator) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-03-04] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * VoxelOpt: Voxel-Adaptive Message Passing for Discrete Optimization in Deformable Abdominal CT Registration. \[[PUB](https://doi.org/10.1007/978-3-032-04965-0_63)] [CODE](https://github.com/tinymilky/VoxelOpt) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-05-11
-* FedCLAM: Client Adaptive Momentum with Foreground Intensity Matching for Federated Medical Image Segmentation. \[[PUB](https://doi.org/10.1007/978-3-032-04978-0_24)] \[[CODE](https://github.com/siomvas/FedCLAM) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-11-26]
+* Cardiovascular Disease Classification Using Radiomics and Geometric Features from Cardiac CT. \[[PUB](https://doi.org/10.1007/978-3-032-17734-6_10)] \[[CODE](https://github.com/biomedia-mira/grc-net) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2025-07-01] \[**`medi.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* FedCLAM: Client Adaptive Momentum with Foreground Intensity Matching for Federated Medical Image Segmentation. \[[PUB](https://doi.org/10.1007/978-3-032-04978-0_24)] \[[CODE](https://github.com/siomvas/FedCLAM) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-12-08]
+* Det-SAMReg: Few-Shot Medical Image Registration Using Vision Foundation Models. \[[PUB](https://doi.org/10.1007/978-3-032-06329-8_8)] \[[CODE](https://github.com/ymttt111/Det-SAMReg.git) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2025-12-12] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* BCRNet: Enhancing Landmark Detection in Laparoscopic Liver Surgery via Bezier Curve Refinement. \[[PUB](https://doi.org/10.1007/978-3-032-05127-1_8)] \[[CODE](https://github.com/jinlab-imvr/BCRNet) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-09-21] \[**`medi.`**] \[**`pc.`**]
+* Bayesian Transformers and Higher-Order Graph Matching for Cell Tracking in Serial Tissue Sections. \[[PUB](https://doi.org/10.1007/978-3-032-05162-2_9)] \[[CODE](https://github.com/NabaviLab/bayesian-transformer-cell-tracking) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2025-08-15] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Sparse-XM: Spine Pose Adjustment with RGB-D Bone Segmentation via Cross-Modality Label Transfer. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_51)] \[[CODE](https://github.com/wRossw/Sparse-XM-Spine-Pose-Adjustment) ⭐ 0 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-11-04] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
+* 2D/3D Registration of Acetabular Hip Implants Under Perspective Projection and Fully Differentiable Ellipse Fitting. \[[PUB](https://doi.org/10.1007/978-3-032-05479-1_1)] \[**`medi.`**] \[**`pc.`**]
 * 3D Acetabular Surface Reconstruction from 2D Pre-operative X-Ray Images Using SRVF Elastic Registration and Deformation Graph. \[[PUB](https://doi.org/10.1007/978-3-032-05325-1_1)] \[**`medi.`**]
+* A Comprehensive Pipeline for Aortic Segmentation and Shape Analysis. \[[PUB](https://doi.org/10.1007/978-3-032-17734-6_7)] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Adapting Frozen Mono-modal Backbones for Multi-Modal Registration via Contrast-Agnostic Instance Optimization. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_7)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
 * A Novel Streamline-based diffusion MRI Tractography Registration Method with Probabilistic Keypoint Detection. \[[PUB](https://doi.org/10.1007/978-3-032-05162-2_3)]
+* Are Vision Foundation Models Ready for Out-of-the-Box Medical Image Registration?. \[[PUB](https://doi.org/10.1007/978-3-032-05559-0_11)] \[**`medi.`**] \[**`dep.`**]
 * Augmented Reality-Based Guidance with Deformable Registration in Head and Neck Tumor Resection. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_5)] \[**`medi.`**]
 * Automatic Deep Deformable Registration Using Domain Adaptation and Run-Time Optimisation. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_7)] \[**`medi.`**]
+* Beyond Shadows: Learning Physics-inspired Ultrasound Confidence Maps from Sparse Annotations. \[[PUB](https://doi.org/10.1007/978-3-032-05169-1_6)] \[**`medi.`**] \[**`dep.`**]
 * BiMSRec: A Progressive Image Reconstruction Framework for Medical Image Fusion Guided by Multi-scale Deformation Fields. \[[PUB](https://doi.org/10.1007/978-3-032-04937-7_5)]
 * Boosting Medical Image Synthesis via Registration-Guided Consistency and Disentanglement Learning. \[[PUB](https://doi.org/10.1007/978-3-032-04937-7_8)]
+* Boundary-Aware Deformable Registration for MRI-Guided Radiotherapy. \[[PUB](https://doi.org/10.1007/978-3-032-35046-6_7)] \[**`medi.`**]
 * Bridging Classical and Learning-based Iterative Registration through Deep Equilibrium Models. \[[PUB](https://doi.org/10.1007/978-3-032-04947-6_9)]
+* Cascaded U-Net for Real-Time Deformable Registration in MRI-Guided Tumor Tracking. \[[PUB](https://doi.org/10.1007/978-3-032-35046-6_6)] \[**`medi.`**] \[**`dep.`**]
+* Construction of a Bi-Atrial Statistical Shape Atlas for In-Silico Population Studies. \[[PUB](https://doi.org/10.1007/978-3-032-17734-6_20)] \[**`medi.`**]
+* Continuous Spatio-Temporal Representation with Implicit Neural Networks for Fetal Brain MRI Atlas Construction. \[[PUB](https://doi.org/10.1007/978-3-032-05997-0_3)] \[**`medi.`**] \[**`dep.`**]
+* Cross-Modality Supervised Prostate Segmentation on CBCT for Adaptive Radiotherapy. \[[PUB](https://doi.org/10.1007/978-3-032-04978-0_12)] \[[CODE](https://github.com/DKFZ-OpenMedPhys/3DcycleGANhttps://github.com/MIC-DKFZ/anatomy_informed_DA)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
+* DARK: Dynamic Graphs Based Angle-Aware Registration of Knee Ultrasound Point Clouds. \[[PUB](https://doi.org/10.1007/978-3-032-06329-8_9)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
+* Deep Learning-Based Segmentation of 3D Left Atrial Meshes from Electroanatomical Mapping. \[[PUB](https://doi.org/10.1007/978-3-032-17734-6_22)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
 * Deformable Registration Framework for Augmented Reality-based Surgical Guidance in Head and Neck Tumor Resection. \[[PUB](https://arxiv.org/pdf/2503.08802)]
 * DEFUSE-MS: Deformation Field-Guided Spatiotemporal Graph-Based Framework for Multiple Sclerosis New Lesion Detection. \[[PUB](https://doi.org/10.1007/978-3-032-05162-2_25)]
 * DGMIR: Dual-Guided Multimodal Medical Image Registration based on Multi-view Augmentation and On-site Modality Removal. \[[PUB](https://doi.org/10.1007/978-3-032-04927-8_15)] \[**`medi.`**]
+* Efficient Unsupervised Multimodal Brain MR Image Registration with Encoder-Only Network. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_10)] \[**`medi.`**]
 * EG-Net: An Edge-Guided Network for Rigid Registration of Laparoscopic Low-Overlap Point Clouds. \[[PUB](https://doi.org/10.1007/978-3-032-05127-1_16)]
+* Estimating Bone Mineral Density and Muscle Mass from EOS Low Dose X-ray Imaging System. \[[PUB](https://doi.org/10.1007/978-3-032-05141-7_17)] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 * EUReg: End-to-end Framework for Efficient 2D-3D Ultrasound Registration. \[[PUB](https://doi.org/10.1007/978-3-032-04937-7_17)]
+* Evaluation of Deformable Image Registration Under Alignment-Regularity Trade-Off. \[[PUB](https://doi.org/10.1007/978-3-032-05663-4_1)] \[**`medi.`**] \[**`dep.`**]
+* Fast Multi-label Parameterization of the Left Atrium by Learned Template Morphing. \[[PUB](https://doi.org/10.1007/978-3-032-17734-6_25)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
+* Feeling the Stakes: Realism and Ecological Validity in User Research for Computer-Assisted Interventions. \[[PUB](https://doi.org/10.1007/978-3-032-05185-1_19)] \[**`medi.`**] \[**`pc.`**]
 * Flow Matching for Medical Image Synthesis: Bridging the Gap Between Speed and Quality. \[[PUB](https://doi.org/10.1007/978-3-032-05325-1_21)] \[**`medi.`**]
+* Gabor-Based Neighborhood Descriptor for MRI-iUS Brain Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_3)] \[**`medi.`**]
 * Gaussian Primitive Optimized Deformable Retinal Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-04965-0_21)] \[**`medi.`**]
+* Generalizable Learning-Based Image Registration via Self-supervised Multi-modal Representation Learning from Single-Modal Data. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_8)] \[**`medi.`**] \[**`dep.`**]
+* Generating Realistic Synthetic Motion Curves for MRI Retrospective Motion Correction. \[[PUB](https://doi.org/10.1007/978-3-032-06103-4_11)] \[**`medi.`**] \[**`dep.`**]
+* Groupwise Registration with Physics-Informed Test-Time Adaptation on Multi-Parametric Cardiac MRI. \[[PUB](https://doi.org/10.1007/978-3-032-17734-6_18)] \[**`medi.`**] \[**`data.`**]
 * Implicit Deformable Medical Image Registration with Learnable Kernels. \[[PUB](https://doi.org/10.1007/978-3-032-04937-7_24)] \[**`medi.`**]
+* In Gradients We Trust: NGF-Driven Registration for ReMIND 2025. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_2)] \[**`medi.`**]
 * LDDMEm: Large Deformation Diffeomorphic Metric Embedding - Decoupling Shape Analysis from Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-04947-6_31)] \[**`medi.`**]
+* Learning-Based CBCT-IOS Registration with PointNet++ and SVD. \[[PUB](https://doi.org/10.1007/978-3-032-20711-1_17)] \[**`medi.`**] \[**`dep.`**]
+* Marker-less Head Pose Tracking for Image-guided Cerebral Artery Navigation. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_34)] \[**`medi.`**] \[**`nat.`**] \[**`pc.`**] \[**`data.`**]
+* Markerless Tracking-Based Registration for Medical Image Motion Correction. \[[PUB](https://doi.org/10.1007/978-3-032-06103-4_4)] \[**`medi.`**]
 * Mask2Surface: Motion Correction and Super-Resolution for Cardiac Surface Reconstruction Using Latent Diffusion. \[[PUB](https://doi.org/10.1007/978-3-032-04937-7_32)]
+* Masked Registration and Autoencoding of CT Images for Predictive Tibia Reconstruction. \[[PUB](https://doi.org/10.1007/978-3-032-05472-2_11)] \[[CODE](https://github.com/HongyouZhou/repair)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
 * Motion-Boundary-Driven Unsupervised Surgical Instrument Segmentation in Low-Quality Optical Flow. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_36)]
 * MRI Motion Artifact Correction via Frequency-Assisted Artifact Disentanglement and Confidence-Guided Knowledge Distillation. \[[PUB](https://doi.org/10.1007/978-3-032-05169-1_38)] \[**`medi.`**]
+* Neural Space-Time Modeling for Motion-Corrected MR Reconstruction. \[[PUB](https://doi.org/10.1007/978-3-032-06103-4_12)] \[**`medi.`**] \[**`data.`**]
+* NeuroNetMix: A 3D Encoder-Decoder with Quasiseparable Mixing for Robust Lesion Segmentation in Traumatic Brain Injury. \[[PUB](https://doi.org/10.1007/978-3-032-16370-7_30)] \[**`medi.`**] \[**`dep.`**]
 * New Multimodal Similarity Measure for Image Registration via Modeling Local Functional Dependence with Linear Combination of Learned Basis Functions. \[[PUB](https://doi.org/10.1007/978-3-032-04937-7_38)]
+* Numerical Uncertainty in Linear Registration: An Experimental Study. \[[PUB](https://doi.org/10.1007/978-3-032-06593-3_6)] \[**`medi.`**]
+* Point Set Registration Metrics Reloaded for Computer-Assisted Surgery. \[[PUB](https://doi.org/10.1007/978-3-032-06774-6_24)] \[**`medi.`**] \[**`pc.`**] \[**`data.`**]
 * Probabilistic Inverse Consistent Image Registration Using Sparse Bayesian Network. \[[PUB](https://doi.org/10.1007/978-3-032-04965-0_39)] \[**`medi.`**]
 * PromptReg: Universal Medical Image Registration via Task Prompt Learning and Domain Knowledge Transfer. \[[PUB](https://doi.org/10.1007/978-3-032-04971-1_47)] \[**`medi.`**]
 * RDMR: Recursive Inference and Representation Disentanglement for Multimodal Large Deformation Registration. \[[PUB](https://doi.org/10.1007/978-3-032-04947-6_49)] \[**`medi.`**]
+* Register Anything: Estimating “Corresponding Prompts” for Segment Anything Model. \[[PUB](https://doi.org/10.1007/978-3-032-04965-0_44)] \[**`medi.`**] \[**`rs.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
+* Robust Rigid MRI-TRUS Registration in Prostate Cancer Using Attention-CNN and ICP. \[[PUB](https://doi.org/10.1007/978-3-032-06329-8_7)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
+* Scalable Automated Framework for Left Atrial Appendage Segmentation, Clustering, and CFD Analysis. \[[PUB](https://doi.org/10.1007/978-3-032-17734-6_13)] \[**`medi.`**] \[**`dep.`**]
+* Semi-supervised CBCT-IOS Registration Using PointNetLK. \[[PUB](https://doi.org/10.1007/978-3-032-20711-1_20)] \[**`medi.`**] \[**`dep.`**]
+* Semi-supervised Liver Segmentation and Patch-Based Fibrosis Staging with Registration-Aided Multi-parametric MRI. \[[PUB](https://doi.org/10.1007/978-3-032-16271-7_12)] \[**`medi.`**] \[**`dep.`**]
+* Strategies for Robust Deep Learning Based Deformable Registration. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_5)] \[**`medi.`**] \[**`dep.`**]
 * Structure-Preserve Expansion for Medical Image Registration with Minimal Overlap. \[[PUB](https://doi.org/10.1007/978-3-032-04965-0_51)] \[**`medi.`**]
+* Swin-CNN Hybrid Framework for Enhanced Deformable Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_9)] \[**`medi.`**] \[**`dep.`**]
+* The Impact of Biomechanical Quantities on PINNs-Based Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-06329-8_10)] \[[CODE](https://github.com/Msx00/PINNs-for-Point-Set-Registration.git)] \[**`medi.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 * Towards Patient-Specific Deformable Registration in Laparoscopic Surgery. \[[PUB](https://doi.org/10.1007/978-3-032-05114-1_61)]
+* Unleashing the Power of Intensity Augmentation for Multi-modal Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_6)] \[**`medi.`**]
 * Unsupervised OCT Image Interpolation Using Deformable Registration and generative models. \[[PUB](https://doi.org/10.1007/978-3-032-04965-0_62)] \[**`medi.`**]
 * Vascular Photoacoustic Volume Registration via 2D Feature Matching with Reverse Mapping Based on Maximum Intensity Projection. \[[PUB](https://doi.org/10.1007/978-3-032-05325-1_62)] \[**`medi.`**]
+* VIOLET: Volumetric Image registration via Optimization and Learning for Efficient image Translation. \[[PUB](https://doi.org/10.1007/978-3-032-05573-6_9)] \[**`medi.`**]
+* X-RAFT: Cross-Modal Non-rigid Registration of Blue and White Light Neurosurgical Hyperspectral Images. \[[PUB](https://doi.org/10.1007/978-3-032-09784-2_15)] \[**`medi.`**] \[**`rs.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Zero-Shot Multi-Contrast Brain MRI Registration by Intensity Randomizing T1-Weighted MRI (LUMIR25). \[[PUB](https://doi.org/10.1007/978-3-032-25169-5_4)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
+* øperatorname cIDIR: Conditioned Implicit Neural Representation for Regularized Deformable Image Registration. \[[PUB](https://doi.org/10.1007/978-3-032-06103-4_9)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
 
 ### IPMI
 
@@ -606,7 +891,9 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Dual-Granularity Cross-Modal Identity Association for Weakly-Supervised Text-to-Person Image Matching. \[[PUB](https://doi.org/10.1145/3746027.3755834)] \[[CODE](https://github.com/syl6312/DGCMIA) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2025-07-25]
 * Cycle-Consistent Mamba-Based Registration-Fusion Joint Network for Unregistered Hyperspectral Image Super-Resolution. \[[PUB](https://doi.org/10.1145/3746027.3755406)] \[[CODE](https://github.com/Jiahuiqu/CCM-RFJN) ⭐ 1 | 🐛 0 | 📅 2025-07-29]
 * Domain Crossover Non-Rigid Registration for 3D Human Meshes. \[[PUB](https://doi.org/10.1145/3746027.3754705)] \[**`data.`**]
+* FGRFlow: Learning Fine-Grained Rigidity Scene Flow from 4D Radar Point Cloud. \[[PUB](https://doi.org/10.1145/3746027.3755042)] \[**`pc.`**] \[**`data.`**] \[**`oth.`**]
 * Regist3R: Incremental Registration with Stereo Foundation Model. \[[PUB](https://doi.org/10.1145/3746027.3755466)]
+* TiP4GEN: Text to Immersive Panorama 4D Scene Generation. \[[PUB](https://doi.org/10.1145/3746027.3754704)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 
 ### CCS
 
@@ -615,9 +902,12 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 ### ICDE
 
 * CrossETR: A Semantic-Driven Framework for Entity Matching Across Images and Graph. \[[PUB](https://doi.org/10.1109/ICDE65448.2025.00054)]
+* Description-Similarity Rules: Towards Flexible Feature Engineering for Entity Matching. \[[PUB](https://doi.org/10.1109/ICDE65448.2025.00008)] \[**`dep.`**]
 
 ### KDD
 
+* Improving Subgraph Matching by Combining Algorithms and Graph Neural Networks. \[[PUB](https://doi.org/10.1145/3711896.3737006)] \[**`dep.`**] \[**`oth.`**]
+* LinkSAGE: Optimizing Job Matching Using Graph Neural Networks. \[[PUB](https://doi.org/10.1145/3690624.3709396)] \[**`dep.`**]
 * RegCheck: A Real-Time Approach for Flagging Potentially Malicious Domain Name Registrations. \[[PUB](https://doi.org/10.1145/3711896.3737260)]
 
 ### NDSS
@@ -626,7 +916,9 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### SIGIR
 
+* Enhancing the Patent Matching Capability of Large Language Models via the Memory Graph. \[[PUB](https://doi.org/10.1145/3726302.3729970)] \[[CODE](https://github.com/NEUIR/MemGraph) ⭐ 19 | 🐛 0 | 🌐 Python | 📅 2025-04-22] \[**`data.`**] \[**`dep.`**]
 * Beyond General Alignment: Fine-Grained Entity-Centric Image-Text Matching with Multimodal Attentive Experts. \[[PUB](https://doi.org/10.1145/3726302.3729902)] \[[CODE](https://github.com/wangyxxjtu/ETE) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2025-04-08]
+* Stitching Inner Product and Euclidean Metrics for Topology-aware Maximum Inner Product Search. \[[PUB](https://doi.org/10.1145/3726302.3730088)] \[**`data.`**] \[**`oth.`**]
 
 ### SOSP
 
@@ -634,22 +926,77 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### WWW
 
+* Graph Embeddings Meet Link Keys Discovery for Entity Matching. \[[PUB](https://doi.org/10.1145/3696410.3714581)]
 * The DenseCap-Guided Attention Network For Image-Text Matching. \[[PUB](https://doi.org/10.1145/3701716.3717564)]
+
+### AISTATS
+
+* Perfect Recovery for Random Geometric Graph Matching with Shallow Graph Neural Networks. \[[PUB](https://proceedings.mlr.press/v258/liu25c.html)] \[**`dep.`**] \[**`oth.`**]
+
+### COLING
+
+* Fine-Grained Features-based Code Search for Precise Query-Code Matching. \[[PUB](https://aclanthology.org/2025.coling-main.482/)] \[**`dep.`**]
+
+### COLT
+
+* Robust random graph matching in Gaussian models via vector approximate message passing. \[[PUB](https://proceedings.mlr.press/v291/li25a.html)] \[**`oth.`**]
+
+### EMNLP
+
+* Graph-Reward-SQL: Execution-Free Reinforcement Learning for Text-to-SQL via Graph Matching and Stepwise Reward. \[[PUB](https://aclanthology.org/2025.findings-emnlp.694/)] \[[CODE](https://github.com/taoyds/test-suite-sql-eval) ⭐ 321 | 🐛 25 | 🌐 Python | 📅 2024-06-05] \[**`dep.`**] \[**`oth.`**]
+* MOSAIC: Modeling Social AI for Content Dissemination and Regulation in Multi-Agent Simulations. \[[PUB](https://aclanthology.org/2025.emnlp-main.325/)] \[[CODE](https://github.com/anonymouspaperrepo/mosaic-submission) ⭐ 7 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-05-20] \[**`dep.`**] \[**`oth.`**]
+* (Almost) Free Modality Stitching of Foundation Models. \[[PUB](https://aclanthology.org/2025.emnlp-main.1001/)] \[**`dep.`**] \[**`oth.`**]
+
+### JMLR
+
+* Pygmtools: A Python Graph Matching Toolkit. \[[PUB](https://jmlr.org/papers/v25/23-0572.html)] \[**`dep.`**] \[**`oth.`**]
+* Seeded Graph Matching for the Correlated Gaussian Wigner Model via the Projected Power Method. \[[PUB](https://jmlr.org/papers/v25/22-0402.html)] \[**`oth.`**]
+
+### NAACL
+
+* Multimodal Needle in a Haystack: Benchmarking Long-Context Capability of Multimodal Large Language Models. \[[PUB](https://aclanthology.org/2025.naacl-long.166/)] \[[CODE](https://github.com/Wang-ML-Lab/multimodal-needle-in-a-haystack) ⭐ 57 | 🐛 0 | 🌐 Python | 📅 2026-04-22] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+
+### STOC
+
+* Correlation Clustering and (De)Sparsification: Graph Sketches Can Match Classical Algorithms. \[[PUB](https://doi.org/10.1145/3717823.3718194)]
+
+### TCAD
+
+* Compact Geometric Feature Representation for Improved Capacitance Pattern-Matching in Parasitic Extraction. \[[PUB](https://doi.org/10.1109/TCAD.2025.3536380)]
+* SMART: Graph Learning-Boosted Subcircuit Matching for Large-Scale Analog Circuits. \[[PUB](https://doi.org/10.1109/TCAD.2025.3549701)] \[**`dep.`**]
+
+### USENIX Security
+
+* REVDECODE: Enhancing Binary Function Matching with Context-Aware Graph Representations and Relevance Decoding. \[[PUB](https://www.usenix.org/conference/usenixsecurity25/presentation/ren)]
 
 ## 2024
 
 ### CVPR
 
-* Intraoperative 2D/3D Image Registration via Differentiable X-Ray Rendering. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01108)] \[[CODE](https://github.com/eigenvivek/DiffPose) ⭐ 199 | 🐛 4 | 🌐 Python | 📅 2025-04-21]
-* FlowDiffuser: Advancing Optical Flow Estimation with Diffusion Models. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01813)] \[[CODE](https://github.com/LA30/FlowDiffuser) ⭐ 108 | 🐛 2 | 🌐 Python | 📅 2024-07-11]
+* RoMa: Robust Dense Feature Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01871)] \[[CODE](https://github.com/parskatt/roma) ⭐ 1,365 | 🐛 67 | 🌐 Python | 📅 2026-01-23] \[**`data.`**] \[**`dep.`**]
+* OmniGlue: Generalizable Feature Matching with Foundation Model Guidance. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01878)] \[[CODE](https://github.com/google-research/omniglue) ⚠️ Archived] \[**`rs.`**] \[**`dep.`**] \[**`oth.`**]
+* Intraoperative 2D/3D Image Registration via Differentiable X-Ray Rendering. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01108)] \[[CODE](https://github.com/eigenvivek/DiffPose) ⭐ 200 | 🐛 4 | 🌐 Python | 📅 2025-04-21]
+* Selective-Stereo: Adaptive Frequency Information Selection for Stereo Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01863)] \[[CODE](https://github.com/Windsrain/Selective-Stereo) ⭐ 200 | 🐛 2 | 🌐 Python | 📅 2025-08-08] \[**`oth.`**]
+* Neural Markov Random Field for Stereo Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00522)] \[[CODE](https://github.com/aeolusguan/NMRF) ⭐ 164 | 🐛 4 | 🌐 Python | 📅 2026-05-09] \[**`dep.`**] \[**`oth.`**]
+* MoCha-Stereo: Motif Channel Attention Network for Stereo Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.02623)] \[[CODE](https://github.com/ZYangChen/MoCha-Stereo) ⭐ 161 | 🐛 3 | 🌐 Python | 📅 2026-02-12] \[**`dep.`**] \[**`oth.`**]
+* FastMAC: Stochastic Spectral Sampling of Correspondence Graph. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01691)] \[[CODE](https://github.com/Forrest-110/FastMAC) ⭐ 121 | 🐛 3 | 🌐 Python | 📅 2024-09-29] \[**`pc.`**]
+* FlowDiffuser: Advancing Optical Flow Estimation with Diffusion Models. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01813)] \[[CODE](https://github.com/LA30/FlowDiffuser) ⭐ 107 | 🐛 2 | 🌐 Python | 📅 2024-07-11]
+* Adaptive Multi-Modal Cross-Entropy Loss for Stereo Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00491)] \[[CODE](https://github.com/xxxupeng/ADL) ⭐ 64 | 🐛 5 | 🌐 Python | 📅 2025-06-17] \[**`dep.`**] \[**`oth.`**]
+* DifFlow3D: Toward Robust Uncertainty-Aware Scene Flow Estimation with Iterative Diffusion-Based Refinement. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01431)] \[[CODE](https://github.com/IRMVLab/DifFlow3D) ⭐ 64 | 🐛 0 | 🌐 Python | 📅 2025-11-11] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Robust Synthetic-to-Real Transfer for Stereo Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01914)] \[[CODE](https://github.com/jiaw-z/dkt-stereo) ⭐ 55 | 🐛 2 | 🌐 Python | 📅 2024-07-10] \[**`dep.`**] \[**`oth.`**]
 * Learning Instance-Aware Correspondences for Robust Multi-Instance Point Cloud Registration in Cluttered Scenes. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01854)] \[[CODE](https://github.com/zhiyuanYU134/MIRETR) ⭐ 53 | 🐛 10 | 🌐 Python | 📅 2024-10-11]
+* SG-PGM: Partial Graph Matching Network with Semantic Geometric Fusion for 3D Scene Graph Alignment and Its Downstream Tasks. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.02683)] \[[CODE](https://github.com/dfki-av/sg-pgm.git) ⭐ 43 | 🐛 3 | 🌐 Python | 📅 2024-06-10] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * Bi-level Learning of Task-Specific Decoders for Joint Registration and One-Shot Medical Image Segmentation. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01114)] \[[CODE](https://github.com/Coradlut/Bi-JROS) ⭐ 37 | 🐛 3 | 🌐 Python | 📅 2025-04-29]
+* 3DSFLabelling: Boosting 3D Scene Flow Estimation by Pseudo Auto-labelling. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01437)] \[[CODE](https://github.com/jiangchaokang/3dsflabelling) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2024-05-27] \[**`pc.`**] \[**`data.`**] \[**`oth.`**]
 * Efficient Meshflow and Optical Flow Estimation from Event Cameras. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01816)] \[[CODE](https://github.com/boomluo02/EEMFlow) ⭐ 31 | 🐛 3 | 🌐 Python | 📅 2025-05-08]
-* Composing Object Relations and Attributes for Image-Text Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01361)] \[[CODE](https://github.com/vkhoi/cora_cvpr24) ⭐ 28 | 🐛 8 | 🌐 Python | 📅 2024-09-03] \[**`dep.`**]
-* IIRP-Net: Iterative Inference Residual Pyramid Network for Enhanced Image Registration. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01097)] \[[CODE](https://github.com/Torbjorn1997/IIRP-Net) ⭐ 25 | 🐛 1 | 🌐 Python | 📅 2024-07-15] \[**`dep.`**]
+* NeRFDeformer: NeRF Transformation from a Single View via 3D Scene Flows. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00980)] \[[CODE](https://github.com/nerfdeformer/nerfdeformer) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2024-07-02] \[**`data.`**] \[**`oth.`**]
+* Composing Object Relations and Attributes for Image-Text Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01361)] \[[CODE](https://github.com/vkhoi/cora_cvpr24) ⭐ 27 | 🐛 8 | 🌐 Python | 📅 2024-09-03] \[**`dep.`**]
+* IIRP-Net: Iterative Inference Residual Pyramid Network for Enhanced Image Registration. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01097)] \[[CODE](https://github.com/Torbjorn1997/IIRP-Net) ⭐ 27 | 🐛 1 | 🌐 Python | 📅 2024-07-15] \[**`dep.`**]
 * ADFactory: An Effective Framework for Generalizing Optical Flow With NeRF. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01946)] \[[CODE](https://github.com/HanLingsgjk/UnifiedGeneralization) ⭐ 22 | 🐛 4 | 🌐 Python | 📅 2025-07-28]
 * Multiway Point Cloud Mosaicking with Diffusion and Global Optimization. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01969)] \[[CODE](https://github.com/jinsz/Multiway-Point-Cloud-Mosaicking-with-Diffusion-and-Global-Optimization) ⭐ 21 | 🐛 5 | 📅 2024-03-29]
+* Learning Intra-view and Cross-view Geometric Knowledge for Stereo Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01961)] \[[CODE](https://github.com/DFSDDDDD1199/ICGNet) ⭐ 15 | 🐛 2 | 🌐 Python | 📅 2024-07-25] \[**`oth.`**]
 * 360DVD: Controllable Panorama Video Generation with 360-Degree Video Diffusion Model. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00660)]
+* Bring Event into RGB and LiDAR: Hierarchical Visual-Motion Fusion for Scene Flow. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.02500)] \[**`pc.`**] \[**`oth.`**]
 * Characteristics Matching Based Hash Codes Generation for Efficient Fine-Grained Image Retrieval. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01635)] \[**`dep.`**]
 * CoDeF: Content Deformation Fields for Temporally Consistent Video Processing. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00773)] \[**`oth.`**]
 * ColorPCR: Color Point Cloud Registration with Multi-Stage Geometric-Color Fusion. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01990)] \[**`pc.`**]
@@ -658,6 +1005,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Diffeomorphic Template Registration for Atmospheric Turbulence Mitigation. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.02372)] \[**`oth.`**]
 * DreamMatcher: Appearance Matching Self-Attention for Semantically-Consistent Text-to-Image Personalization. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00774)] \[**`dep.`**]
 * Dynamic Cues-Assisted Transformer for Robust Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.02050)]
+* Efficient LoFTR: Semi-Dense Local Feature Matching with Sparse-Like Speed. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.02047)] \[**`pc.`**] \[**`dep.`**]
 * Exact Fusion via Feature Distribution Matching for Few-Shot Image Generation. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00801)] \[**`dep.`**]
 * Extend Your Own Correspondences: Unsupervised Distant Point Cloud Registration by Progressive Distance Extension. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01967)] \[**`pc.`**]
 * FlowTrack: Revisiting Optical Flow for Long-Range Dense Tracking. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01823)]
@@ -668,6 +1016,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * ICP-Flow: LiDAR Scene Flow Estimation with ICP. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01468)]
 * Image-to-Image Matching via Foundation Models: A New Perspective for Open-Vocabulary Semantic Segmentation. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00379)]
 * Inlier Confidence Calibration for Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00508)] \[**`pc.`**]
+* LoS: Local Structure-Guided Stereo Matching. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01867)] \[**`data.`**] \[**`oth.`**]
 * Matching 2D Images in 3D: Metric Relative Pose from Metric Correspondences. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00464)] \[**`data.`**]
 * MatchU: Matching Unseen Objects for 6D Pose Estimation from RGB-D Images. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.00962)]
 * MemFlow: Optical Flow Estimation and Prediction with Memory. \[[PUB](https://doi.org/10.1109/CVPR52733.2024.01804)]
@@ -684,9 +1033,10 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### ECCV
 
-* SEA-RAFT: Simple, Efficient, Accurate RAFT for Optical Flow. \[[PUB](https://doi.org/10.1007/978-3-031-72667-5_3)] \[[CODE](https://github.com/princeton-vl/SEA-RAFT) ⭐ 727 | 🐛 4 | 🌐 Python | 📅 2026-03-26]
-* Cross-View Image Geo-Localization with Panorama-BEV Co-retrieval Network. \[[PUB](https://doi.org/10.1007/978-3-031-72913-3_5)] \[[CODE](https://github.com/yejy53/EP-BEV) ⭐ 101 | 🐛 3 | 🌐 Python | 📅 2025-07-08]
-* PARE-Net: Position-Aware Rotation-Equivariant Networks for Robust Point Cloud Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72904-1_17)] \[[CODE](https://github.com/yaorz97/PARENet) ⭐ 94 | 🐛 6 | 🌐 Python | 📅 2024-08-14] \[**`pc.`**]
+* SEA-RAFT: Simple, Efficient, Accurate RAFT for Optical Flow. \[[PUB](https://doi.org/10.1007/978-3-031-72667-5_3)] \[[CODE](https://github.com/princeton-vl/SEA-RAFT) ⭐ 733 | 🐛 4 | 🌐 Python | 📅 2026-03-26]
+* SeFlow: A Self-supervised Scene Flow Method in Autonomous Driving. \[[PUB](https://doi.org/10.1007/978-3-031-73232-4_20)] \[[CODE](https://github.com/kth-rpl/deflow) ⭐ 137 | 🐛 0 | 🌐 Python | 📅 2025-03-13] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
+* Cross-View Image Geo-Localization with Panorama-BEV Co-retrieval Network. \[[PUB](https://doi.org/10.1007/978-3-031-72913-3_5)] \[[CODE](https://github.com/yejy53/EP-BEV) ⭐ 102 | 🐛 3 | 🌐 Python | 📅 2025-07-08]
+* PARE-Net: Position-Aware Rotation-Equivariant Networks for Robust Point Cloud Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72904-1_17)] \[[CODE](https://github.com/yaorz97/PARENet) ⭐ 96 | 🐛 6 | 🌐 Python | 📅 2024-08-14] \[**`pc.`**]
 * Eliminating Warping Shakes for Unsupervised Online Video Stitching. \[[PUB](https://doi.org/10.1007/978-3-031-73235-5_22)] \[[CODE](https://github.com/nie-lang/StabStitch) ⭐ 77 | 🐛 7 | 🌐 Python | 📅 2025-02-12]
 * PointRegGPT: Boosting 3D Point Cloud Registration Using Generative Point-Cloud Pairs for Training. \[[PUB](https://doi.org/10.1007/978-3-031-72983-6_16)] \[[CODE](https://github.com/Chen-Suyi/PointRegGPT) ⭐ 69 | 🐛 0 | 🌐 Python | 📅 2026-02-24]
 * BurstM: Deep Burst Multi-scale SR Using Fourier Space with Optical Flow. \[[PUB](https://doi.org/10.1007/978-3-031-72946-1_26)] \[[CODE](https://github.com/Egkang-Luis/burstm) ⭐ 39 | 🐛 5 | 🌐 Python | 📅 2024-09-30] \[**`oth.`**]
@@ -718,79 +1068,136 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 ### NeurIPS
 
 * StreamFlow: Streamlined Multi-Frame Optical Flow Estimation for Video Sequences. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/116a952bc0a8cb03113408c1a215be7c-Abstract-Conference.html)] \[[CODE](https://github.com/littlespray/StreamFlow) ⭐ 43 | 🐛 5 | 🌐 Python | 📅 2025-03-10]
+* DiffPano: Scalable and Consistent Text to Panorama Generation with Spherical Epipolar-Aware Diffusion. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/02c1d1d33dbfbaf03b3971bb542e72e2-Abstract-Conference.html)] \[[CODE](https://github.com/zju3dv/diffpano) ⭐ 40 | 🐛 2 | 📅 2024-09-25] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Reconstructing the Image Stitching Pipeline: Integrating Fusion and Rectangling into a Unified Inpainting Model. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/dfa1106ea7065899b13f2be9da04efb4-Abstract-Conference.html)] \[[CODE](https://github.com/yayoyo66/SRStitcher) ⭐ 35 | 🐛 3 | 🌐 Python | 📅 2024-11-05]
+* DiffSF: Diffusion Models for Scene Flow Estimation. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/c97cc8d9005fdd3ad090afa6d1a5025c-Abstract-Conference.html)] \[[CODE](https://github.com/ZhangYushan3/DiffSF) ⭐ 30 | 🐛 1 | 🌐 Python | 📅 2025-01-09] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * 3D Focusing-and-Matching Network for Multi-Instance Point Cloud Registration. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/cc52950239c3129464b0a6e379e2a9b0-Abstract-Conference.html)] \[[CODE](https://github.com/zlynpu/3DFMNet) ⭐ 20 | 🐛 6 | 🌐 Python | 📅 2025-01-19]
 * NeuroGauss4D-PCI: 4D Neural Fields and Gaussian Deformation Fields for Point Cloud Interpolation. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/aa9508b2577e0d9c824da9e2e27fe9d6-Abstract-Conference.html)] \[[CODE](https://github.com/jiangchaokang/NeuroGauss4D-PCI) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2024-05-27]
+* Unsupervised Homography Estimation on Multimodal Image Pair via Alternating Optimization. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/70d4ef44dc973586cfa3ea92b4868b72-Abstract-Conference.html)] \[[CODE](https://github.com/songsang7/AltO) ⭐ 16 | 🐛 2 | 🌐 Python | 📅 2024-11-28] \[**`dep.`**] \[**`oth.`**]
+* Hierarchical Object-Aware Dual-Level Contrastive Learning for Domain Generalized Stereo Matching. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/ee5bb72130c332c3d4bf8d231e617506-Abstract-Conference.html)] \[[CODE](https://github.com/joshmiao/HODC) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2025-04-05] \[**`dep.`**] \[**`oth.`**]
+* Induced Model Matching: Restricted Models Help Train Full-Featured Models. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/7279908471a7dd4898d2715f7c6a7413-Abstract-Conference.html)] \[[CODE](https://github.com/uicdice/imm-language-modeling) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2024-12-15] \[**`data.`**] \[**`dep.`**]
+* Iteratively Refined Early Interaction Alignment for Subgraph Matching based Graph Retrieval. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/8dc8a46f3981224217d32eb3f8362998-Abstract-Conference.html)] \[[CODE](https://github.com/structlearning/isonetpp) ⭐ 2 | 🐛 2 | 🌐 Python | 📅 2025-01-16] \[**`dep.`**] \[**`oth.`**]
 * A Consistency-Aware Spot-Guided Transformer for Versatile and Hierarchical Point Cloud Registration. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/821a6e5681b072351fd3c21fac44739a-Abstract-Conference.html)]
 * A robust inlier identification algorithm for point cloud registration via 𝓁0-minimization. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/735c847a07bf6dd4486ca1ace242a88c-Abstract-Conference.html)]
 * An eye for an ear: zero-shot audio description leveraging an image captioner with audio-visual token distribution matching. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/4426af45e987692abf1b80108951ff8a-Abstract-Conference.html)]
 * CoMat: Aligning Text-to-Image Diffusion Model with Image-to-Text Concept Matching. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/8b54ecd9823fff6d37e61ece8f87e534-Abstract-Conference.html)] \[**`dep.`**]
 * Deep Learning in Medical Image Registration: Magic or Mirage?. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/c3fe2a07ec47b89c50e89706d2e23358-Abstract-Conference.html)]
+* Efficient Graph Matching for Correlated Stochastic Block Models. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/d33b177b69425e7685b0b1c05bd2a5e4-Abstract-Conference.html)] \[**`data.`**] \[**`oth.`**]
+* ETO:Efficient Transformer-based Local Feature Matching by Organizing Multiple Homography Hypotheses. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/6efa2dea10bd60e68c9a98b35a1099f3-Abstract-Conference.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* GeoNLF: Geometry guided Pose-Free Neural LiDAR Fields. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/86ab6927ee4ae9bde4247793c46797c7-Abstract-Conference.html)] \[**`pc.`**]
 * Improved Distribution Matching Distillation for Fast Image Synthesis. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/54dcf25318f9de5a7a01f0a4125c541e-Abstract-Conference.html)]
 * Mining and Transferring Feature-Geometry Coherence for Unsupervised Point Cloud Registration. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/3e9034dd5420660d86c8c360c35a895e-Abstract-Conference.html)] \[**`pc.`**]
 * Multi-scale Consistency for Robust 3D Registration via Hierarchical Sinkhorn Tree. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/a70ee7ea485e4fd36abbfc4adf591c28-Abstract-Conference.html)] \[**`pc.`**]
 * NeuralClothSim: Neural Deformation Fields Meet the Thin Shell Theory. \[[PUB](http://papers.nips.cc/paper_files/paper/2024/hash/c7649eeb93d2fad0ced9a3b974260710-Abstract-Conference.html)]
+* Variational Flow Matching for Graph Generation. \[[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/15b780350b302a1bf9a3bd273f5c15a4-Abstract-Conference.html)]
 
 ### ICML
 
+* Lie Neurons: Adjoint-Equivariant Neural Networks for Semisimple Lie Algebras. \[[PUB](https://proceedings.mlr.press/v235/lin24aa.html)] \[[CODE](https://github.com/umich-curly/lieneurons) ⭐ 35 | 🐛 0 | 🌐 Python | 📅 2025-09-20] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
+* Navigating Complexity: Toward Lossless Graph Condensation via Expanding Window Matching. \[[PUB](https://proceedings.mlr.press/v235/zhang24cg.html)] \[[CODE](https://github.com/NUS-HPC-AI-Lab/GEOM) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2024-06-23] \[**`data.`**] \[**`dep.`**]
+* Graph Distillation with Eigenbasis Matching. \[[PUB](https://proceedings.mlr.press/v235/liu24d.html)] \[[CODE](https://github.com/liuyang-tian/GDEM) ⭐ 16 | 🐛 2 | 🌐 Python | 📅 2024-07-02] \[**`data.`**] \[**`dep.`**]
+* Bipartite Matching in Massive Graphs: A Tight Analysis of EDCS. \[[PUB](https://proceedings.mlr.press/v235/azarmehr24a.html)] \[[CODE](https://github.com/mohammadroghani/Tight-Analysis-of-EDCS) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2024-05-31]
+* Stereo Risk: A Continuous Modeling Approach to Stereo Matching. \[[PUB](https://proceedings.mlr.press/v235/liu24af.html)] \[[CODE](https://github.com/Visual-and-Spatial-AI-Lab/vsg.github.io) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2026-12-21] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Effective Federated Graph Matching. \[[PUB](https://proceedings.mlr.press/v235/zhou24v.html)] \[**`oth.`**]
 * Neuroexplicit Diffusion Models for Inpainting of Optical Flow Fields. \[[PUB](https://proceedings.mlr.press/v235/fischer24b.html)]
 * PointMC: Multi-instance Point Cloud Registration based on Maximal Cliques. \[[PUB](https://proceedings.mlr.press/v235/wu24k.html)] \[**`pc.`**]
+* QBMK: Quantum-based Matching Kernels for Un-attributed Graphs. \[[PUB](https://proceedings.mlr.press/v235/bai24a.html)] \[**`dep.`**]
+* Robust Graph Matching when Nodes are Corrupt. \[[PUB](https://proceedings.mlr.press/v235/ameen24a.html)] \[**`oth.`**]
 * Sparse-to-dense Multimodal Image Registration via Multi-Task Learning. \[[PUB](https://proceedings.mlr.press/v235/zhang24ar.html)]
 
 ### ICLR
 
+* Matcher: Segment Anything with One Shot Using All-Purpose Feature Matching. \[[PUB](https://openreview.net/pdf?id=yzRXdhk2he)] \[[CODE](https://github.com/aim-uofa/Matcher) ⭐ 585 | 🐛 24 | 🌐 Python | 📅 2025-12-03] \[**`dep.`**]
+* Neural SDF Flow for 3D Reconstruction of Dynamic Scenes. \[[PUB](https://openreview.net/pdf?id=rzF0R6GOd4)] \[[CODE](https://github.com/wei-mao-2019/SDFFlow.git) ⭐ 40 | 🐛 3 | 🌐 Python | 📅 2024-05-09] \[**`pc.`**] \[**`oth.`**]
+* ZeroFlow: Scalable Scene Flow via Distillation. \[[PUB](https://openreview.net/pdf?id=FRCHDhbxZF)] \[[CODE](https://github.com/kylevedder/zeroflow) ⚠️ Archived] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
+* Semantic Flow: Learning Semantic Fields of Dynamic Scenes from Monocular Videos. \[[PUB](https://openreview.net/pdf?id=A2mRcRyGdl)] \[[CODE](https://github.com/tianfr/Semantic-Flow/) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2024-09-28]
 * A Plug-and-Play Image Registration Network. \[[PUB](https://openreview.net/forum?id=DGez4B2a6Y)]
+* DeepSPF: Spherical SO(3)-Equivariant Patches for Scan-to-CAD Estimation. \[[PUB](https://openreview.net/pdf?id=Dnc3paMqDE)] \[**`pc.`**] \[**`dep.`**]
 * Exploring the Common Appearance-Boundary Adaptation for Nighttime Optical Flow. \[[PUB](https://openreview.net/forum?id=776lhoaulC)] \[**`oth.`**]
 * FLATTEN: optical FLow-guided ATTENtion for consistent text-to-video editing. \[[PUB](https://openreview.net/forum?id=JgqftqZQZ7)]
 * FreeReg: Image-to-Point Cloud Registration Leveraging Pretrained Diffusion Models and Monocular Depth Estimators. \[[PUB](https://openreview.net/forum?id=BPb5AhT2Vf)]
 * GIM: Learning Generalizable Image Matcher From Internet Videos. \[[PUB](https://openreview.net/forum?id=NYN1b8GRGS)]
+* M3C: A Framework towards Convergent, Flexible, and Unsupervised Learning of Mixture Graph Matching and Clustering. \[[PUB](https://openreview.net/pdf?id=AXC9KydyZq)] \[**`dep.`**] \[**`oth.`**]
+* PanoDiffusion: 360-degree Panorama Outpainting via Diffusion. \[[PUB](https://openreview.net/pdf?id=ZNzDXDFZ0B)] \[**`nat.`**] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 
 ### AAAI
 
 * Correlation Matching Transformation Transformers for UHD Image Restoration. \[[PUB](https://doi.org/10.1609/aaai.v38i6.28341)] \[[CODE](https://github.com/supersupercong/UHDformer) ⭐ 56 | 🐛 5 | 🌐 Python | 📅 2024-07-22]
+* ResMatch: Residual Attention Learning for Feature Matching. \[[PUB](https://doi.org/10.1609/aaai.v38i2.27915)] \[[CODE](https://github.com/ACuOoOoO/ResMatch) ⭐ 40 | 🐛 0 | 🌐 Python | 📅 2023-08-07] \[**`dep.`**]
 * CLIM: Contrastive Language-Image Mosaic for Region Representation. \[[PUB](https://doi.org/10.1609/aaai.v38i6.28428)] \[[CODE](https://github.com/wusize/CLIM) ⭐ 30 | 🐛 3 | 🌐 Python | 📅 2024-02-04] \[**`oth.`**]
+* IINet: Implicit Intra-inter Information Fusion for Real-Time Stereo Matching. \[[PUB](https://doi.org/10.1609/aaai.v38i4.28107)] \[[CODE](https://github.com/blindwatch/IINet) ⭐ 28 | 🐛 1 | 🌐 Python | 📅 2024-05-24] \[**`dep.`**] \[**`oth.`**]
+* Any-Stereo: Arbitrary Scale Disparity Estimation for Iterative Stereo Matching. \[[PUB](https://doi.org/10.1609/aaai.v38i4.28119)] \[[CODE](https://github.com/Zhaohuai-L/Any-Stereo) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2025-03-22] \[**`oth.`**]
 * Towards Robust Image Stitching: An Adaptive Resistance Learning against Compatible Attacks. \[[PUB](https://doi.org/10.1609/aaai.v38i3.28036)] \[[CODE](https://github.com/Jzy2017/TRIS) ⭐ 18 | 🐛 4 | 🌐 Python | 📅 2025-03-02]
 * PosDiffNet: Positional Neural Diffusion for Point Cloud Registration in a Large Field of View with Perturbations. \[[PUB](https://doi.org/10.1609/aaai.v38i1.27775)] \[[CODE](https://github.com/AI-IT-AVs/PosDiffNet) ⭐ 14 | 🐛 3 | 📅 2026-02-27] \[**`pc.`**]
 * Optical Flow for Spike Camera with Hierarchical Spatial-Temporal Spike Fusion. \[[PUB](https://doi.org/10.1609/aaai.v38i7.28581)] \[[CODE](https://github.com/ruizhao26/HiST-SFlow) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2024-03-20] \[**`oth.`**]
+* Feature Distribution Matching by Optimal Transport for Effective and Robust Coreset Selection. \[[PUB](https://doi.org/10.1609/aaai.v38i8.28771)] \[[CODE](https://github.com/successhaha/FDMat) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2024-12-11] \[**`data.`**] \[**`dep.`**]
+* On Partial Optimal Transport: Revising the Infeasibility of Sinkhorn and Efficient Gradient Methods. \[[PUB](https://doi.org/10.1609/aaai.v38i8.28648)] \[[CODE](https://github.com/joshnguyen99/partialot) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2024-04-09]
 * SuperJunction: Learning-Based Junction Detection for Retinal Image Registration. \[[PUB](https://doi.org/10.1609/aaai.v38i1.27782)] \[[CODE](https://github.com/samjcheng/SuperJunction) ⭐ 0 | 🐛 1 | 📅 2025-05-27]
 * CEDFlow: Latent Contour Enhancement for Dark Optical Flow Estimation. \[[PUB](https://doi.org/10.1609/aaai.v38i7.28627)] \[**`oth.`**]
 * Context-Aware Iteration Policy Network for Efficient Optical Flow Estimation. \[[PUB](https://doi.org/10.1609/aaai.v38i2.27893)]
+* Discrete Cycle-Consistency Based Unsupervised Deep Graph Matching. \[[PUB](https://doi.org/10.1609/aaai.v38i6.28332)] \[**`dep.`**] \[**`oth.`**]
+* HORIZON: High-Resolution Semantically Controlled Panorama Synthesis. \[[PUB](https://doi.org/10.1609/aaai.v38i6.28463)] \[**`medi.`**] \[**`data.`**] \[**`oth.`**]
 * Identification of Necessary Semantic Undertakers in the Causal View for Image-Text Matching. \[[PUB](https://doi.org/10.1609/aaai.v38i7.28538)] \[**`data.`**]
 * MatchDet: A Collaborative Framework for Image Matching and Object Detection. \[[PUB](https://doi.org/10.1609/aaai.v38i3.28066)]
+* Modeling Stereo-Confidence out of the End-to-End Stereo-Matching Network via Disparity Plane Sweep. \[[PUB](https://doi.org/10.1609/aaai.v38i4.28071)] \[**`dep.`**]
 * Offline and Online Optical Flow Enhancement for Deep Video Compression. \[[PUB](https://doi.org/10.1609/aaai.v38i6.28317)]
+* Optimizing ADMM and Over-Relaxed ADMM Parameters for Linear Quadratic Problems. \[[PUB](https://doi.org/10.1609/aaai.v38i8.28651)] \[**`medi.`**] \[**`data.`**]
+* Parameterization of (Partial) Maximum Satisfiability above Matching in a Variable-Clause Graph. \[[PUB](https://doi.org/10.1609/aaai.v38i8.28628)]
 * Recurrent Partial Kernel Network for Efficient Optical Flow Estimation. \[[PUB](https://doi.org/10.1609/aaai.v38i5.28224)]
 * SAMFlow: Eliminating Any Fragmentation in Optical Flow with Segment Anything Model. \[[PUB](https://doi.org/10.1609/aaai.v38i7.28603)]
+* SAT-Based Algorithms for Regular Graph Pattern Matching. \[[PUB](https://doi.org/10.1609/aaai.v38i8.28653)] \[**`data.`**] \[**`oth.`**]
+* Scene Flow Prior Based Point Cloud Completion with Masked Transformer (Student Abstract). \[[PUB](https://doi.org/10.1609/aaai.v38i21.30434)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * SPEAL: Skeletal Prior Embedded Attention Learning for Cross-Source Point Cloud Registration. \[[PUB](https://doi.org/10.1609/aaai.v38i6.28446)] \[**`pc.`**]
 * Stitching Segments and Sentences towards Generalization in Video-Text Pre-training. \[[PUB](https://doi.org/10.1609/aaai.v38i5.28202)] \[**`oth.`**]
 * Test-Time Adaptation via Style and Structure Guidance for Histological Image Registration. \[[PUB](https://doi.org/10.1609/aaai.v38i7.28601)]
 
 ### IJCAI
 
-* A Comprehensive Survey and Taxonomy on Point Cloud Registration Based on Deep Learning. \[[PUB](https://www.ijcai.org/proceedings/2024/922)] \[[CODE](https://github.com/yxzhang15/PCR) ⭐ 221 | 🐛 0 | 📅 2025-09-16]
+* A Comprehensive Survey and Taxonomy on Point Cloud Registration Based on Deep Learning. \[[PUB](https://www.ijcai.org/proceedings/2024/922)] \[[CODE](https://github.com/yxzhang15/PCR) ⭐ 223 | 🐛 0 | 📅 2025-09-16]
 * A New Guaranteed Outlier Removal Method Based on Plane Constraints for Large-Scale LiDAR Point Cloud Registration. \[[PUB](https://www.ijcai.org/proceedings/2024/759)]
+* Contrastive General Graph Matching with Adaptive Augmentation Sampling. \[[PUB](https://doi.org/10.24963/ijcai.2024/412)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Modeling Selective Feature Attention for Lightweight Text Matching. \[[PUB](https://doi.org/10.24963/ijcai.2024/732)] \[**`dep.`**]
+* Probabilistic Feature Matching for Fast Scalable Visual Prompting. \[[PUB](https://doi.org/10.24963/ijcai.2024/1000)] \[**`dep.`**]
 
 ### TPAMI
 
+* Accurate and Efficient Stereo Matching via Attention Concatenation Volume. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3335480)] \[[CODE](https://github.com/gangweix/acvnet) ⭐ 485 | 🐛 15 | 🌐 Python | 📅 2025-04-18] \[**`oth.`**]
+* PERF: Panoramic Neural Radiance Field From a Single Panorama. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3387307)] \[[CODE](https://github.com/perf-project/PeRF) ⭐ 244 | 🐛 7 | 🌐 Python | 📅 2024-04-14] \[**`nat.`**] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Learnable Graph Matching: A Practical Paradigm for Data Association. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3362401)] \[[CODE](https://github.com/jiaweihe1996/GMTracker) ⭐ 116 | 🐛 8 | 🌐 Python | 📅 2021-12-31] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* FeatAug-DETR: Enriching One-to-Many Matching for DETRs With Feature Augmentation. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3381961)] \[[CODE](https://github.com/rongyaofang/feataug-detr) ⭐ 26 | 🐛 1 | 📅 2023-03-02] \[**`dep.`**]
+* Self-Supervised 3D Scene Flow Estimation and Motion Prediction Using Local Rigidity Prior. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3401029)] \[[CODE](https://github.com/l1bra1/rigidflow) ⭐ 18 | 🐛 0 | 🌐 C++ | 📅 2024-10-13] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Cost Function Unrolling in Unsupervised Optical Flow. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3327156)]
+* Deep Scene Flow Learning: From 2D Images to 3D Point Clouds. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3319448)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Dense Continuous-Time Optical Flow From Event Cameras. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3361671)]
 * Efficient and Robust Point Cloud Registration via Heuristics-Guided Parameter Search. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3387553)] \[**`pc.`**]
 * Exploiting Optical Flow Guidance for Transformer-Based Video Inpainting. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3361010)]
 * Learning Optical Flow and Scene Flow With Bidirectional Camera-LiDAR Fusion. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3330866)]
 * MAC: Maximal Cliques for 3D Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3442911)]
 * Match Normalization: Learning-Based Point Cloud Registration for 6D Object Pose Estimation in the Real World. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3355198)]
+* Mutual Voting for Ranking 3D Correspondences. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3268297)] \[**`pc.`**]
+* NCMNet: Neighbor Consistency Mining Network for Two-View Correspondence Pruning. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3462453)] \[**`rs.`**] \[**`pc.`**]
 * Optical Flow as Spatial-Temporal Attention Learners. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3463648)]
+* Reusable Architecture Growth for Continual Stereo Matching. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3378884)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * RIGA: Rotation-Invariant and Globally-Aware Descriptors for Point Cloud Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3349199)] \[**`pc.`**]
 * Secrets of Event-Based Optical Flow, Depth and Ego-Motion Estimation by Contrast Maximization. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3396116)]
 * Self-Training Boosted Multi-Factor Matching Network for Composed Image Retrieval. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3346434)]
 * Transformation Decoupling Strategy Based on Screw Theory for Deterministic Point Cloud Registration With Gravity Prior. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3442234)] \[**`pc.`**]
+* U-Match: Exploring Hierarchy-Aware Local Context for Two-View Correspondence Learning. \[[PUB](https://doi.org/10.1109/TPAMI.2024.3447048)] \[**`pc.`**] \[**`oth.`**]
 
 ### IJCV
 
-* SplatFlow: Learning Multi-frame Optical Flow via Splatting. \[[PUB](https://doi.org/10.1007/s11263-024-01993-0)] \[[CODE](https://github.com/wwsource/SplatFlow) ⭐ 65 | 🐛 2 | 🌐 Python | 📅 2026-11-24]
+* Semantic-Aligned Matching for Enhanced DETR Convergence and Multi-Scale Feature Fusion. \[[PUB](https://doi.org/10.1007/s11263-024-02005-x)] \[[CODE](https://github.com/ZhangGongjie/SAM-DETR) ⭐ 301 | 🐛 11 | 🌐 Python | 📅 2022-08-24] \[**`dep.`**]
+* SplatFlow: Learning Multi-frame Optical Flow via Splatting. \[[PUB](https://doi.org/10.1007/s11263-024-01993-0)] \[[CODE](https://github.com/wwsource/SplatFlow) ⭐ 66 | 🐛 2 | 🌐 Python | 📅 2026-11-24]
 * GyroFlow+: Gyroscope-Guided Unsupervised Deep Homography and Optical Flow Learning. \[[PUB](https://doi.org/10.1007/s11263-023-01978-5)] \[[CODE](https://github.com/lhaippp/GyroFlowPlus) ⭐ 26 | 🐛 2 | 🌐 Python | 📅 2025-02-25]
 * On Finite Difference Jacobian Computation in Deformable Image Registration. \[[PUB](https://doi.org/10.1007/s11263-024-02047-1)] \[[CODE](https://github.com/yihao6/digital_diffeomorphism) ⭐ 21 | 🐛 0 | 🌐 Python | 📅 2025-03-06]
 * FlowNAS: Neural Architecture Search for Optical Flow Estimation. \[[PUB](https://doi.org/10.1007/s11263-023-01920-9)] \[[CODE](https://github.com/VDIGPKU/FlowNAS) ⭐ 15 | 🐛 1 | 🌐 Python | 📅 2024-02-21] \[**`oth.`**]
+* Open-Vocabulary Animal Keypoint Detection with Semantic-Feature Matching. \[[PUB](https://doi.org/10.1007/s11263-024-02126-3)] \[[CODE](https://github.com/zhanghao5201/KDSM) ⭐ 6 | 🐛 1 | 📅 2025-02-19]
 * A Deep Learning Framework for Infrared and Visible Image Fusion Without Strict Registration. \[[PUB](https://doi.org/10.1007/s11263-023-01948-x)] \[**`dep.`**]
+* Coatrsnet: Fully Exploiting Convolution and Attention for Stereo Matching by Region Separation. \[[PUB](https://doi.org/10.1007/s11263-023-01872-0)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Ensemble Quadratic Assignment Network for Graph Matching. \[[PUB](https://doi.org/10.1007/s11263-024-02040-8)] \[**`dep.`**] \[**`oth.`**]
+* Exploring the Usage of Pre-trained Features for Stereo Matching. \[[PUB](https://doi.org/10.1007/s11263-024-02090-y)] \[**`dep.`**] \[**`oth.`**]
+* Few-Shot Stereo Matching with High Domain Adaptability Based on Adaptive Recursive Network. \[[PUB](https://doi.org/10.1007/s11263-023-01953-0)] \[**`dep.`**] \[**`oth.`**]
+* RMS-FlowNet++: Efficient and Robust Multi-scale Scene Flow Estimation for Large-Scale Point Clouds. \[[PUB](https://doi.org/10.1007/s11263-024-02093-9)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 
 ### TMI
 
@@ -835,14 +1242,23 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * On-the-Fly Guidance Training for Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_65)] \[[CODE](https://github.com/cilix-ai/on-the-fly-guidance) ⭐ 36 | 🐛 4 | 🌐 Python | 📅 2024-08-05]
 * MemWarp: Discontinuity-Preserving Cardiac Registration with Memorized Anatomical Filters. \[[PUB](https://doi.org/10.1007/978-3-031-72384-1_63)] \[[CODE](https://github.com/tinymilky/Mem-Warp) ⭐ 7 | 🐛 2 | 🌐 Python | 📅 2024-12-21]
 * TLRN: Temporal Latent Residual Networks for Large Deformation Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_68)] \[[CODE](https://github.com/nellie689/TLRN) ⭐ 6 | 🐛 2 | 🌐 Python | 📅 2026-03-16]
+* mQSM: Multitask Learning-based Quantitative Susceptibility Mapping for Iron Analysis in Brain. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_31)] \[[CODE](https://github.com/TyrionJ/mQSM) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2024-10-16] \[**`medi.`**] \[**`dep.`**]
+* Physics-Informed Deep Learning for Motion-Corrected Reconstruction of Quantitative Brain MRI. \[[PUB](https://doi.org/10.1007/978-3-031-72104-5_54)] \[[CODE](https://github.com/compai-lab/2024-miccai-eichhorn) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2024-10-15] \[**`medi.`**] \[**`dep.`**]
+* Deformation-Aware Segmentation Network Robust to Motion Artifacts for Brain Tissue Segmentation using Disentanglement Learning. \[[PUB](https://doi.org/10.1007/978-3-031-72114-4_21)] \[[CODE](https://github.com/SunYJ-hxppy/Multi-Net) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2025-02-05] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
+* Differentiable Score-Based Likelihoods: Learning CT Motion Compensation From Clean Images. \[[PUB](https://doi.org/10.1007/978-3-031-72104-5_25)] \[[CODE](https://github.com/mareikethies/moco_diff_likelihood) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2024-12-10] \[**`medi.`**]
 * Groupwise Deformable Registration of Diffusion Tensor Cardiovascular Magnetic Resonance: Disentangling Diffusion Contrast, Respiratory and Cardiac Motions. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_60)] \[[CODE](https://github.com/ayanglab/DTCMR-Reg) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2024-06-20] \[**`medi.`**]
 * Toward Universal Medical Image Registration via Sharpness-Aware Meta-Continual Learning. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_69)] \[[CODE](https://github.com/xzluo97/Continual-Reg) ⭐ 2 | 🐛 3 | 🌐 Python | 📅 2024-08-31]
+* Self-Paced Sample Selection for Barely-Supervised Medical Image Segmentation. \[[PUB](https://doi.org/10.1007/978-3-031-72114-4_56)] \[[CODE](https://github.com/suuujm/spss) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2025-02-13] \[**`medi.`**] \[**`data.`**]
+* Stochastic Anomaly Simulation for Maxilla Completion from Cone-Beam Computed Tomography. \[[PUB](https://doi.org/10.1007/978-3-031-72111-3_63)] \[[CODE](https://github.com/Code-11342/SAS-Restorer.git) ⭐ 1 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-07-03] \[**`medi.`**]
 * Biomechanics-Informed Non-rigid Medical Image Registration and its Inverse Material Property Estimation with Linear and Nonlinear Elasticity. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_53)]
 * Data-Driven Tissue- and Subject-Specific Elastic Regularization for Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_54)] \[**`medi.`**]
 * Deep-Learning-Based Groupwise Registration for Motion Correction of Cardiac T1 Mapping. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_55)]
 * DiffuseReg: Denoising Diffusion Model for Obtaining Deformation Fields in Unsupervised Deformable Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_56)]
 * DINO-Reg: General Purpose Image Encoder for Training-Free Multi-modal Deformable Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_57)] \[**`medi.`**]
+* Eddeep: Fast eddy-current distortion correction for diffusion MRI with deep learning. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_15)] \[[CODE](https://papers.miccai.org/miccai-2024/github.com/CIG-UCL/eddeep)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
 * Epicardium Prompt-Guided Real-Time Cardiac Ultrasound Frame-to-Volume Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_58)]
+* Explanation-driven Cyclic Learning for High-Quality Brain MRI Reconstruction from Unknown Degradation. \[[PUB](https://doi.org/10.1007/978-3-031-72104-5_31)] \[**`medi.`**] \[**`dep.`**]
+* Fetal MRI Reconstruction by Global Diffusion and Consistent Implicit Representation. \[[PUB](https://doi.org/10.1007/978-3-031-72104-5_32)] \[**`medi.`**] \[**`pc.`**] \[**`dep.`**]
 * GMM-CoRegNet: A Multimodal Groupwise Registration Framework Based on Gaussian Mixture Model. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_59)] \[**`medi.`**]
 * Heteroscedastic Uncertainty Estimation Framework for Unsupervised Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_61)]
 * Hierarchical Symmetric Normalization Registration Using Deformation-Inverse Network. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_62)] \[**`medi.`**]
@@ -850,10 +1266,13 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Intraoperative Registration by Cross-Modal Inverse Neural Rendering. \[[PUB](https://doi.org/10.1007/978-3-031-72089-5_30)] \[**`medi.`**]
 * Keypoint Matching for Instrument-Free 3D Registration in Video-Based Surgical Navigation. \[[PUB](https://doi.org/10.1007/978-3-031-72089-5_32)]
 * LIBR+: Improving Intraoperative Liver Registration by Learning the Residual of Biomechanics-Based Deformable Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72089-5_34)]
+* Misjudging the Machine: Gaze May Forecast Human-Machine Team Performance in Surgery. \[[PUB](https://doi.org/10.1007/978-3-031-72089-5_38)] \[**`medi.`**] \[**`pc.`**]
 * MoCo-Diff: Adaptive Conditional Prior on Diffusion Network for MRI Motion Correction. \[[PUB](https://doi.org/10.1007/978-3-031-72089-5_39)] \[**`medi.`**]
 * Noise Removed Inconsistency Activation Map for Unsupervised Registration of Brain Tumor MRI Between Pre-operative and Follow-Up Phases. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_64)] \[**`medi.`**]
 * One Registration is Worth Two Segmentations. \[[PUB](https://doi.org/10.1007/978-3-031-72390-2_62)] \[**`medi.`**]
+* Pose-GuideNet: Automatic Scanning Guidance for Fetal Head Ultrasound from Pose Estimation. \[[PUB](https://doi.org/10.1007/978-3-031-72083-3_65)] \[**`medi.`**] \[**`pc.`**]
 * PULPo: Probabilistic Unsupervised Laplacian Pyramid Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_67)] \[**`medi.`**]
+* Seeing the Invisible: On Aortic Valve Reconstruction in Non-Contrast CT. \[[PUB](https://doi.org/10.1007/978-3-031-72114-4_55)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
 * uniGradICON: A Foundation Model for Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_70)]
 * Visual-Textual Matching Attention for Lesion Segmentation in Chest Images. \[[PUB](https://doi.org/10.1007/978-3-031-72114-4_67)] \[**`medi.`**]
 * WiNet: Wavelet-Based Incremental Learning for Efficient Medical Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-72069-7_71)] \[**`medi.`**]
@@ -875,7 +1294,9 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Hybrid Cost Volume for Memory-Efficient Optical Flow. \[[PUB](https://doi.org/10.1145/3664647.3680643)] \[[CODE](https://github.com/gangweiX/HCVFlow) ⭐ 19 | 🐛 0 | 🌐 Python | 📅 2024-09-06] \[**`oth.`**]
 * A Multi-scale Feature Learning Network with Optical Flow Correction for Micro- and Macro-expression Spotting. \[[PUB](https://doi.org/10.1145/3664647.3689143)] \[[CODE](https://github.com/zzy188zzy/megc_spotting_code) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2024-09-30]
 * Semantics-Aware Image Aesthetics Assessment using Tag Matching and Contrastive Ranking. \[[PUB](https://doi.org/10.1145/3664647.3680972)] \[[CODE](https://github.com/yzc-ippl/TMCR) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-06-08] \[**`data.`**]
+* Eglcr: Edge Structure Guidance and Scale Adaptive Attention for Iterative Stereo Matching. \[[PUB](https://doi.org/10.1145/3664647.3681372)] \[[CODE](https://github.com/kangarooCV/Eglcr) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2024-12-16] \[**`dep.`**] \[**`oth.`**]
 * Serial Section Microscopy Image Inpainting Guided by Axial Optical Flow. \[[PUB](https://doi.org/10.1145/3664647.3681023)] \[[CODE](https://github.com/chengyr1999/FlowInpaint/) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2024-12-18]
+* Exploring Matching Rates: From Keypoint Selection to Camera Relocalization. \[[PUB](https://doi.org/10.1145/3664647.3681628)] \[[CODE](https://github.com/DUT-ICCD/KP-Guided-Reloc) ⭐ 0 | 🐛 1 | 📅 2026-04-08] \[**`dep.`**]
 * 3DPCP-Net: A Lightweight Progressive 3D Correspondence Pruning Network for Accurate and Efficient Point Cloud Registration. \[[PUB](https://doi.org/10.1145/3664647.3681320)] \[[CODE](https://github.com/jtw220/3DPCP-Net)]
 * Bridging the Modality Gap: Dimension Information Alignment and Sparse Spatial Constraint for Image-Text Matching. \[[PUB](https://doi.org/10.1145/3664647.3681424)]
 * Document Registration: Towards Automated Labeling of Pixel-Level Alignment Between Warped-Flat Documents. \[[PUB](https://doi.org/10.1145/3664647.3681548)]
@@ -889,91 +1310,193 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### INFOCOM
 
+* Stitching the Spectrum: Semantic Spectrum Segmentation with Wideband Signal Stitching. \[[PUB](https://doi.org/10.1109/INFOCOM52122.2024.10621332)] \[[CODE](https://github.com/uvaydovd/spectrum_sensing_stitching) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2024-05-23] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * LoRaPCR: Long Range Point Cloud Registration through Multi-hop Relays in VANETs. \[[PUB](https://doi.org/10.1109/INFOCOM52122.2024.10621158)] \[**`pc.`**]
 
 ### MOBICOM
 
 * Health-MR: A Mixed Reality-Based Patient Registration and Monitor Medical System. \[[PUB](https://doi.org/10.1145/3636534.3696214)] \[**`medi.`**]
+* RECAP: 3D Traffic Reconstruction. \[[PUB](https://doi.org/10.1145/3636534.3690691)] \[**`pc.`**]
 
 ### NAACL
 
 * ComCLIP: Training-Free Compositional Image and Text Matching. \[[PUB](https://doi.org/10.18653/v1/2024.naacl-long.370)] \[[CODE](https://github.com/eric-ai-lab/ComCLIP) ⭐ 37 | 🐛 1 | 🌐 Python | 📅 2024-08-18] \[**`dep.`**]
+* REMATCH: Robust and Efficient Matching of Local Knowledge Graphs to Improve Structural and Semantic Similarity. \[[PUB](https://aclanthology.org/2024.findings-naacl.64/)] \[[CODE](https://github.com/osome-iu/Rematch-RARE) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2025-06-26] \[**`data.`**]
 * DEMO: A Statistical Perspective for Efficient Image-Text Matching. \[[PUB](https://doi.org/10.18653/v1/2024.naacl-long.21)]
 
 ### WWW
 
 * Automating Website Registration for Studying GDPR Compliance. \[[PUB](https://doi.org/10.1145/3589334.3645709)]
+* Globally Interpretable Graph Learning via Distribution Matching. \[[PUB](https://doi.org/10.1145/3589334.3645674)] \[**`dep.`**]
+* Matching Feature Separation Network for Domain Adaptation in Entity Matching. \[[PUB](https://doi.org/10.1145/3589334.3645397)] \[**`data.`**] \[**`dep.`**]
+
+### CCS
+
+* Membership Inference Attacks against Vision Transformers: Mosaic MixUp Training to the Defense. \[[PUB](https://doi.org/10.1145/3658644.3690268)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+
+### FOCS
+
+* Fully Dynamic Matching and Ordered Ruzsa-Szemerédi Graphs. \[[PUB](https://doi.org/10.1109/FOCS61266.2024.00027)]
+
+### ICDE
+
+* Large Subgraph Matching: A Comprehensive and Efficient Approach for Heterogeneous Graphs. \[[PUB](https://doi.org/10.1109/ICDE60146.2024.00231)] \[**`oth.`**]
+* Matching Knowledge Graphs in Entity Embedding Spaces: An Experimental Study \[Extended Abstract]. \[[PUB](https://doi.org/10.1109/ICDE60146.2024.00502)] \[**`data.`**] \[**`dep.`**]
+* NewSP: A New Search Process for Continuous Subgraph Matching over Dynamic Graphs. \[[PUB](https://doi.org/10.1109/ICDE60146.2024.00257)] \[**`oth.`**]
+* Wings: Efficient Online Multiple Graph Pattern Matching. \[[PUB](https://doi.org/10.1109/ICDE60146.2024.00260)]
+
+### KDD
+
+* Certified Robustness on Visual Graph Matching via Searching Optimal Smoothing Range. \[[PUB](https://doi.org/10.1145/3637528.3671852)] \[**`data.`**] \[**`oth.`**]
+* MGMatch: Fast Matchmaking with Nonlinear Objective and Constraints via Multimodal Deep Graph Learning. \[[PUB](https://doi.org/10.1145/3637528.3671553)] \[**`dep.`**]
+
+### NDSS
+
+* SigmaDiff: Semantics-Aware Deep Graph Matching for Pseudocode Diffing. \[[PUB](https://www.ndss-symposium.org/ndss-paper/sigmadiff-semantics-aware-deep-graph-matching-for-pseudocode-diffing/)] \[**`oth.`**]
+
+### NSDI
+
+* VILAM: Infrastructure-assisted 3D Visual Localization and Mapping for Autonomous Driving. \[[PUB](https://www.usenix.org/conference/nsdi24/presentation/cui)] \[**`pc.`**] \[**`dep.`**]
+
+### STOC
+
+* A Flat Wall Theorem for Matching Minors in Bipartite Graphs. \[[PUB](https://doi.org/10.1145/3618260.3649774)]
+* Near-Optimal Dynamic Rounding of Fractional Matchings in Bipartite Graphs. \[[PUB](https://doi.org/10.1145/3618260.3649648)]
+
+### TC
+
+* A GPU-Enabled Real-Time Framework for Compressing and Rendering Volumetric Videos. \[[PUB](https://doi.org/10.1109/TC.2023.3343104)] \[**`pc.`**]
+
+### VLDB
+
+* X-Blossom: Massive Parallelization of Graph Maximum Matching. \[[PUB](https://www.vldb.org/pvldb/vol18/p3339-fan.pdf)]
 
 ## 2023
 
 ### CVPR
 
+* Iterative Geometry Encoding Volume for Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Xu_Iterative_Geometry_Encoding_Volume_for_Stereo_Matching_CVPR_2023_paper.html)] \[[CODE](https://github.com/gangweiX/IGEV) ⭐ 701 | 🐛 38 | 🌐 Python | 📅 2025-06-03] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * 3D Registration with Maximal Cliques. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.01702)] \[[CODE](https://github.com/zhangxy0517/3D-Registration-with-Maximal-Cliques) ⭐ 548 | 🐛 42 | 🌐 C++ | 📅 2026-03-30] \[**`pc.`**]
+* DKM: Dense Kernelized Feature Matching for Geometry Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Edstedt_DKM_Dense_Kernelized_Feature_Matching_for_Geometry_Estimation_CVPR_2023_paper.html)] \[[CODE](https://github.com/Parskatt/DKM) ⭐ 492 | 🐛 21 | 🌐 Python | 📅 2024-05-03]
+* Stitchable Neural Networks. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Pan_Stitchable_Neural_Networks_CVPR_2023_paper.html)] \[[CODE](https://github.com/ziplab/SN-Net) ⭐ 247 | 🐛 0 | 🌐 Python | 📅 2023-03-28] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Robust Multiview Point Cloud Registration with Reliable Pose Graph Initialization and History Reweighting. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00917)] \[[CODE](https://github.com/WHU-USI3DV/SGHR) ⭐ 227 | 🐛 5 | 🌐 Python | 📅 2024-05-31] \[**`pc.`**]
+* DeepMapping2: Self-Supervised Large-Scale LiDAR Map Optimization. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Chen_DeepMapping2_Self-Supervised_Large-Scale_LiDAR_Map_Optimization_CVPR_2023_paper.html)] \[[CODE](https://github.com/ai4ce/DeepMapping2) ⚠️ Archived] \[**`pc.`**] \[**`dep.`**]
+* Hidden Gems: 4D Radar Scene Flow Learning Using Cross-Modal Supervision. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Ding_Hidden_Gems_4D_Radar_Scene_Flow_Learning_Using_Cross-Modal_Supervision_CVPR_2023_paper.html)] \[[CODE](https://github.com/Toytiny/CMFlow) ⭐ 144 | 🐛 0 | 🌐 Python | 📅 2023-07-17] \[**`dep.`**] \[**`oth.`**]
 * Deep Graph-based Spatial Consistency for Robust Non-rigid Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00522)] \[[CODE](https://github.com/qinzheng93/GraphSCNet) ⭐ 109 | 🐛 6 | 🌐 Python | 📅 2023-06-15] \[**`pc.`**]
 * BUFFER: Balancing Accuracy, Efficiency, and Generalizability in Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00127)] \[[CODE](https://github.com/aosheng1996/BUFFER) ⭐ 101 | 🐛 13 | 🌐 Python | 📅 2026-02-12] \[**`pc.`**]
 * Rethinking Optical Flow from Geometric Matching Consistent Perspective. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00135)] \[[CODE](https://github.com/DQiaole/MatchFlow) ⭐ 100 | 🐛 1 | 🌐 Python | 📅 2023-03-16]
 * Learning Semantic Relationship among Instances for Image-Text Matching. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.01455)] \[[CODE](https://github.com/CrossmodalGroup/HREM) ⭐ 93 | 🐛 1 | 🌐 Python | 📅 2025-04-21]
+* Enhancing Deformable Local Features by Jointly Learning To Detect and Describe Keypoints. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Potje_Enhancing_Deformable_Local_Features_by_Jointly_Learning_To_Detect_and_CVPR_2023_paper.html)] \[[CODE](https://github.com/verlab/DALF_CVPR_2023) ⭐ 76 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2023-12-18] \[**`pc.`**] \[**`oth.`**]
+* GradICON: Approximate Diffeomorphisms via Gradient Inverse Consistency. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Tian_GradICON_Approximate_Diffeomorphisms_via_Gradient_Inverse_Consistency_CVPR_2023_paper.html)] \[[CODE](https://github.com/uncbiag/ICON) ⭐ 68 | 🐛 19 | 🌐 Jupyter Notebook | 📅 2026-11-10] \[**`medi.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* SCOOP: Self-Supervised Correspondence and Optimization-Based Scene Flow. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Lang_SCOOP_Self-Supervised_Correspondence_and_Optimization-Based_Scene_Flow_CVPR_2023_paper.html)] \[[CODE](https://github.com/itailang/scoop) ⭐ 66 | 🐛 0 | 🌐 Python | 📅 2023-06-25] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Unsupervised Visible-Infrared Person Re-Identification via Progressive Graph Matching and Alternate Learning. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Wu_Unsupervised_Visible-Infrared_Person_Re-Identification_via_Progressive_Graph_Matching_and_Alternate_CVPR_2023_paper.html)] \[[CODE](https://github.com/zesenwu23/usl-vi-reid) ⭐ 60 | 🐛 3 | 🌐 Python | 📅 2024-06-29] \[**`oth.`**]
+* Learning the Distribution of Errors in Stereo Matching for Joint Disparity and Uncertainty Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Chen_Learning_the_Distribution_of_Errors_in_Stereo_Matching_for_Joint_CVPR_2023_paper.html)] \[[CODE](https://github.com/lly00412/SEDNet.git) ⭐ 55 | 🐛 0 | 🌐 Python | 📅 2023-05-31] \[**`oth.`**]
 * Fine-grained Image-text Matching by Cross-modal Hard Aligning Network. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.01847)] \[[CODE](https://github.com/ppanzx/CHAN) ⭐ 54 | 🐛 0 | 🌐 Python | 📅 2023-09-13] \[**`dep.`**]
 * Indescribable Multi-modal Spatial Evaluator. \[[PUB](https://arxiv.org/pdf/2303.00369.pdf)] \[[CODE](https://github.com/Kid-Liet/IMSE) ⭐ 46 | 🐛 4 | 🌐 Python | 📅 2023-04-03] \[**`medi.`**]
 * Robust Outlier Rejection for 3D Registration with Variational Bayes. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00117)] \[[CODE](https://github.com/Jiang-HB/VBReg) ⭐ 45 | 🐛 7 | 🌐 Python | 📅 2024-12-11] \[**`pc.`**]
+* Adaptive Assignment for Geometry Aware Local Feature Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Huang_Adaptive_Assignment_for_Geometry_Aware_Local_Feature_Matching_CVPR_2023_paper.html)] \[[CODE](https://github.com/AbyssGaze/AdaMatcher) ⭐ 39 | 🐛 3 | 📅 2023-07-20]
+* Self-Supervised 3D Scene Flow Estimation Guided by Superpoints. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Shen_Self-Supervised_3D_Scene_Flow_Estimation_Guided_by_Superpoints_CVPR_2023_paper.html)] \[[CODE](https://github.com/supersyq/spflownet) ⭐ 26 | 🐛 1 | 🌐 Makefile | 📅 2023-08-24] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * Joint Appearance and Motion Learning for Efficient Rolling Shutter Correction. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00549)] \[[CODE](https://github.com/GitCVfb/JAMNet) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2023-05-29] \[**`dep.`**]
 * PMatch: Paired Masked Image Modeling for Dense Geometric Matching. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.02098)] \[[CODE](https://github.com/ShngJZ/PMatch) ⭐ 24 | 🐛 6 | 🌐 Python | 📅 2025-06-20]
+* Depth Estimation From Indoor Panoramas With Neural Scene Representation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Chang_Depth_Estimation_From_Indoor_Panoramas_With_Neural_Scene_Representation_CVPR_2023_paper.html)] \[[CODE](https://github.com/WJ-Chang-42/IndoorPanoDepth) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2023-06-09] \[**`oth.`**]
+* Sliced Optimal Partial Transport. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Bai_Sliced_Optimal_Partial_Transport_CVPR_2023_paper.html)] \[[CODE](https://github.com/Baio0/sliced_opt) ⭐ 14 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2024-06-03] \[**`pc.`**]
 * Tangentially Elongated Gaussian Belief Propagation for Event-Based Incremental Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.02101)] \[[CODE](https://github.com/DensoITLab/tegbp/) ⭐ 11 | 🐛 5 | 🌐 MATLAB | 📅 2023-05-10]
+* Conjugate Product Graphs for Globally Optimal 2D-3D Shape Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Roetzer_Conjugate_Product_Graphs_for_Globally_Optimal_2D-3D_Shape_Matching_CVPR_2023_paper.html)] \[[CODE](https://github.com/paul0noah/sm-2D3D) ⭐ 9 | 🐛 0 | 🌐 C++ | 📅 2025-11-27] \[**`pc.`**]
+* Correspondence Transformers With Asymmetric Feature Learning and Matching Flow Super-Resolution. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Sun_Correspondence_Transformers_With_Asymmetric_Feature_Learning_and_Matching_Flow_Super-Resolution_CVPR_2023_paper.html)] \[[CODE](https://github.com/YXSUNMADMAX/ACTR) ⭐ 7 | 🐛 4 | 🌐 Python | 📅 2023-09-11] \[**`dep.`**]
+* Adaptive Annealing for Robust Geometric Estimation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Sidhartha_Adaptive_Annealing_for_Robust_Geometric_Estimation_CVPR_2023_paper.html)] \[**`pc.`**]
+* Adaptive Spot-Guided Transformer for Consistent Local Feature Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Yu_Adaptive_Spot-Guided_Transformer_for_Consistent_Local_Feature_Matching_CVPR_2023_paper.html)] \[**`dep.`**]
 * AnyFlow: Arbitrary Scale Optical Flow with Implicit Neural Representation. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00528)]
+* Deep Learning of Partial Graph Matching via Differentiable Top-K. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Deep_Learning_of_Partial_Graph_Matching_via_Differentiable_Top-K_CVPR_2023_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * DistractFlow: Improving Optical Flow Estimation via Realistic Distractions and Pseudo-Labeling. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.01316)]
+* Domain Generalized Stereo Matching via Hierarchical Visual Transformation. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Chang_Domain_Generalized_Stereo_Matching_via_Hierarchical_Visual_Transformation_CVPR_2023_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * FlowFormer++: Masked Cost Volume Autoencoding for Pretraining Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00160)]
+* G-MSM: Unsupervised Multi-Shape Matching With Graph-Based Affinity Priors. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Eisenberger_G-MSM_Unsupervised_Multi-Shape_Matching_With_Graph-Based_Affinity_Priors_CVPR_2023_paper.html)] \[**`pc.`**] \[**`dep.`**]
+* High-Frequency Stereo Matching Network. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Implicit Neural Head Synthesis via Controllable Local Deformation Fields. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00048)]
 * Instant Multi-View Head Capture through Learnable Registration. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00081)]
 * Local-to-Global Registration for Bundle-Adjusting Neural Radiance Fields. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00799)]
+* Masked Representation Learning for Domain Generalized Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Rao_Masked_Representation_Learning_for_Domain_Generalized_Stereo_Matching_CVPR_2023_paper.html)] \[**`dep.`**] \[**`oth.`**]
+* Neural Intrinsic Embedding for Non-Rigid Point Cloud Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Jiang_Neural_Intrinsic_Embedding_for_Non-Rigid_Point_Cloud_Matching_CVPR_2023_paper.html)] \[**`pc.`**] \[**`dep.`**]
 * ObjectMatch: Robust Registration using Canonical Object Correspondences. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.01257)]
+* PanoSwin: A Pano-Style Swin Transformer for Panorama Understanding. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Ling_PanoSwin_A_Pano-Style_Swin_Transformer_for_Panorama_Understanding_CVPR_2023_paper.html)] \[**`dep.`**] \[**`oth.`**]
+* PATS: Patch Area Transportation With Subdivision for Local Feature Matching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Ni_PATS_Patch_Area_Transportation_With_Subdivision_for_Local_Feature_Matching_CVPR_2023_paper.html)] \[**`dep.`**] \[**`oth.`**]
 * PEAL: Prior-embedded Explicit Attention Learning for Low-overlap Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.01698)] \[**`pc.`**]
 * Spring: A High-Resolution High-Detail Dataset and Benchmark for Scene Flow, Optical Flow and Stereo. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00482)]
 * Unsupervised Cumulative Domain Adaptation for Foggy Scene Optical Flow. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.00923)] \[**`oth.`**]
+* Unsupervised Deep Asymmetric Stereo Matching With Spatially-Adaptive Self-Similarity. \[[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Song_Unsupervised_Deep_Asymmetric_Stereo_Matching_With_Spatially-Adaptive_Self-Similarity_CVPR_2023_paper.html)] \[**`oth.`**]
 * Unsupervised Deep Probabilistic Approach for Partial Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52729.2023.01308)] \[**`pc.`**]
 
 ### ICCV
 
-* GlueStick: Robust Image Matching by Sticking Points and Lines Together. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00890)] \[[CODE](https://github.com/cvg/GlueStick) ⭐ 689 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-04-07]
-* VideoFlow: Exploiting Temporal Cues for Multi-frame Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01146)] \[[CODE](https://github.com/XiaoyuShi97/VideoFlow) ⭐ 337 | 🐛 4 | 🌐 Python | 📅 2023-09-20]
-* Parallax-Tolerant Unsupervised Deep Image Stitching. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00680)] \[[CODE](https://github.com/nie-lang/UDIS2) ⭐ 326 | 🐛 36 | 🌐 Python | 📅 2024-10-29]
-* 2D3D-MATR: 2D-3D Matching Transformer for Detection-free Registration between Images and Point Clouds. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01299)] \[[CODE](https://github.com/minhaolee/2D3DMATR) ⭐ 157 | 🐛 14 | 🌐 Python | 📅 2023-10-27] \[**`pc.`**]
-* RegFormer: An Efficient Projection-Aware Transformer Network for Large-Scale Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00776)] \[[CODE](https://github.com/IRMVLab/RegFormer) ⭐ 154 | 🐛 10 | 🌐 Python | 📅 2025-11-30] \[**`pc.`**]
+* LightGlue: Local Feature Matching at Light Speed. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Lindenberger_LightGlue_Local_Feature_Matching_at_Light_Speed_ICCV_2023_paper.html)] \[[CODE](https://github.com/cvg/lightglue) ⭐ 4,959 | 🐛 109 | 🌐 Python | 📅 2026-10-25] \[**`pc.`**] \[**`dep.`**]
+* GlueStick: Robust Image Matching by Sticking Points and Lines Together. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00890)] \[[CODE](https://github.com/cvg/GlueStick) ⭐ 692 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-04-07]
+* SiLK: Simple Learned Keypoints. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Gleize_SiLK_Simple_Learned_Keypoints_ICCV_2023_paper.html)] \[[CODE](https://github.com/facebookresearch/silk) ⭐ 689 | 🐛 14 | 🌐 Gnuplot | 📅 2026-10-20] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* VideoFlow: Exploiting Temporal Cues for Multi-frame Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01146)] \[[CODE](https://github.com/XiaoyuShi97/VideoFlow) ⭐ 336 | 🐛 4 | 🌐 Python | 📅 2023-09-20]
+* Parallax-Tolerant Unsupervised Deep Image Stitching. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00680)] \[[CODE](https://github.com/nie-lang/UDIS2) ⭐ 329 | 🐛 36 | 🌐 Python | 📅 2024-10-29]
+* Generalized Differentiable RANSAC. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Wei_Generalized_Differentiable_RANSAC_ICCV_2023_paper.html)] \[[CODE](https://github.com/weitong8591/differentiable_ransac) ⭐ 211 | 🐛 2 | 🌐 Python | 📅 2023-12-21] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
+* 2D3D-MATR: 2D-3D Matching Transformer for Detection-free Registration between Images and Point Clouds. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01299)] \[[CODE](https://github.com/minhaolee/2D3DMATR) ⭐ 158 | 🐛 14 | 🌐 Python | 📅 2023-10-27] \[**`pc.`**]
+* RegFormer: An Efficient Projection-Aware Transformer Network for Large-Scale Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00776)] \[[CODE](https://github.com/IRMVLab/RegFormer) ⭐ 153 | 🐛 10 | 🌐 Python | 📅 2025-11-30] \[**`pc.`**]
+* Fast Neural Scene Flow. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Li_Fast_Neural_Scene_Flow_ICCV_2023_paper.html)] \[[CODE](https://github.com/lilac-lee/fastnsf) ⭐ 80 | 🐛 3 | 🌐 Python | 📅 2023-10-26] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * DReg-NeRF: Deep Registration for Neural Radiance Fields. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.02075)] \[[CODE](https://github.com/AIBluefisher/DReg-NeRF) ⭐ 69 | 🐛 5 | 🌐 Python | 📅 2023-09-04]
 * MPI-Flow: Learning Realistic Optical Flow with Multiplane Images. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01274)] \[[CODE](https://github.com/Sharpiless/MPI-Flow) ⭐ 66 | 🐛 2 | 🌐 Python | 📅 2024-05-07]
+* EP2P-Loc: End-to-End 3D Point to 2D Pixel Localization for Large-Scale Visual Localization. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Kim_EP2P-Loc_End-to-End_3D_Point_to_2D_Pixel_Localization_for_Large-Scale_ICCV_2023_paper.html)] \[[CODE](https://github.com/minnjung/ep2p-loc) ⭐ 63 | 🐛 2 | 🌐 Python | 📅 2023-10-16] \[**`pc.`**] \[**`dep.`**]
+* ELFNet: Evidential Local-global Fusion for Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Lou_ELFNet_Evidential_Local-global_Fusion_for_Stereo_Matching_ICCV_2023_paper.html)] \[[CODE](https://github.com/jimmy19991222/ELFNet) ⭐ 50 | 🐛 8 | 🌐 Python | 📅 2023-12-26] \[**`dep.`**] \[**`oth.`**]
 * GAFlow: Incorporating Gaussian Attention into Optical Flow. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00884)] \[[CODE](https://github.com/LA30/GAFlow) ⭐ 42 | 🐛 2 | 🌐 Python | 📅 2023-10-11]
 * TMA: Temporal Motion Aggregation for Event-based Optical Flow. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00888)] \[[CODE](https://github.com/ispc-lab/TMA) ⭐ 35 | 🐛 4 | 🌐 Python | 📅 2024-03-08]
 * Density-invariant Features for Distant Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01670)] \[[CODE](https://github.com/liuQuan98/GCL) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2024-08-06] \[**`pc.`**]
 * AccFlow: Backward Accumulation for Long-Range Optical Flow. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01113)] \[[CODE](https://github.com/mulns/AccFlow) ⭐ 27 | 🐛 4 | 🌐 Python | 📅 2026-01-26]
 * SemARFlow: Injecting Semantics into Unsupervised Optical Flow Estimation for Autonomous Driving. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00877)] \[[CODE](https://github.com/duke-vision/semantic-unsup-flow-release) ⭐ 25 | 🐛 2 | 🌐 Python | 📅 2023-10-08]
 * PointMBF: A Multi-scale Bidirectional Fusion Network for Unsupervised RGB-D Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01622)] \[[CODE](https://github.com/phdymz/PointMBF) ⭐ 21 | 🐛 3 | 🌐 Python | 📅 2023-10-06] \[**`pc.`**]
+* Graph Matching with Bi-level Noisy Correspondence. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Lin_Graph_Matching_with_Bi-level_Noisy_Correspondence_ICCV_2023_paper.html)] \[[CODE](https://github.com/XLearning-SCU/2023-ICCV-COMMON) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2023-07-28] \[**`data.`**] \[**`oth.`**]
 * Chasing clouds: Differentiable volumetric rasterisation of point clouds as a  highly efficient and accurate loss for large-scale deformable 3D registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00737)] \[[CODE](https://github.com/mattiaspaul/ChasingClouds) ⭐ 18 | 🐛 2 | 🌐 Python | 📅 2024-05-20] \[**`pc.`**]
-* Explicit Motion Disentangling for Efficient Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00873)] \[[CODE](https://github.com/gddcx/EMD-Flow) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2023-10-11] \[**`oth.`**]
+* Explicit Motion Disentangling for Efficient Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00873)] \[[CODE](https://github.com/gddcx/EMD-Flow) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2023-10-11] \[**`oth.`**]
+* Learning Symmetry-Aware Geometry Correspondences for 6D Object Pose Estimation. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Zhao_Learning_Symmetry-Aware_Geometry_Correspondences_for_6D_Object_Pose_Estimation_ICCV_2023_paper.html)] \[[CODE](https://github.com/hikvision-research/GCPose) ⭐ 17 | 🐛 2 | 📅 2023-11-05] \[**`pc.`**]
+* DELFlow: Dense Efficient Learning of Scene Flow for Large-Scale Point Clouds. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Peng_DELFlow_Dense_Efficient_Learning_of_Scene_Flow_for_Large-Scale_Point_ICCV_2023_paper.html)] \[[CODE](https://github.com/irmvlab/delflow) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2024-04-13] \[**`pc.`**] \[**`data.`**] \[**`oth.`**]
 * Learning Optical Flow from Event Camera with Rendered Dataset. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00903)] \[[CODE](https://github.com/boomluo02/ADMFlow) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2023-12-11]
 * Rethinking Point Cloud Registration as Masking and Reconstruction. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01624)] \[[CODE](https://github.com/CGuangyan-BIT/MRA) ⭐ 10 | 🐛 1 | 📅 2023-08-14] \[**`pc.`**]
+* Multi-Scale Bidirectional Recurrent Network with Hybrid Correlation for Point Cloud Based Scene Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Cheng_Multi-Scale_Bidirectional_Recurrent_Network_with_Hybrid_Correlation_for_Point_Cloud_ICCV_2023_paper.html)] \[[CODE](https://github.com/cwc1260/MSBRN) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2023-07-26] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * Towards Nonlinear-Motion-Aware and Occlusion-Robust Rolling Shutter Correction. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00980)] \[[CODE](https://github.com/DelinQu/qrsc) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2024-03-20]
+* IHNet: Iterative Hierarchical Network Guided by High-Resolution Estimated Information for Scene Flow Estimation. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Wang_IHNet_Iterative_Hierarchical_Network_Guided_by_High-Resolution_Estimated_Information_for_ICCV_2023_paper.html)] \[[CODE](https://github.com/wangyunlhr/IHNet) ⭐ 0 | 🐛 1 | 📅 2023-08-09] \[**`pc.`**] \[**`oth.`**]
 * AutoSynth: Learning to Generate 3D Training Data for Object Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00827)] \[**`pc.`**]
 * Batch-based Model Registration for Fast 3D Sherd Reconstruction. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01335)]
+* Boosting Few-shot Action Recognition with Graph-guided Hybrid Matching. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Xing_Boosting_Few-shot_Action_Recognition_with_Graph-guided_Hybrid_Matching_ICCV_2023_paper.html)] \[[CODE](https://github.com/jiazheng-xing/GgHM)] \[**`dep.`**]
 * Center-Based Decoupled Point Cloud Registration for 6D Object Pose Estimation. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00317)] \[[CODE](https://github.com/JiangHB/CenterReg)] \[**`pc.`**]
 * CroCo v2: Improved Cross-view Completion Pre-training for Stereo Matching and Optical Flow. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01647)]
+* EMR-MSF: Self-Supervised Recurrent Monocular Scene Flow Exploiting Ego-Motion Rigidity. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_EMR-MSF_Self-Supervised_Recurrent_Monocular_Scene_Flow_Exploiting_Ego-Motion_Rigidity_ICCV_2023_paper.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* End2End Multi-View Feature Matching with Differentiable Pose Optimization. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Roessle_End2End_Multi-View_Feature_Matching_with_Differentiable_Pose_Optimization_ICCV_2023_paper.html)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 * Event-based Temporally Dense Optical Flow Estimation with Sequential Learning. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00901)]
+* Forward Flow for Novel View Synthesis of Dynamic Scenes. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Guo_Forward_Flow_for_Novel_View_Synthesis_of_Dynamic_Scenes_ICCV_2023_paper.html)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
+* GraphAlign: Enhancing Accurate Feature Alignment by Graph matching for Multi-Modal 3D Object Detection. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Song_GraphAlign_Enhancing_Accurate_Feature_Alignment_by_Graph_matching_for_Multi-Modal_ICCV_2023_paper.html)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Grounded Image Text Matching with Mismatched Relation Reasoning. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00278)]
+* Guiding Local Feature Matching with Surface Curvature. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Wang_Guiding_Local_Feature_Matching_with_Surface_Curvature_ICCV_2023_paper.html)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 * Improving Transformer-based Image Matching by Cascaded Capturing Spatially Informative Keypoints. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01114)]
+* Leveraging Intrinsic Properties for Non-Rigid Garment Alignment. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Lin_Leveraging_Intrinsic_Properties_for_Non-Rigid_Garment_Alignment_ICCV_2023_paper.html)] \[**`pc.`**] \[**`data.`**] \[**`oth.`**]
 * Occ2Net: Robust Image Matching Based on 3D Occupancy Estimation for Occluded Regions. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00885)]
 * Occluded Gait Recognition via Silhouette Registration Guided by Automated Occlusion Degree Estimation. \[[PUB](https://doi.org/10.1109/ICCVW60793.2023.00344)]
+* Panoramas from Photons. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Jungerman_Panoramas_from_Photons_ICCV_2023_paper.html)] \[**`rs.`**]
+* Parameterized Cost Volume for Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Zeng_Parameterized_Cost_Volume_for_Stereo_Matching_ICCV_2023_paper.html)] \[**`oth.`**]
 * Point-TTA: Test-Time Adaptation for Point Cloud Registration Using Multitask Meta-Auxiliary Learning. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01512)] \[**`pc.`**]
 * Preserving Tumor Volumes for Unsupervised Medical Image Registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01939)]
 * RPEFlow: Multimodal Fusion of RGB-PointCloud-Event for Joint Optical Flow and Scene Flow Estimation. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00920)]
+* Scene-Aware Feature Matching. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Lu_Scene-Aware_Feature_Matching_ICCV_2023_paper.html)] \[**`dep.`**] \[**`oth.`**]
+* Semantic Attention Flow Fields for Monocular Dynamic Scene Decomposition. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Liang_Semantic_Attention_Flow_Fields_for_Monocular_Dynamic_Scene_Decomposition_ICCV_2023_paper.html)] \[**`oth.`**]
 * SIRA-PCR: Sim-to-Real Adaptation for 3D Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01324)] \[[CODE](https://github.com/Chen-Suyi/SIRA_Pytorc.h)] \[**`pc.`**]
+* Synchronize Feature Extracting and Matching: A Single Branch Framework for 3D Object Tracking. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Ma_Synchronize_Feature_Extracting_and_Matching_A_Single_Branch_Framework_for_ICCV_2023_paper.html)] \[**`pc.`**] \[**`data.`**] \[**`dep.`**]
 * Taming Contrast Maximization for Learning Sequential, Low-latency, Event-based Optical Flow. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.00889)]
 * Towards Saner Deep Image Registration. \[[PUB](https://doi.org/10.1109/ICCV51070.2023.01145)]
+* Uncertainty Guided Adaptive Warping for Robust and Efficient Stereo Matching. \[[PUB](https://openaccess.thecvf.com/content/ICCV2023/html/Jing_Uncertainty_Guided_Adaptive_Warping_for_Robust_and_Efficient_Stereo_Matching_ICCV_2023_paper.html)] \[**`dep.`**] \[**`oth.`**]
 
 ### NeurIPS
 
+* LVM-Med: Learning Large-Scale Self-Supervised Vision Models for Medical Imaging via Second-order Graph Matching. \[[PUB](https://papers.nips.cc/paper_files/paper/2023/hash/58cc11cda2a2679e8af5c6317aed0af8-Abstract-Conference.html)] \[[CODE](https://github.com/duyhominhnguyen/LVM-Med) ⭐ 217 | 🐛 5 | 🌐 Python | 📅 2025-03-18] \[**`medi.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* FlowCam: Training Generalizable 3D Radiance Fields without Camera Poses via Pixel-Aligned Scene Flow. \[[PUB](https://papers.nips.cc/paper_files/paper/2023/hash/0534abc9e6db91683d82186ef0d68202-Abstract-Conference.html)] \[[CODE](https://github.com/cameronosmith/FlowCam) ⭐ 147 | 🐛 9 | 🌐 Python | 📅 2023-07-09] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Differentiable Registration of Images and LiDAR Point Clouds with VoxelPoint-to-Pixel Matching. \[[PUB](https://proceedings.neurips.cc//paper_files/paper/2023/hash/a0a53fefef4c2ad72d5ab79703ba70cb-Abstract-Conference.html)] \[[CODE](https://github.com/junshengzhou/VP2P-Match) ⭐ 139 | 🐛 8 | 🌐 Python | 📅 2023-12-08] \[**`pc.`**]
+* GMSF: Global Matching Scene Flow. \[[PUB](https://papers.nips.cc/paper_files/paper/2023/hash/cb1c4782f159b55380b4584671c4fd88-Abstract-Conference.html)] \[[CODE](https://github.com/ZhangYushan3/GMSF) ⭐ 44 | 🐛 0 | 🌐 Python | 📅 2024-03-17] \[**`pc.`**] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* PanoGRF: Generalizable Spherical Radiance Fields for Wide-baseline Panoramas. \[[PUB](https://papers.nips.cc/paper_files/paper/2023/hash/16049e0c3f47899091ac46f8b3afb178-Abstract-Conference.html)] \[[CODE](https://github.com/thucz/PanoGRF) ⭐ 41 | 🐛 2 | 🌐 Python | 📅 2024-10-10] \[**`nat.`**] \[**`data.`**] \[**`oth.`**]
 * Non-Rigid Shape Registration via Deep Functional Maps Prior. \[[PUB](https://proceedings.neurips.cc//paper_files/paper/2023/hash/b654d6150630a5ba5df7a55621390daf-Abstract-Conference.html)] \[[CODE](https://github.com/rqhuang88/DFR) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2024-04-23]
 * Continuous Parametric Optical Flow. \[[PUB](http://papers.nips.cc/paper_files/paper/2023/hash/49f42aafbcce59b2665640cb9f3d794f-Abstract-Conference.html)]
 * E2PNet: Event to Point Cloud Registration with Spatio-Temporal Representation Learning. \[[PUB](https://proceedings.neurips.cc//paper_files/paper/2023/hash/3a2d1bf9bc0a9794cf82c1341a7a75e6-Abstract-Conference.html)] \[**`pc.`**]
+* Improving Graph Matching with Positional Reconstruction Encoder-Decoder Network. \[[PUB](https://papers.nips.cc/paper_files/paper/2023/hash/6cd3ac24cdb789beeaa9f7145670fcae-Abstract-Conference.html)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 * Lung250M-4B: A Combined 3D Dataset for CT- and Point Cloud-Based Intra-Patient Lung Registration. \[[PUB](http://papers.nips.cc/paper_files/paper/2023/hash/abf37695a4562ac4c05194d717d47eec-Abstract-Datasets_and_Benchmarks.html)] \[**`data.`**] \[**`pc.`**]
 * SE(3) Diffusion Model-based Point Cloud Registration for Robust 6D Object Pose Estimation. \[[PUB](https://proceedings.neurips.cc//paper_files/paper/2023/hash/43069caa6776eac8bca4bfd74d4a476d-Abstract-Conference.html)] \[**`pc.`**]
 * Self-Supervised Motion Magnification by Backpropagating Through Optical Flow. \[[PUB](http://papers.nips.cc/paper_files/paper/2023/hash/00ed9ab006311be67879ecef8f80d7c5-Abstract-Conference.html)]
@@ -982,29 +1505,41 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### ICML
 
+* Rethinking Explaining Graph Neural Networks via Non-parametric Subgraph Matching. \[[PUB](https://proceedings.mlr.press/v202/wu23j.html)] \[[CODE](https://github.com/smiles724/MatchExplainer) ⭐ 10 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-06-14] \[**`dep.`**] \[**`oth.`**]
+* Efficient Algorithms for Exact Graph Matching on Correlated Stochastic Block Models with Constant Correlation. \[[PUB](https://proceedings.mlr.press/v202/yang23l.html)] \[[CODE](https://github.com/cabaksa/csbm_matching) ⭐ 0 | 🐛 0 | 🌐 MATLAB | 📅 2023-05-31] \[**`oth.`**]
+* SeedGNN: Graph Neural Network for Supervised Seeded Graph Matching. \[[PUB](https://proceedings.mlr.press/v202/yu23h.html)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Topologically Faithful Image Segmentation via Induced Matching of Persistence Barcodes. \[[PUB](https://proceedings.mlr.press/v202/stucki23a.html)]
+* Wasserstein Barycenter Matching for Graph Size Generalization of Message Passing Neural Networks. \[[PUB](https://proceedings.mlr.press/v202/chu23a.html)] \[**`dep.`**]
 
 ### ICLR
 
+* Mosaic Representation Learning for Self-supervised Visual Pre-training. \[[PUB](https://openreview.net/pdf?id=JAezPMehaUu)] \[[CODE](https://github.com/DerrickWang005/MosRep.git) ⭐ 15 | 🐛 1 | 🌐 Python | 📅 2023-04-07] \[**`dep.`**] \[**`oth.`**]
+* Revocable Deep Reinforcement Learning with Affinity Regularization for Outlier-Robust Graph Matching. \[[PUB](https://openreview.net/pdf?id=QjQibO3scV_)] \[[CODE](https://github.com/Thinklab-SJTU/RGM.git) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2023-02-13] \[**`dep.`**] \[**`oth.`**]
 * DFlow: Learning to Synthesize Better Optical Flow Datasets via a Differentiable Pipeline. \[[PUB](https://openreview.net/forum?id=5O2uzDusEN5)] \[**`oth.`**]
+* Matching receptor to odorant with protein language and graph neural networks. \[[PUB](https://openreview.net/pdf?id=q9VherQJd8_)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
 
 ### AAAI
 
+* TopicFM: Robust and Interpretable Topic-Assisted Feature Matching. \[[PUB](https://doi.org/10.1609/aaai.v37i2.25341)] \[[CODE](https://github.com/truongkhang/topicfm) ⭐ 118 | 🐛 3 | 🌐 Python | 📅 2026-01-04] \[**`dep.`**]
 * Fourier-Net: Fast Image Registration with Band-Limited Deformation. \[[PUB](https://doi.org/10.1609/aaai.v37i1.25182)] \[[CODE](https://github.com/xi-jia/Fourier-Net) ⭐ 70 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2024-10-11]
-* Stroke Extraction of Chinese Character Based on Deep Structure Deformable Image Registration. \[[PUB](https://doi.org/10.1609/aaai.v37i1.25220)] \[[CODE](https://github.com/MengLi-l1/StrokeExtraction) ⭐ 43 | 🐛 11 | 🌐 Python | 📅 2023-11-12] \[**`dep.`**]
+* Stroke Extraction of Chinese Character Based on Deep Structure Deformable Image Registration. \[[PUB](https://doi.org/10.1609/aaai.v37i1.25220)] \[[CODE](https://github.com/MengLi-l1/StrokeExtraction) ⭐ 44 | 🐛 11 | 🌐 Python | 📅 2023-11-12] \[**`dep.`**]
 * Rethinking Rotation Invariance with Point Cloud Registration. \[[PUB](https://doi.org/10.1609/aaai.v37i3.25438)] \[[CODE](https://github.com/Crane-YU/rethink_rotation) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2022-12-30] \[**`pc.`**]
 * Exploit Domain-Robust Optical Flow in Domain Adaptive Video Semantic Segmentation. \[[PUB](https://doi.org/10.1609/aaai.v37i1.25140)] \[[CODE](https://github.com/EdenHazardan/SFC) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2024-06-13] \[**`oth.`**]
 * Bidirectional Optical Flow NeRF: High Accuracy and High Quality under Fewer Views. \[[PUB](https://doi.org/10.1609/aaai.v37i1.25109)]
 * Learned Distributed Image Compression with Multi-Scale Patch Matching in Feature Domain. \[[PUB](https://doi.org/10.1609/aaai.v37i4.25551)] \[**`dep.`**]
 * MIDMs: Matching Interleaved Diffusion Models for Exemplar-Based Image Translation. \[[PUB](https://doi.org/10.1609/aaai.v37i2.25313)] \[**`dep.`**]
+* ParaFormer: Parallel Attention Transformer for Efficient Feature Matching. \[[PUB](https://doi.org/10.1609/aaai.v37i2.25275)] \[**`dep.`**] \[**`oth.`**]
 * Pixel-Wise Warping for Deep Image Stitching. \[[PUB](https://doi.org/10.1609/aaai.v37i1.25202)]
+* Self-Supervised Bidirectional Learning for Graph Matching. \[[PUB](https://doi.org/10.1609/aaai.v37i6.25943)] \[**`dep.`**] \[**`oth.`**]
 * Self-Supervised Joint Dynamic Scene Reconstruction and Optical Flow Estimation for Spiking Camera. \[[PUB](https://doi.org/10.1609/aaai.v37i1.25108)]
+* Universe Points Representation Learning for Partial Multi-Graph Matching. \[[PUB](https://doi.org/10.1609/aaai.v37i2.25290)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * Unsupervised Hierarchical Domain Adaptation for Adverse Weather Optical Flow. \[[PUB](https://doi.org/10.1609/aaai.v37i3.25490)] \[**`oth.`**]
 
 ### IJCAI
 
 * APR: Online Distant Point Cloud Registration through Aggregated Point Cloud Reconstruction. \[[PUB](https://doi.org/10.24963/ijcai.2023/134)] \[[CODE](https://github.com/liuQuan98/APR) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2024-01-16]
 * Image Composition with Depth Registration. \[[PUB](https://doi.org/10.24963/ijcai.2023/126)]
+* IMF: Integrating Matched Features Using Attentive Logit in Knowledge Distillation. \[[PUB](https://doi.org/10.24963/ijcai.2023/108)]
 * Spatially Constrained Adversarial Attack Detection and Localization in the Representation Space of Optical Flow Networks. \[[PUB](https://doi.org/10.24963/ijcai.2023/107)]
 * SSML-QNet: Scale-Separative Metric Learning Quadruplet Network for Multi-modal Image Patch Matching. \[[PUB](https://doi.org/10.24963/ijcai.2023/511)]
 
@@ -1014,10 +1549,18 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Reference-Based Image and Video Super-Resolution via $C{2}$-Matching. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3231089)] \[[CODE](https://github.com/yumingj/C2-Matching) ⭐ 222 | 🐛 21 | 🌐 Python | 📅 2024-02-26] \[**`data.`**]
 * Robust Point Cloud Registration Framework Based on Deep Graph Matching. \[[PUB](https://arxiv.org/abs/2103.04256)] \[[CODE](https://github.com/fukexue/RGM) ⭐ 148 | 🐛 10 | 🌐 Python | 📅 2021-06-26] \[**`pc.`**]
 * RoReg: Pairwise Point Cloud Registration with Oriented Descriptors and Local Rotations. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3244951)] \[[CODE](https://github.com/HpWang-whu/RoReg) ⭐ 139 | 🐛 4 | 🌐 Python | 📅 2024-02-19] \[**`pc.`**]
+* Certifiably Optimal Outlier-Robust Geometric Perception: Semidefinite Relaxations and Scalable Global Optimization. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3179463)] \[[CODE](https://github.com/MIT-SPARK/CertifiablyRobustPerception) ⭐ 125 | 🐛 0 | 🌐 MATLAB | 📅 2023-12-02] \[**`pc.`**]
 * Fast and Robust Non-Rigid Registration Using Accelerated Majorization-Minimization. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3247603)] \[[CODE](https://github.com/yaoyx689/AMM_NRR) ⭐ 73 | 🐛 1 | 🌐 C++ | 📅 2022-06-08] \[**`pc.`**]
 * SC${2}$2-PCR++: Rethinking the Generation and Selection for Efficient and Robust Point Cloud Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3272557)] \[[CODE](https://github.com/ZhiChen902/SC2-PCR-plusplus) ⭐ 64 | 🐛 3 | 🌐 Python | 📅 2023-12-21] \[**`pc.`**]
 * Formulating Event-Based Image Reconstruction as a Linear Inverse Problem With Deep Regularization Using Optical Flow. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3230727)] \[[CODE](https://github.com/tub-rip/event_based_image_rec_inverse_problem) ⭐ 44 | 🐛 4 | 🌐 Python | 📅 2024-11-09]
+* Digging Into Uncertainty-Based Pseudo-Label for Robust Stereo Matching. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3300976)] \[[CODE](https://github.com/gallenszl/ucfnet) ⭐ 14 | 🐛 3 | 📅 2023-09-15] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * HRegNet: A Hierarchical Network for Efficient and Accurate Outdoor LiDAR Point Cloud Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3284896)] \[[CODE](https://github.com/ispc-lab/HRegNet2) ⭐ 12 | 🐛 1 | 🌐 Python | 📅 2022-01-12] \[**`pc.`**]
+* 3D Point-Voxel Correlation Fields for Scene Flow Estimation. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3294355)] \[**`pc.`**] \[**`oth.`**]
+* A Deep Framework for Hyperspectral Image Fusion Between Different Satellites. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3229433)] \[**`rs.`**] \[**`dep.`**]
+* ASH: A Modern Framework for Parallel Spatial Hashing in 3D Perception. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3214347)] \[**`pc.`**]
+* Combinatorial Learning of Robust Deep Graph Matching: An Embedding Based Approach. \[[PUB](https://doi.org/10.1109/TPAMI.2020.3005590)] \[**`dep.`**] \[**`oth.`**]
+* Duality-Induced Regularizer for Semantic Matching Knowledge Graph Embeddings. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3161804)] \[**`data.`**]
+* Learning Probabilistic Coordinate Fields for Robust Correspondences. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3284487)] \[**`dep.`**] \[**`oth.`**]
 * $\mathcal {X}$-Metric: An N-Dimensional Information-Theoretic Framework for Groupwise Registration and Deep Combined Computing. \[[PUB](https://ieeexplore.ieee.org/document/9965747)]
 * Accurate 3-DoF Camera Geo-Localization via Ground-to-Satellite Image Matching. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3189702)]
 * An Approach to Robust ICP Initialization. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3287468)] \[**`pc.`**]
@@ -1030,15 +1573,22 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Learning General and Distinctive 3D Local Deep Descriptors for Point Cloud Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3175371)] \[**`pc.`**]
 * Multiway Non-Rigid Point Cloud Registration via Learned Functional Map Synchronization. \[[PUB](https://ieeexplore.ieee.org/document/9749887)] \[**`pc.`**]
 * MURF: Mutually Reinforcing Multi-Modal Image Registration and Fusion. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3283682)]
+* Optimization-Based Post-Training Quantization With Bit-Split and Stitching. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3159369)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
 * QGORE: Quadratic-Time Guaranteed Outlier Removal for Point Cloud Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3262780)] \[**`pc.`**]
 * Reformulating Optical Flow to Solve Image-Based Inverse Problems and Quantify Uncertainty. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3202855)]
+* ResNet-LDDMM: Advancing the LDDMM Framework Using Deep Residual Networks. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3174908)] \[**`medi.`**] \[**`dep.`**] \[**`oth.`**]
+* Semi-Dense Feature Matching With Transformers and its Applications in Multiple-View Geometry. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3223530)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* SIGMA++: Improved Semantic-Complete Graph Matching for Domain Adaptive Object Detection. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3235367)] \[**`oth.`**]
 * Sparse-to-Dense Matching Network for Large-Scale LiDAR Point Cloud Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3265531)] \[**`pc.`**]
 * STORM: Structure-Based Overlap Matching for Partial Point Cloud Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3148308)] \[**`pc.`**]
+* Unsupervised Learning of Graph Matching With Mixture of Modes via Discrepancy Minimization. \[[PUB](https://doi.org/10.1109/TPAMI.2023.3257830)] \[**`nat.`**] \[**`dep.`**] \[**`oth.`**]
+* You Only Train Once: Learning General and Distinctive 3D Local Descriptors. \[[PUB](https://doi.org/10.1109/TPAMI.2022.3180341)] \[**`pc.`**] \[**`dep.`**]
 
 ### IJCV
 
 * Towards Fine-Grained Optimal 3D Face Dense Registration: An Iterative Dividing and Diffusing Method. \[[PUB](https://doi.org/10.1007/s11263-023-01825-7)] \[[CODE](https://github.com/NaughtyZZ/3D_face_dense_registration) ⭐ 56 | 🐛 3 | 🌐 C++ | 📅 2023-12-01] \[**`medi.`**]
 * Fast and Accurate 3D Registration from Line Intersection Constraints. \[[PUB](https://doi.org/10.1007/s11263-023-01774-1)] \[**`pc.`**]
+* RAFT-MSF: Self-Supervised Monocular Scene Flow Using Recurrent Optimizer. \[[PUB](https://doi.org/10.1007/s11263-023-01828-4)] \[**`pc.`**] \[**`dep.`**] \[**`oth.`**]
 
 ### TMI
 
@@ -1057,7 +1607,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 ### MIA
 
 * A robust and interpretable deep learning framework for multi-modal registration via keypoints. \[[PUB](https://doi.org/10.1016/j.media.2023.102962)] \[[CODE](https://github.com/alanqrwang/keymorph) ⭐ 98 | 🐛 9 | 🌐 Python | 📅 2024-08-11]
-* WarpPINN: Cine-MR image registration with physics-informed neural networks. \[[PUB](https://doi.org/10.1016/j.media.2023.102925)] \[[CODE](https://github.com/fsahli/WarpPINN) ⭐ 21 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-09-18]
+* WarpPINN: Cine-MR image registration with physics-informed neural networks. \[[PUB](https://doi.org/10.1016/j.media.2023.102925)] \[[CODE](https://github.com/fsahli/WarpPINN) ⭐ 23 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-09-18]
 * DuSFE: Dual-Channel Squeeze-Fusion-Excitation co-attention for cross-modality registration of cardiac SPECT and CT. \[[PUB](https://doi.org/10.1016/j.media.2023.102840)] \[[CODE](https://github.com/XiongchaoChen/DuSFE_CrossRegistration) ⭐ 19 | 🐛 6 | 🌐 Python | 📅 2024-04-06]
 * R2Net: Efficient and flexible diffeomorphic image registration using Lipschitz continuous residual networks. \[[PUB](https://doi.org/10.1016/j.media.2023.102917)] \[[CODE](https://github.com/ankitajoshi15/R2Net) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2023-08-04]
 * AMNet: Adaptive multi-level network for deformable registration of 3D brain MR images. \[[PUB](https://doi.org/10.1016/j.media.2023.102740)]
@@ -1078,14 +1628,15 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * A Denoised Mean Teacher for Domain Adaptive Point Cloud Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_63)] [CODE](https://github.com/uncbiag/robot) ⭐ 130 | 🐛 7 | 🌐 Python | 📅 2022-05-30 \[**`pc.`**]
 * ModeT: Learning Deformable Image Registration via Motion Decomposition Transformer. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_70)] [CODE](https://github.com/ZAX130/SmileCode) ⭐ 48 | 🐛 7 | 🌐 Python | 📅 2025-01-24
 * FSDiffReg: Feature-Wise and Score-Wise Diffusion-Guided Unsupervised Deformable Image Registration for Cardiac Images. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_62)] [CODE](https://github.com/xmed-lab/FSDiffReg.git) ⭐ 45 | 🐛 12 | 🌐 Python | 📅 2023-08-15
-* DISA: DIfferentiable Similarity Approximation for Universal Multimodal Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_72)] [CODE](https://github.com/ImFusionGmbH/DISA-universal-multimodal-registration) ⭐ 39 | 🐛 3 | 🌐 Python | 📅 2023-11-13
+* DISA: DIfferentiable Similarity Approximation for Universal Multimodal Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_72)] [CODE](https://github.com/ImFusionGmbH/DISA-universal-multimodal-registration) ⭐ 40 | 🐛 3 | 🌐 Python | 📅 2023-11-13
 * PIViT: Large Deformation Image Registration with Pyramid-Iterative Vision Transformer. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_57)] [CODE](https://github.com/Torbjorn1997/PIViT) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2023-12-04
 * X-Ray to CT Rigid Registration Using Scene Coordinate Regression. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_74)] [CODE](https://github.com/Pragyanstha/SCR-Registration) ⭐ 19 | 🐛 3 | 🌐 Python | 📅 2023-11-25
 * GSMorph: Gradient Surgery for Cine-MRI Cardiac Deformable Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_58)] [CODE](https://github.com/wulalago/GSMorph) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2024-03-20
 * Unsupervised 3D Registration Through Optimization-Guided Cyclical Self-training. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_64)] [CODE](https://github.com/multimodallearning/reg-cyclical-self-train) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2023-06-30
 * A Patient-Specific Self-supervised Model for Automatic X-Ray/CT Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43996-4_49)] [CODE](https://github.com/BaochangZhang/PSSS_registration) ⭐ 14 | 🐛 3 | 🌐 Python | 📅 2023-11-03
 * AngioMoCo: Learning-Based Motion Correction in Cerebral Digital Subtraction Angiography. \[[PUB](https://doi.org/10.1007/978-3-031-43990-2_72)] \[[CODE](https://github.com/RuishengSu/AngioMoCo) ⭐ 14 | 🐛 2 | 🌐 Python | 📅 2024-05-17]
-* PCMC-T1: Free-Breathing Myocardial T1 Mapping with Physically-Constrained Motion Correction. \[[PUB](https://doi.org/10.1007/978-3-031-43990-2_22)] \[[CODE](https://github.com/eyalhana/PCMC-T1) ⭐ 9 | 🐛 1 | 🌐 Python | 📅 2025-02-21]
+* PCMC-T1: Free-Breathing Myocardial T1 Mapping with Physically-Constrained Motion Correction. \[[PUB](https://doi.org/10.1007/978-3-031-43990-2_22)] \[[CODE](https://github.com/eyalhana/PCMC-T1) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2025-02-21]
+* Deep Homography Prediction for Endoscopic Camera Motion Imitation Learning. \[[PUB](https://doi.org/10.1007/978-3-031-43996-4_21)] \[[CODE](https://github.com/rvimlab/homography_imitation_learning) ⭐ 8 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2024-03-11] \[**`medi.`**] \[**`data.`**] \[**`oth.`**]
 * Inverse Consistency by Construction for Multistep Deep Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_65)] [CODE](https://github.com/uncbiag/ByConstructionICON) ⭐ 4 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-02-05 \[**`medi.`**]
 * CortexMorph: Fast Cortical Thickness Estimation via Diffeomorphic Registration Using VoxelMorph. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_69)] [CODE](https://github.com/SCAN-NRAD/CortexMorph) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2023-10-04
 * Fast Reconstruction for Deep Learning PET Head Motion Correction. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_67)] \[[CODE](https://github.com/OnofreyLab/dl-hmc_fast_recon_miccai2023) ⭐ 2 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-07-21]
@@ -1095,10 +1646,12 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * A Novel Video-CTU Registration Method with Structural Point Similarity for FURS Navigation. \[[PUB](https://doi.org/10.1007/978-3-031-43996-4_12)] \[**`medi.`**]
 * Co-learning Semantic-Aware Unsupervised Segmentation for Pathological Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_51)] [CODE](https://github.com/brain-intelligence-lab/GIRNet)
 * Dual Domain Motion Artifacts Correction for MR Imaging Under Guidance of K-space Uncertainty. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_28)] \[**`medi.`**]
+* Estimation of 3T MR Images from 1.5T Images Regularized with Physics Based Constraint. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_13)] \[**`medi.`**]
 * FocalErrorNet: Uncertainty-Aware Focal Modulation Network for Inter-modal Registration Error Estimation in Ultrasound-Guided Neurosurgery. \[[PUB](https://doi.org/10.1007/978-3-031-43996-4_66)]
 * Implicit Neural Representations for Joint Decomposition and Registration of Gene Expression Images in the Marmoset Brain. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_61)] [CODE](https://gene-atlas.brainminds.jp/) \[**`medi.`**]
 * Importance Weighted Variational Cardiac MRI Registration Using Transformer and Implicit Prior. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_55)]
 * MoCoSR: Respiratory Motion Correction and Super-Resolution for 3D Abdominal MRI. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_12)] \[**`medi.`**]
+* Multimodal CT and MR Segmentation of Head and Neck Organs-at-Risk. \[[PUB](https://doi.org/10.1007/978-3-031-43901-8_71)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
 * Non-iterative Coarse-to-Fine Transformer Networks for Joint Affine and Deformable Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_71)]
 * Nonuniformly Spaced Control Points Based on Variational Cardiac Image Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_60)] \[**`medi.`**]
 * Progressively Coupling Network for Brain MRI Registration in Few-Shot Situation. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_59)] \[**`medi.`**]
@@ -1106,6 +1659,8 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * SAMConvex: Fast Discrete Optimization for CT Registration Using Self-supervised Anatomical Embedding and Correlation Pyramid. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_53)]
 * SPR-Net: Structural Points Based Registration for Coronary Arteries Across Systolic and Diastolic Phases. \[[PUB](https://doi.org/10.1007/978-3-031-43990-2_74)] \[**`medi.`**]
 * StructuRegNet: Structure-Guided Multimodal 2D-3D Registration. \[[PUB](https://doi.org/10.1007/978-3-031-43999-5_73)]
+* Temporal Uncertainty Localization to Enable Human-in-the-Loop Analysis of Dynamic Contrast-Enhanced Cardiac MRI Datasets. \[[PUB](https://doi.org/10.1007/978-3-031-43898-1_44)] \[**`medi.`**] \[**`data.`**] \[**`dep.`**]
+* Towards Multi-modal Anatomical Landmark Detection for Ultrasound-Guided Brain Tumor Resection with Contrastive Learning. \[[PUB](https://doi.org/10.1007/978-3-031-43996-4_64)] \[**`medi.`**] \[**`dep.`**]
 * TractCloud: Registration-Free Tractography Parcellation with a Novel Local-Global Streamline Point Cloud Representation. \[[PUB](https://doi.org/10.1007/978-3-031-43993-3_40)]
 * WarpEM: Dynamic Time Warping for Accurate Catheter Registration in EM-Guided Procedures. \[[PUB](https://doi.org/10.1007/978-3-031-43990-2_75)] \[**`medi.`**]
 
@@ -1124,6 +1679,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 ### MM
 
 * Your Negative May not Be True Negative: Boosting Image-Text Matching with False Negative Elimination. \[[PUB](https://doi.org/10.1145/3581783.3612101)] \[[CODE](https://github.com/LuminosityX/FNE) ⭐ 21 | 🐛 3 | 🌐 Python | 📅 2023-12-03] \[**`dep.`**]
+* Fine-Grained Music Plagiarism Detection: Revealing Plagiarists through Bipartite Graph Matching and a Comprehensive Large-Scale Dataset. \[[PUB](https://doi.org/10.1145/3581783.3611831)] \[[CODE](https://github.com/xuan301/BMMDet_MPDSet) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2023-07-05] \[**`data.`**] \[**`oth.`**]
 * 360-Degree Panorama Generation from Few Unregistered NFoV Images. \[[PUB](https://doi.org/10.1145/3581783.3612508)]
 * A Capture to Registration Framework for Realistic Image Super-Resolution in the Industry Environment. \[[PUB](https://doi.org/10.1145/3581783.3611973)] \[**`data.`**]
 * Deep Algorithm Unrolling with Registration Embedding for Pansharpening. \[[PUB](https://doi.org/10.1145/3581783.3613754)]
@@ -1136,8 +1692,10 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * Multi-Spectral Image Stitching via Spatial Graph Reasoning. \[[PUB](https://doi.org/10.1145/3581783.3612005)]
 * MVFlow: Deep Optical Flow Estimation of Compressed Videos with Motion Vector Prior. \[[PUB](https://doi.org/10.1145/3581783.3611750)]
 * QA-CLIMS: Question-Answer Cross Language Image Matching for Weakly Supervised Semantic Segmentation. \[[PUB](https://doi.org/10.1145/3581783.3612148)]
+* S-OmniMVS: Incorporating Sphere Geometry into Omnidirectional Stereo Matching. \[[PUB](https://doi.org/10.1145/3581783.3612381)] \[**`oth.`**]
 * Towards Deconfounded Image-Text Matching with Causal Inference. \[[PUB](https://doi.org/10.1145/3581783.3612472)] \[**`data.`**]
 * Unlocking the Power of Cross-Dimensional Semantic Dependency for Image-Text Matching. \[[PUB](https://doi.org/10.1145/3581783.3611703)] \[**`data.`**]
+* VQBA: Visual-Quality-Driven Bit Allocation for Low-Latency Point Cloud Streaming. \[[PUB](https://doi.org/10.1145/3581783.3612486)] \[**`pc.`**]
 
 ### CCS
 
@@ -1154,6 +1712,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 ### TCAD
 
 * A Highly Compressed Accelerator With Temporal Optical Flow Feature Fusion and Tensorized LSTM for Video Action Recognition on Terminal Device. \[[PUB](https://doi.org/10.1109/TCAD.2023.3241113)] \[**`data.`**] \[**`dep.`**] \[**`oth.`**]
+* Mosaic-3C1S: A Low Overhead Crosstalk Suppression Scheme for Rectangular TSV Array. \[[PUB](https://doi.org/10.1109/TCAD.2021.3103823)] \[**`oth.`**]
 
 ### TPDS
 
@@ -1163,16 +1722,36 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 * Dual-grained Text-Image Olfactory Matching Model with Mutual Promotion Stages. \[[PUB](https://doi.org/10.1145/3543873.3587649)]
 
+### AISTATS
+
+* Learning Constrained Structured Spaces with Application to Multi-Graph Matching. \[[PUB](https://proceedings.mlr.press/v206/indelman23a.html)] \[[CODE](https://github.com/HeddaCohenIndelman/Learning-Constrained-Structured-Spaces-with-Application-to-Multi-Graph-Matching) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2023-06-04] \[**`oth.`**]
+
+### ICDE
+
+* A Stitch in Time Saves Nine: Enabling Early Anomaly Detection with Correlation Analysis. \[[PUB](https://doi.org/10.1109/ICDE55515.2023.00143)] \[[CODE](https://github.com/YihaoAng/CAD) ⭐ 6 | 🐛 0 | 📅 2023-05-27] \[**`dep.`**] \[**`oth.`**]
+
+### SIGIR
+
+* Multi-order Matched Neighborhood Consistent Graph Alignment in a Union Vector Space. \[[PUB](https://doi.org/10.1145/3539618.3591735)] \[**`dep.`**]
+
+### STOC
+
+* Random Graph Matching at Otter's Threshold via Counting Chandeliers. \[[PUB](https://doi.org/10.1145/3564246.3585156)] \[**`oth.`**]
+
+### UAI
+
+* Contrastive learning for supervised graph matching. \[[PUB](https://proceedings.mlr.press/v216/ratnayaka23a.html)] \[**`dep.`**] \[**`oth.`**]
+
 ## 2022
 
 ### CVPR
 
-* Geometric Transformer for Fast and Robust Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.01086)] \[[CODE](https://github.com/qinzheng93/GeoTransformer) ⭐ 991 | 🐛 53 | 🌐 Python | 📅 2023-11-22] \[**`pc.`**] :fire:
-* GMFlow: Learning Optical Flow via Global Matching. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.00795)] \[[CODE](https://github.com/haofeixu/gmflow) ⭐ 806 | 🐛 7 | 🌐 Python | 📅 2024-02-20]
+* Geometric Transformer for Fast and Robust Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.01086)] \[[CODE](https://github.com/qinzheng93/GeoTransformer) ⭐ 996 | 🐛 53 | 🌐 Python | 📅 2023-11-22] \[**`pc.`**] :fire:
+* GMFlow: Learning Optical Flow via Global Matching. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.00795)] \[[CODE](https://github.com/haofeixu/gmflow) ⭐ 807 | 🐛 7 | 🌐 Python | 📅 2024-02-20]
 * REGTR: End-to-end Point Cloud Correspondences with Transformers. \[[PUB](https://arxiv.org/pdf/2203.14517v1.pdf)] \[[CODE](https://github.com/yewzijian/RegTR) ⭐ 272 | 🐛 20 | 🌐 Python | 📅 2023-10-29] \[**`pc.`**]
 * CamLiFlow: Bidirectional Camera-LiDAR Fusion for Joint Optical Flow and Scene Flow Estimation. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.00570)] \[[CODE](https://github.com/MCG-NJU/CamLiFlow) ⭐ 254 | 🐛 1 | 🌐 Python | 📅 2024-07-29]
 * Lepard: Learning partial point cloud matching in rigid and deformable scenes. \[[PUB](https://ieeexplore.ieee.org/document/9878922)] \[[CODE](https://github.com/rabbityl/lepard) ⭐ 241 | 🐛 15 | 🌐 Python | 📅 2023-03-24]
-* SC2-PCR: A Second Order Spatial Compatibility for Efficient and Robust Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.01287)] \[[CODE](https://github.com/ZhiChen902/SC2-PCR) ⭐ 199 | 🐛 3 | 🌐 Python | 📅 2023-12-20] \[**`pc.`**]
+* SC2-PCR: A Second Order Spatial Compatibility for Efficient and Robust Point Cloud Registration. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.01287)] \[[CODE](https://github.com/ZhiChen902/SC2-PCR) ⭐ 200 | 🐛 3 | 🌐 Python | 📅 2023-12-20] \[**`pc.`**]
 * Affine Medical Image Registration with Coarse-to-Fine Vision Transformer. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.02017)] \[[CODE](https://github.com/cwmok/C2FViT) ⭐ 155 | 🐛 5 | 🌐 Python | 📅 2023-11-02]
 * CLIMS: Cross Language Image Matching for Weakly Supervised Semantic Segmentation. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.00444)] \[[CODE](https://github.com/CVI-SZU/CLIMS) ⭐ 140 | 🐛 7 | 🌐 Python | 📅 2024-06-07]
 * Negative-Aware Attention Framework for Image-Text Matching. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.01521)] \[[CODE](https://github.com/CrossmodalGroup/NAAF) ⭐ 118 | 🐛 4 | 🌐 Python | 📅 2023-06-19] \[**`data.`**]
@@ -1181,7 +1760,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 * CRAFT: Cross-Attentional Flow Transformer for Robust Optical Flow. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.01708)] \[[CODE](https://github.com/askerlee/craft) ⭐ 86 | 🐛 1 | 🌐 Python | 📅 2026-08-12]
 * MotionAug: Augmentation with Physical Correction for Human Motion Prediction. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.00632)] \[[CODE](https://github.com/meaten/MotionAug) ⭐ 85 | 🐛 1 | 🌐 C++ | 📅 2022-03-28]
 * Learning Optical Flow with Kernel Patch Attention. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.00870)] \[[CODE](https://github.com/megvii-research/KPAFlow) ⭐ 45 | 🐛 3 | 🌐 Python | 📅 2022-09-16]
-* Topology-Preserving Shape Reconstruction and Registration via Neural Diffeomorphic Flow. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.02018)] \[[CODE](https://github.com/Siwensun/Neural_Diffeomorphic_Flow--NDF) ⭐ 43 | 🐛 1 | 🌐 Python | 📅 2024-04-22]
+* Topology-Preserving Shape Reconstruction and Registration via Neural Diffeomorphic Flow. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.02018)] \[[CODE](https://github.com/Siwensun/Neural_Diffeomorphic_Flow--NDF) ⭐ 44 | 🐛 1 | 🌐 Python | 📅 2024-04-22]
 * Optical Flow Estimation for Spiking Camera. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.01732)] \[[CODE](https://github.com/Acnext/Optical-Flow-For-Spiking-Camera) ⭐ 39 | 🐛 1 | 🌐 Python | 📅 2023-06-26]
 * NODEO: A Neural Ordinary Differential Equation Based Optimization Framework for Deformable Image Registration. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.02014)] \[[CODE](https://github.com/yifannnwu/NODEO-DIR) ⭐ 25 | 🐛 1 | 🌐 Python | 📅 2024-02-03]
 * A variational Bayesian method for similarity learning in non-rigid image registration. \[[PUB](https://doi.org/10.1109/CVPR52688.2022.00022)] \[[CODE](https://github.com/dgrzech/learnsim) ⭐ 20 | 🐛 1 | 🌐 Python | 📅 2026-08-08]
@@ -1203,15 +1782,15 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### ECCV
 
-* Registration based Few-Shot Anomaly Detection. \[[PUB](https://doi.org/10.1007/978-3-031-20053-3_18)] \[[CODE](https://github.com/mediabrain-sjtu/regad) ⭐ 324 | 🐛 14 | 🌐 Python | 📅 2022-09-07]
+* Registration based Few-Shot Anomaly Detection. \[[PUB](https://doi.org/10.1007/978-3-031-20053-3_18)] \[[CODE](https://github.com/mediabrain-sjtu/regad) ⭐ 322 | 🐛 14 | 🌐 Python | 📅 2022-09-07]
 * ASpanFormer: Detector-Free Image Matching with Adaptive Span Transformer. \[[PUB](https://doi.org/10.1007/978-3-031-19824-3_2)] \[[CODE](https://github.com/apple/ml-aspanformer) ⭐ 255 | 🐛 0 | 🌐 Python | 📅 2026-09-11]
-* Secrets of Event-Based Optical Flow. \[[PUB](https://doi.org/10.1007/978-3-031-19797-0_36)] \[[CODE](https://github.com/tub-rip/event_based_optical_flow) ⭐ 198 | 🐛 5 | 🌐 Python | 📅 2026-11-27]
+* Secrets of Event-Based Optical Flow. \[[PUB](https://doi.org/10.1007/978-3-031-19797-0_36)] \[[CODE](https://github.com/tub-rip/event_based_optical_flow) ⭐ 197 | 🐛 5 | 🌐 Python | 📅 2026-11-27]
 * SuperLine3D: Self-supervised Line Segmentation and Description for LiDAR Point Cloud. \[[PUB](https://link.springer.com/chapter/10.1007/978-3-031-20077-9_16)] \[[CODE](https://github.com/zxrzju/SuperLine3D) ⭐ 150 | 🐛 8 | 🌐 Python | 📅 2022-07-20] \[**`pc.`**]
 * DiffuseMorph: Unsupervised Deformable Image Registration Using Diffusion Model. \[[PUB](https://doi.org/10.1007/978-3-031-19821-2_20)] \[[CODE](https://github.com/diffusemorph/diffusemorph) ⭐ 120 | 🐛 17 | 🌐 Python | 📅 2023-06-02]
 * DFNet: Enhance Absolute Pose Regression with Direct Feature Matching. \[[PUB](https://link.springer.com/chapter/10.1007/978-3-031-20080-9_1)] \[[CODE](https://github.com/activevisionlab/dfnet) ⭐ 110 | 🐛 0 | 🌐 Python | 📅 2024-03-02]
 * RealFlow: EM-Based Realistic Optical Flow Dataset Generation from Videos. \[[PUB](https://doi.org/10.1007/978-3-031-19800-7_17)] \[[CODE](https://github.com/megvii-research/RealFlow) ⭐ 105 | 🐛 12 | 🌐 Python | 📅 2023-01-05]
 * Generating Natural Images with Direct Patch Distributions Matching. \[[PUB](https://doi.org/10.1007/978-3-031-19790-1_33)] \[[CODE](https://github.com/ariel415el/GPDM) ⭐ 69 | 🐛 2 | 🌐 Python | 📅 2024-05-23] \[**`nat.`**]
-* Semi-Supervised Keypoint Detector and Descriptor for Retinal Image Matching. \[[PUB](https://doi.org/10.1007/978-3-031-19803-8_35)] \[[CODE](https://github.com/ruc-aimc-lab/superretina) ⭐ 65 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-02-03]
+* Semi-Supervised Keypoint Detector and Descriptor for Retinal Image Matching. \[[PUB](https://doi.org/10.1007/978-3-031-19803-8_35)] \[[CODE](https://github.com/ruc-aimc-lab/superretina) ⭐ 64 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-12-16]
 * PCR-CG: Point Cloud Registration via Deep Explicit Color and Geometry. \[[PUB](https://doi.org/10.1007/978-3-031-20080-9_26)] \[[CODE](https://github.com/Gardlin/PCR-CG) ⭐ 45 | 🐛 5 | 🌐 Python | 📅 2023-05-28]
 * Explaining Deepfake Detection by Analysing Image Matching. \[[PUB](https://doi.org/10.1007/978-3-031-19781-9_2)] \[[CODE](https://github.com/megvii-research/fst-matching) ⭐ 37 | 🐛 1 | 🌐 Python | 📅 2022-09-05]
 * 3DG-STFM: 3D Geometric Guided Student-Teacher Feature Matching. \[[PUB](https://link.springer.com/chapter/10.1007/978-3-031-19815-1_8)] \[[CODE](https://github.com/Ryan-prime/3DG-STFM) ⭐ 36 | 🐛 0 | 🌐 Python | 📅 2021-11-24]
@@ -1332,7 +1911,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### MICCAI
 
-* Unsupervised Deformable Image Registration with Absent Correspondences in Pre-operative and Post-recurrence Brain Tumor MRI Scans. \[[PUB](https://doi.org/10.1007/978-3-031-16446-0_3)] \[[CODE](https://github.com/cwmok/DIRAC) ⭐ 50 | 🐛 4 | 🌐 Python | 📅 2023-07-19]
+* Unsupervised Deformable Image Registration with Absent Correspondences in Pre-operative and Post-recurrence Brain Tumor MRI Scans. \[[PUB](https://doi.org/10.1007/978-3-031-16446-0_3)] \[[CODE](https://github.com/cwmok/DIRAC) ⭐ 51 | 🐛 4 | 🌐 Python | 📅 2023-07-19]
 * Non-iterative Coarse-to-Fine Registration Based on Single-Pass Deep Cumulative Learning. \[[PUB](https://doi.org/10.1007/978-3-031-16446-0_9)] [CODE](https://github.com/MungoMeng/Registration-NICE-Trans) ⭐ 27 | 🐛 3 | 🌐 Python | 📅 2024-03-14
 * AdaTriplet: Adaptive Gradient Triplet Loss with Automatic Margin Learning for Forensic Medical Image Matching. \[[PUB](https://doi.org/10.1007/978-3-031-16452-1_69)] \[[CODE](https://github.com/Oulu-IMEDS/AdaTriplet) ⭐ 20 | 🐛 2 | 🌐 Python | 📅 2022-03-08]
 * Adapting the Mean Teacher for Keypoint-Based Lung Registration Under Geometric Domain Shifts. \[[PUB](https://doi.org/10.1007/978-3-031-16446-0_27)] \[[CODE](https://github.com/multimodallearning/registration-da-mean-teacher) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2023-06-26]
@@ -1433,7 +2012,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 ### CVPR
 
 * PREDATOR: Registration of 3D Point Clouds with Low Overlap. \[[PUB](https://arxiv.org/pdf/2011.13005.pdf)] \[[code-pytorch](https://github.com/ShengyuH/OverlapPredator) ⭐ 607 | 🐛 17 | 🌐 Python | 📅 2025-02-20] \[**`pc.`**] :fire:
-* SpinNet: Learning a General Surface Descriptor for 3D Point Cloud Registration. \[[PUB](https://github.com/QingyongHu/SpinNet) ⭐ 309 | 🐛 21 | 🌐 Python | 📅 2021-08-04] \[[code-pytorch](https://github.com/QingyongHu/SpinNet) ⭐ 309 | 🐛 21 | 🌐 Python | 📅 2021-08-04] \[**`pc.`**] :fire:
+* SpinNet: Learning a General Surface Descriptor for 3D Point Cloud Registration. \[[PUB](https://github.com/QingyongHu/SpinNet) ⭐ 310 | 🐛 21 | 🌐 Python | 📅 2021-08-04] \[[code-pytorch](https://github.com/QingyongHu/SpinNet) ⭐ 310 | 🐛 21 | 🌐 Python | 📅 2021-08-04] \[**`pc.`**] :fire:
 * DeepI2P: Image-to-Point Cloud Registration via Deep Classification. \[[PUB](https://arxiv.org/abs/2104.03501)] \[[CODE](https://github.com/lijx10/DeepI2P) ⭐ 261 | 🐛 15 | 🌐 C++ | 📅 2023-06-01] \[**`pc.`**] :fire:
 * Leveraging Line-Point Consistence To Preserve Structures for Wide Parallax Image Stitching. \[[PUB](https://openaccess.thecvf.com/content/CVPR2021/html/Jia_Leveraging_Line-Point_Consistence_To_Preserve_Structures_for_Wide_Parallax_Image_CVPR_2021_paper.html)] \[[CODE](https://github.com/dut-media-lab/Image-Stitching) ⭐ 102 | 🐛 7 | 🌐 C | 📅 2021-05-24] \[**`oth.`**]
 * PointNetLK Revisited. \[[PUB](https://arxiv.org/pdf/2008.09527.pdf)] \[[CODE](https://github.com/Lilac-Lee/PointNetLK_Revisited) ⭐ 51 | 🐛 9 | 🌐 Python | 📅 2022-04-13] \[**`pc.`**]
@@ -1462,7 +2041,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 ### ICCV
 
 * High-Resolution Optical Flow from 1D Attention and Correlation. \[[PUB](https://doi.org/10.1109/ICCV48922.2021.01033)] \[[CODE](https://github.com/haofeixu/flow1d) ⭐ 117 | 🐛 0 | 🌐 Python | 📅 2022-11-15]
-* GyroFlow: Gyroscope-Guided Unsupervised Optical Flow Learning. \[[PUB](https://doi.org/10.1109/ICCV48922.2021.01263)] \[[CODE](https://github.com/megvii-research/GyroFlow) ⭐ 54 | 🐛 0 | 🌐 Python | 📅 2023-07-29]
+* GyroFlow: Gyroscope-Guided Unsupervised Optical Flow Learning. \[[PUB](https://doi.org/10.1109/ICCV48922.2021.01263)] \[[CODE](https://github.com/megvii-research/GyroFlow) ⭐ 55 | 🐛 0 | 🌐 Python | 📅 2023-07-29]
 * LSG-CPD: Coherent Point Drift with Local Surface Geometry for Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV48922.2021.01501)] \[[CODE](https://github.com/ChirikjianLab/LSG-CPD) ⭐ 43 | 🐛 0 | 🌐 MATLAB | 📅 2023-06-22] \[**`pc.`**]
 * OMNet: Learning Overlapping Mask for Partial-to-Partial Point Cloud Registration. \[[PUB](https://doi.org/10.1109/ICCV48922.2021.00312)] \[[CODE](https://github.com/megvii-research/OMNet) ⭐ 41 | 🐛 1 | 🌐 Python | 📅 2022-02-06] \[**`pc.`**]
 * MosaicOS: A Simple and Effective Use of Object-Centric Images for Long-Tailed Object Detection. \[[PUB](https://doi.org/10.1109/ICCV48922.2021.00047)] \[[CODE](https://github.com/czhang0528/MosaicOS/) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2021-10-25]
@@ -1624,7 +2203,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### Robotics and Autonomous Systems
 
-* A Benchmark for Point Clouds Registration Algorithms. \[[PUB](https://www.sciencedirect.com/science/article/abs/pii/S0921889021000191?via%3Dihub)] \[[CODE](https://github.com/iralabdisco/point_clouds_registration_benchmark?utm_source=catalyzex.com) ⭐ 102 | 🐛 1 | 🌐 Python | 📅 2023-10-11] \[**`pc.`**]
+* A Benchmark for Point Clouds Registration Algorithms. \[[PUB](https://www.sciencedirect.com/science/article/abs/pii/S0921889021000191?via%3Dihub)] \[[CODE](https://github.com/iralabdisco/point_clouds_registration_benchmark?utm_source=catalyzex.com) ⭐ 103 | 🐛 1 | 🌐 Python | 📅 2023-10-11] \[**`pc.`**]
 
 ### JMLR
 
@@ -1724,7 +2303,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### TPAMI
 
-* Models Matter, So Does Training: An Empirical Study of CNNs for Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/TPAMI.2019.2894353)] \[[CODE](https://github.com/NVlabs/PWC-Net) ⭐ 1,739 | 🐛 63 | 🌐 Python | 📅 2022-08-22]
+* Models Matter, So Does Training: An Empirical Study of CNNs for Optical Flow Estimation. \[[PUB](https://doi.org/10.1109/TPAMI.2019.2894353)] \[[CODE](https://github.com/NVlabs/PWC-Net) ⭐ 1,738 | 🐛 63 | 🌐 Python | 📅 2022-08-22]
 * Unsupervised Learning of a Hierarchical Spiking Neural Network for Optical Flow Estimation: From Events to Global Motion Perception. \[[PUB](https://doi.org/10.1109/TPAMI.2019.2903179)] \[[CODE](https://github.com/tudelft/cuSNN) ⭐ 136 | 🐛 2 | 🌐 Cuda | 📅 2020-07-03]
 * Aggregated Wasserstein Distance and State Registration for Hidden Markov Models. \[[PUB](https://doi.org/10.1109/TPAMI.2019.2908635)]
 * Distance Surface for Event-Based Optical Flow. \[[PUB](https://doi.org/10.1109/TPAMI.2020.2986748)] \[**`oth.`**]
@@ -1898,7 +2477,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### TMI
 
-* VoxelMorph: A Learning Framework for Deformable Medical Image Registration. \[[PUB](https://doi.org/10.1109/TMI.2019.2897538)] \[[CODE](https://github.com/voxelmorph/voxelmorph) ⭐ 2,764 | 🐛 157 | 🌐 Python | 📅 2026-09-11]
+* VoxelMorph: A Learning Framework for Deformable Medical Image Registration. \[[PUB](https://doi.org/10.1109/TMI.2019.2897538)] \[[CODE](https://github.com/voxelmorph/voxelmorph) ⭐ 2,772 | 🐛 158 | 🌐 Python | 📅 2026-12-23]
 * 3D Multi-Resolution Optical Flow Analysis of Cardiovascular Pulse Propagation in Human Brain. \[[PUB](https://doi.org/10.1109/TMI.2019.2904762)]
 * A Global Method for Non-Rigid Registration of Cell Nuclei in Live Cell Time-Lapse Images. \[[PUB](https://doi.org/10.1109/TMI.2019.2901918)]
 * A Statistical Model for Rigid Image Registration Performance: The Influence of Soft-Tissue Deformation as a Confounding Noise Source. \[[PUB](https://doi.org/10.1109/TMI.2019.2907868)]
@@ -2135,7 +2714,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### 3DV
 
-* PCN: Point Completion Network. \[[PUB](https://arxiv.org/abs/1808.00671)] \[[code-tensorflow](https://github.com/TonythePlaneswalker/pcn) ⭐ 489 | 🐛 30 | 🌐 Python | 📅 2023-11-09] \[**`pc.`**] :fire:
+* PCN: Point Completion Network. \[[PUB](https://arxiv.org/abs/1808.00671)] \[[code-tensorflow](https://github.com/TonythePlaneswalker/pcn) ⭐ 490 | 🐛 30 | 🌐 Python | 📅 2023-11-09] \[**`pc.`**] :fire:
 
 ### ICRA
 
@@ -2150,7 +2729,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### IEEE Access
 
-* Multi-temporal Remote Sensing Image Registration Using Deep Convolutional Features. \[[PUB](https://ieeexplore.ieee.org/document/8404075)] \[[CODE](https://github.com/yzhq97/cnn-registration) ⭐ 459 | 🐛 25 | 🌐 Python | 📅 2020-12-28] \[**`rs.`**] :fire:
+* Multi-temporal Remote Sensing Image Registration Using Deep Convolutional Features. \[[PUB](https://ieeexplore.ieee.org/document/8404075)] \[[CODE](https://github.com/yzhq97/cnn-registration) ⭐ 461 | 🐛 25 | 🌐 Python | 📅 2020-12-28] \[**`rs.`**] :fire:
 
 ### COLING
 
@@ -2164,7 +2743,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### CVPR
 
-* 3DMatch: Learning Local Geometric Descriptors from RGB-D Reconstructions. \[[PUB](http://openaccess.thecvf.com/content_cvpr_2017/papers/Zeng_3DMatch_Learning_Local_CVPR_2017_paper.pdf)] \[[CODE](https://github.com/andyzeng/3dmatch-toolbox) ⭐ 909 | 🐛 23 | 🌐 C++ | 📅 2025-10-14] \[**`pc.`**] \[**`data.`**] :fire: :star:
+* 3DMatch: Learning Local Geometric Descriptors from RGB-D Reconstructions. \[[PUB](http://openaccess.thecvf.com/content_cvpr_2017/papers/Zeng_3DMatch_Learning_Local_CVPR_2017_paper.pdf)] \[[CODE](https://github.com/andyzeng/3dmatch-toolbox) ⭐ 910 | 🐛 23 | 🌐 C++ | 📅 2025-10-14] \[**`pc.`**] \[**`data.`**] :fire: :star:
 * 3D Point Cloud Registration for Localization using a Deep Neural Network Auto-Encoder. \[[PUB](https://doi.org/10.1109/CVPR.2017.265)] \[[CODE](https://github.com/gilbaz/LORAX) ⭐ 89 | 🐛 9 | 🌐 Python | 📅 2019-04-18] \[**`pc.`**]
 * A Combinatorial Solution to Non-Rigid 3D Shape-to-Image Matching. \[[PUB](https://doi.org/10.1109/CVPR.2017.157)] \[**`oth.`**]
 * A General Framework for Curve and Surface Comparison and Registration with Oriented Varifolds. \[[PUB](https://doi.org/10.1109/CVPR.2017.487)]
@@ -2373,7 +2952,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### TPAMI
 
-* Go-ICP: A Globally Optimal Solution to 3D ICP Point-Set Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2015.2513405)] [CODE](https://github.com/yangjiaolong/Go-ICP) ⭐ 513 | 🐛 11 | 🌐 C++ | 📅 2019-06-02 \[**`pc.`**]
+* Go-ICP: A Globally Optimal Solution to 3D ICP Point-Set Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2015.2513405)] [CODE](https://github.com/yangjiaolong/Go-ICP) ⭐ 512 | 🐛 11 | 🌐 C++ | 📅 2019-06-02 \[**`pc.`**]
 * A Stochastic Approach to Diffeomorphic Point Set Registration with Landmark Constraints. \[[PUB](https://doi.org/10.1109/TPAMI.2015.2448102)] \[**`pc.`**]
 * Fast Rotation Search with Stereographic Projections for 3D Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2016.2517636)] \[**`pc.`**]
 * Higher-Order Graph Principles towards Non-Rigid Surface Registration. \[[PUB](https://doi.org/10.1109/TPAMI.2016.2528240)]
@@ -5163,9 +5742,9 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 ### Tutorials
 
-* **[ImageRegistration](https://github.com/quqixun/ImageRegistration) ⭐ 228 | 🐛 1 | 🌐 Python | 📅 2023-03-05**. :fire:
-* [**Medical Image Registration**](https://github.com/natandrade/Tutorial-Medical-Image-Registration) ⭐ 226 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-12-28. :fire:
-* \[Sibgrapi 2018] **Practical Review on Medical Image Registration: from Rigid to Deep Learning based Approaches** \[[PDF\&Slides\]](https://github.com/natandrade/Tutorial-Medical-Image-Registration) ⭐ 226 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-12-28. :fire:
+* **[ImageRegistration](https://github.com/quqixun/ImageRegistration) ⭐ 229 | 🐛 1 | 🌐 Python | 📅 2023-03-05**. :fire:
+* [**Medical Image Registration**](https://github.com/natandrade/Tutorial-Medical-Image-Registration) ⭐ 227 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-12-28. :fire:
+* \[Sibgrapi 2018] **Practical Review on Medical Image Registration: from Rigid to Deep Learning based Approaches** \[[PDF\&Slides\]](https://github.com/natandrade/Tutorial-Medical-Image-Registration) ⭐ 227 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-12-28. :fire:
 * \[MICCAI2019] [**learn2reg**](https://github.com/learn2reg/tutorials2019) ⭐ 198 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2020-02-06 [PDF](https://github.com/learn2reg/tutorials2019/blob/master/slides) ⭐ 198 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2020-02-06. :fire:
 
 ## 1986
@@ -5272,7 +5851,7 @@ Statistics: :fire:  code is available & stars >= 100  |  :star: citation >= 
 
 # Learning Resources
 
-Many thanks to [**yzhao062**](https://github.com/yzhao062/anomaly-detection-resources/commits?author=yzhao062) ⭐ 9,466 | 🐛 14 | 🌐 Python | 📅 2026-03-02 [Anomaly Detection Learning Resources](https://github.com/yzhao062/anomaly-detection-resources) ⭐ 9,466 | 🐛 14 | 🌐 Python | 📅 2026-03-02. I followed his style to collect resources
+Many thanks to [**yzhao062**](https://github.com/yzhao062/anomaly-detection-resources/commits?author=yzhao062) ⭐ 9,484 | 🐛 4 | 🌐 Python | 📅 2026-12-26 [Anomaly Detection Learning Resources](https://github.com/yzhao062/anomaly-detection-resources) ⭐ 9,484 | 🐛 4 | 🌐 Python | 📅 2026-12-26. I followed his style to collect resources
 
 **This resources collect:**
 
@@ -5414,11 +5993,11 @@ The KITTI Vision Benchmark Suite
 
 **其他总结**
 
-链接：<https://github.com/timzhang642/3D-Machine-Learning> ⭐ 10,236 | 🐛 21 | 📅 2024-07-04
+链接：<https://github.com/timzhang642/3D-Machine-Learning> ⭐ 10,248 | 🐛 21 | 📅 2024-07-04
 
 Other
 
-**[awesome-point-cloud-analysis](https://github.com/Yochengliu/awesome-point-cloud-analysis#---datasets) ⭐ 4,235 | 🐛 3 | 📅 2023-05-19**
+**[awesome-point-cloud-analysis](https://github.com/Yochengliu/awesome-point-cloud-analysis#---datasets) ⭐ 4,237 | 🐛 3 | 📅 2023-05-19**
 
 \[[UWA Dataset](https://drive.google.com/drive/folders/1_ZeEIBug_Wd5OyWHlxQZACYCOh1dbB12)]  \[**`pc.`**] (Uploaded by @sukun1045 for their repository [shlizee/Predict-Cluster](https://github.com/shlizee/Predict-Cluster) ⭐ 111 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2023-08-28)
 
@@ -5536,9 +6115,9 @@ The software consists of a collection of algorithms that are commonly used to so
 
 **Github repository for deep learning medical image registration**:
 
-\[Keras] [**VoxelMorph**](https://github.com/voxelmorph/voxelmorph) ⭐ 2,764 | 🐛 157 | 🌐 Python | 📅 2026-09-11 :fire:
+\[Keras] [**VoxelMorph**](https://github.com/voxelmorph/voxelmorph) ⭐ 2,772 | 🐛 158 | 🌐 Python | 📅 2026-12-23 :fire:
 
-\[Keras] [**FAIM**](https://github.com/dykuang/Medical-image-registration) ⭐ 191 | 🐛 0 | 🌐 Python | 📅 2020-03-27 :fire:
+\[Keras] [**FAIM**](https://github.com/dykuang/Medical-image-registration) ⭐ 192 | 🐛 0 | 🌐 Python | 📅 2020-03-27 :fire:
 
 \[Tensorflow] [**Weakly-supervised CNN**](https://github.com/YipengHu/label-reg) ⚠️ Archived :fire:
 
@@ -5560,13 +6139,13 @@ The software consists of a collection of algorithms that are commonly used to so
 
 ### Remote Sensing
 
-\[C++] [OTB](https://github.com/orfeotoolbox/OTB) ⭐ 397 | 🐛 7 | 🌐 C++ | 📅 2026-12-02: Orfeo ToolBox (OTB) is an open-source project for state-of-the-art remote sensing. Built on the shoulders of the open-source geospatial community, it can process high resolution optical, multispectral and radar images at the terabyte scale. A wide variety of applications are available: from ortho-rectification or pansharpening, all the way to classification, SAR processing, and much more!
+\[C++] [OTB](https://github.com/orfeotoolbox/OTB) ⭐ 399 | 🐛 7 | 🌐 C++ | 📅 2026-12-16: Orfeo ToolBox (OTB) is an open-source project for state-of-the-art remote sensing. Built on the shoulders of the open-source geospatial community, it can process high resolution optical, multispectral and radar images at the terabyte scale. A wide variety of applications are available: from ortho-rectification or pansharpening, all the way to classification, SAR processing, and much more!
 
-\[C++] \[Python] [OpenCV](https://github.com/opencv/opencv) ⭐ 91,819 | 🐛 2,993 | 🌐 C++ | 📅 2026-12-02: OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to  provide a common infrastructure for computer vision applications and to  accelerate the use of machine perception in the commercial products.Being a BSD-licensed product, OpenCV makes it easy for businesses to utilize and modify the code.
+\[C++] \[Python] [OpenCV](https://github.com/opencv/opencv) ⭐ 92,480 | 🐛 3,274 | 🌐 C++ | 📅 2026-12-30: OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to  provide a common infrastructure for computer vision applications and to  accelerate the use of machine perception in the commercial products.Being a BSD-licensed product, OpenCV makes it easy for businesses to utilize and modify the code.
 
 \[C++] [ITK](https://itk.org/):   **Insight Toolkit (ITK)**  an open-source, cross-platform system  that provides developers  with an extensive suite of software tools for image  analysis.  Developed through extreme  programming methodologies, ITK employs  leading-edge algorithms for registering  and segmenting multidimensional data.
 
-\[Python] [Spectral Python (SPy)](https://github.com/spectralpython/spectral) ⭐ 690 | 🐛 23 | 🌐 Python | 📅 2026-11-30: Spectral Python (SPy) is a pure Python module for processing hyperspectral image data (imaging spectroscopy data). It has functions for reading, displaying, manipulating, and classifying hyperspectral imagery.
+\[Python] [Spectral Python (SPy)](https://github.com/spectralpython/spectral) ⭐ 694 | 🐛 25 | 🌐 Python | 📅 2026-12-28: Spectral Python (SPy) is a pure Python module for processing hyperspectral image data (imaging spectroscopy data). It has functions for reading, displaying, manipulating, and classifying hyperspectral imagery.
 
 **Post Processing Tools**
 
@@ -5580,7 +6159,7 @@ The software consists of a collection of algorithms that are commonly used to so
 
 [APAP](https://cs.adelaide.edu.au/~tjchin/apap/)
 
-[AANAP](https://github.com/YaqiLYU/AANAP) ⭐ 112 | 🐛 3 | 🌐 Matlab | 📅 2017-11-17
+[AANAP](https://github.com/YaqiLYU/AANAP) ⭐ 111 | 🐛 3 | 🌐 Matlab | 📅 2017-11-17
 
 [NISwGSP](https://github.com/firdauslubis88/NISwGSP) ⭐ 67 | 🐛 18 | 🌐 C++ | 📅 2020-11-01
 
@@ -5601,13 +6180,13 @@ The software consists of a collection of algorithms that are commonly used to so
 
 [Libicp](http://www.cvlibs.net/software/libicp/)
 
-[libpointmatcher ](https://github.com/ethz-asl/libpointmatcher) ⭐ 1,847 | 🐛 101 | 🌐 C++ | 📅 2026-08-27 :fire:
+[libpointmatcher ](https://github.com/ethz-asl/libpointmatcher) ⭐ 1,846 | 🐛 102 | 🌐 C++ | 📅 2026-08-27 :fire:
 
 [g-icp](https://github.com/avsegal/gicp) ⭐ 187 | 🐛 2 | 🌐 C++ | 📅 2015-08-15 :fire:
 
 [n-icp](http://jacoposerafin.com/nicp/)
 
-[splatreg](https://github.com/Archerkattri/splatreg) ⭐ 30 | 🐛 0 | 🌐 Python | 📅 2026-11-03 - registers/merges 3D Gaussian-splat scans by recovering their SE(3)/Sim(3) transform: Levenberg-Marquardt over ICP with a Gaussian-SDF residual computed directly from the target Gaussians, no meshing.
+[splatreg](https://github.com/Archerkattri/splatreg) ⭐ 33 | 🐛 0 | 🌐 Python | 📅 2026-11-03 - registers/merges 3D Gaussian-splat scans by recovering their SE(3)/Sim(3) transform: Levenberg-Marquardt over ICP with a Gaussian-SDF residual computed directly from the target Gaussians, no meshing.
 
 ***
 
@@ -5617,7 +6196,7 @@ The software consists of a collection of algorithms that are commonly used to so
 
 #### Natural image
 
-[Multiple view geometry in computer vision](https://www.robots.ox.ac.uk/~vgg/hzbook/) by Richard Hartley and Andrew Zisserman, 2004: Mathematic and geometric basis for 2D-2D and 2D-3D registration. A **must-read** for people in the field of registration. \[E-book]\(<https://github.com/DeepRobot2020/books/blob/master/Multiple> ⭐ 311 | 🐛 0 | 📅 2018-10-17 View Geometry in Computer Vision (Second Edition).pdf)
+[Multiple view geometry in computer vision](https://www.robots.ox.ac.uk/~vgg/hzbook/) by Richard Hartley and Andrew Zisserman, 2004: Mathematic and geometric basis for 2D-2D and 2D-3D registration. A **must-read** for people in the field of registration. \[E-book]\(<https://github.com/DeepRobot2020/books/blob/master/Multiple> ⭐ 311 | 🐛 0 | 📅 2026-12-30 View Geometry in Computer Vision (Second Edition).pdf)
 
 [Computer Vision: A Modern Approach](http://www.informit.com/store/computer-vision-a-modern-approach-9780136085928) by David A. Forsyth, Jean Ponce:  for upper-division undergraduate- and  graduate-level courses in computer vision found in departments of  Computer Science, Computer Engineering and Electrical Engineering.
 
@@ -5672,13 +6251,13 @@ Part Ⅱ introduces the most basic network and architecture of medical registrat
 
 #### Natural image
 
-* **[ImageRegistration](https://github.com/quqixun/ImageRegistration) ⭐ 228 | 🐛 1 | 🌐 Python | 📅 2023-03-05** :fire:
+* **[ImageRegistration](https://github.com/quqixun/ImageRegistration) ⭐ 229 | 🐛 1 | 🌐 Python | 📅 2023-03-05** :fire:
 
 A demo that implement image registration by matching SIFT descriptors and appling RANSAC and affine transformation.
 
 #### Medical Image
 
-* [**Medical Image Registration**](https://github.com/natandrade/Tutorial-Medical-Image-Registration) ⭐ 226 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-12-28 :fire:
+* [**Medical Image Registration**](https://github.com/natandrade/Tutorial-Medical-Image-Registration) ⭐ 227 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-12-28 :fire:
 
 * \[MICCAI2019] [**learn2reg**](https://github.com/learn2reg/tutorials2019) ⭐ 198 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2020-02-06 [PDF](https://github.com/learn2reg/tutorials2019/blob/master/slides) ⭐ 198 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2020-02-06 :fire:
 
@@ -5697,7 +6276,7 @@ A demo that implement image registration by matching SIFT descriptors and applin
 
 > SimpleITK, ITK, scipy, OpenCV, Tensorflow and PyTorch all offer tools for registering images, we explore a few here to see how well they work when applied to the fairly tricky problem of registering from the same person at different time and disease points.
 
-* \[Sibgrapi 2018] **Practical Review on Medical Image Registration: from Rigid to Deep Learning based Approaches** \[[PDF\&Slides\]](https://github.com/natandrade/Tutorial-Medical-Image-Registration) ⭐ 226 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-12-28 :fire:
+* \[Sibgrapi 2018] **Practical Review on Medical Image Registration: from Rigid to Deep Learning based Approaches** \[[PDF\&Slides\]](https://github.com/natandrade/Tutorial-Medical-Image-Registration) ⭐ 227 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-12-28 :fire:
 
 > A tutorial for anyone who wants to learn Medical Image Registration, by  Natan Andrade, Fabio Augusto Faria, Fábio Augusto Menocci Cappabianco
 
@@ -5905,18 +6484,18 @@ Many thanks :heart: to all project contributors:
 
 Many thanks :heart: to the other awesome list:
 
-* **[hoya012](https://github.com/hoya012)**  [deep\_learning\_object\_detection](https://github.com/hoya012/deep_learning_object_detection) ⭐ 11,381 | 🐛 5 | 🌐 Python | 📅 2024-02-12
-* [**yzhao062**](https://github.com/yzhao062/)  [Anomaly Detection Learning Resources](https://github.com/yzhao062/anomaly-detection-resources) ⭐ 9,466 | 🐛 14 | 🌐 Python | 📅 2026-03-02
-* **[Amusi](https://github.com/amusi)**  [awesome-object-detection](https://github.com/amusi/awesome-object-detection) ⭐ 7,521 | 🐛 7 | 📅 2022-12-17
-* **[Yochengliu](https://github.com/Yochengliu)**  [awesome-point-cloud-analysis](https://github.com/Yochengliu/awesome-point-cloud-analysis) ⭐ 4,235 | 🐛 3 | 📅 2023-05-19
-* **[zhulf0804](https://github.com/zhulf0804)**  [3D-PointCloud](https://github.com/zhulf0804/3D-PointCloud) ⭐ 2,951 | 🐛 4 | 🌐 Python | 📅 2024-08-30
-* [**youngfish42**](https://github.com/youngfish42)  [Awesome-Federated-Learning-on-Graph-and-Tabular-Data](https://github.com/youngfish42/Awesome-Federated-Learning-on-Graph-and-Tabular-Data) ⭐ 2,023 | 🐛 0 | 🌐 Python | 📅 2026-11-11
-* **[NUAAXQ](https://github.com/NUAAXQ)**  [awesome-point-cloud-analysis-2022](https://github.com/NUAAXQ/awesome-point-cloud-analysis-2022) ⭐ 1,585 | 🐛 5 | 📅 2024-04-10
-* [**JunMa11**](https://github.com/JunMa11) [MICCAI-OpenSourcePapers](https://github.com/JunMa11/MICCAI-OpenSourcePapers) ⭐ 1,299 | 🐛 0 | 📅 2026-09-23
-* [**tzxiang**](https://github.com/tzxiang)  [awesome-image-alignment-and-stitching](https://github.com/tzxiang/awesome-image-alignment-and-stitching) ⭐ 466 | 🐛 0 | 📅 2022-08-08
-* [**Zi LI**](https://github.com/Alison-brie) [Awesome-Medical-Image-Registration](https://github.com/Alison-brie/Awesome-Medical-Image-Registration) ⭐ 256 | 🐛 0 | 📅 2026-12-01
-* [**visionxiang**](https://github.com/visionxiang)   [awesome-computational-photography](https://github.com/visionxiang/awesome-computational-photography) ⭐ 191 | 🐛 1 | 📅 2025-07-07
+* **[hoya012](https://github.com/hoya012)**  [deep\_learning\_object\_detection](https://github.com/hoya012/deep_learning_object_detection) ⭐ 11,372 | 🐛 5 | 🌐 Python | 📅 2024-02-12
+* [**yzhao062**](https://github.com/yzhao062/)  [Anomaly Detection Learning Resources](https://github.com/yzhao062/anomaly-detection-resources) ⭐ 9,484 | 🐛 4 | 🌐 Python | 📅 2026-12-26
+* **[Amusi](https://github.com/amusi)**  [awesome-object-detection](https://github.com/amusi/awesome-object-detection) ⭐ 7,518 | 🐛 7 | 📅 2022-12-17
+* **[Yochengliu](https://github.com/Yochengliu)**  [awesome-point-cloud-analysis](https://github.com/Yochengliu/awesome-point-cloud-analysis) ⭐ 4,237 | 🐛 3 | 📅 2023-05-19
+* **[zhulf0804](https://github.com/zhulf0804)**  [3D-PointCloud](https://github.com/zhulf0804/3D-PointCloud) ⭐ 2,954 | 🐛 4 | 🌐 Python | 📅 2024-08-30
+* [**youngfish42**](https://github.com/youngfish42)  [Awesome-Federated-Learning-on-Graph-and-Tabular-Data](https://github.com/youngfish42/Awesome-Federated-Learning-on-Graph-and-Tabular-Data) ⭐ 2,026 | 🐛 0 | 🌐 Python | 📅 2026-12-19
+* **[NUAAXQ](https://github.com/NUAAXQ)**  [awesome-point-cloud-analysis-2022](https://github.com/NUAAXQ/awesome-point-cloud-analysis-2022) ⭐ 1,584 | 🐛 5 | 📅 2024-04-10
+* [**JunMa11**](https://github.com/JunMa11) [MICCAI-OpenSourcePapers](https://github.com/JunMa11/MICCAI-OpenSourcePapers) ⭐ 1,303 | 🐛 0 | 📅 2026-09-23
+* [**tzxiang**](https://github.com/tzxiang)  [awesome-image-alignment-and-stitching](https://github.com/tzxiang/awesome-image-alignment-and-stitching) ⭐ 468 | 🐛 0 | 📅 2022-08-08
+* [**Zi LI**](https://github.com/Alison-brie) [Awesome-Medical-Image-Registration](https://github.com/Alison-brie/Awesome-Medical-Image-Registration) ⭐ 256 | 🐛 0 | 📅 2026-12-14
+* [**visionxiang**](https://github.com/visionxiang)   [awesome-computational-photography](https://github.com/visionxiang/awesome-computational-photography) ⭐ 190 | 🐛 1 | 📅 2025-07-07
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
